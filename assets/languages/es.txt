@@ -1,0 +1,3024 @@
+code: es
+name: Español
+windows: es
+
+"Pin to taskbar" in Explorer, Start or an installer adds the app here too, and unpinning it there takes it off. Import adds the ones pinned before.
+“Anclar a la barra de tareas” en el Explorador, en Inicio o en un instalador también agrega aquí la aplicación, y al desanclarla allí se quita. Importar agrega las que ya estaban ancladas.
+
+(no label)
+(sin etiqueta)
+
+(no name)
+(sin nombre)
+
+, 1 window
+, 1 ventana
+
+, about {h} h {m} min left
+, quedan unas {h} h {m} min
+
+, about {m} min left
+, quedan unos {m} min
+
+, battery saver on
+, ahorro activado
+
+, busy
+, ocupado
+
+, charging
+, cargando
+
+, error at {done}%
+, error al {done}%
+
+, has a badge
+, tiene un distintivo
+
+, in front
+, en primer plano
+
+, needs attention
+, requiere atención
+
+, paused at {done}%
+, en pausa al {done}%
+
+, playing sound
+, reproduciendo sonido
+
+, plugged in
+, conectado a la corriente
+
+, running
+, en ejecución
+
+, {done}% done
+, {done}% completado
+
+, {n} windows
+, {n} ventanas
+
+0 shows them as soon as the pointer is on an app.
+Con 0 aparecen en cuanto el puntero está sobre una aplicación.
+
+A bar on every monitor
+Una barra en cada monitor
+
+A check asks GitHub, where NimbleBar is published, for the newest version. Nothing is downloaded or installed until you click. Installing saves your settings and restarts the bar. The button shows for a bigger update (1.1 after 1.0); smaller ones (1.0.1) only show here, when you check.
+Al buscar, se pregunta a GitHub, donde se publica NimbleBar, cuál es la versión más reciente. No se descarga ni se instala nada hasta que haces clic. Al instalar, se guarda tu configuración y se reinicia la barra. El botón aparece con una actualización importante (1.1 después de 1.0); las pequeñas (1.0.1) solo se ven aquí, cuando buscas.
+
+A command line, run without a window and stopped if it takes over a minute.
+Una línea de comandos que se ejecuta sin ventana y se detiene si tarda más de un minuto.
+
+A device is on the bar while its level is below this. Bluetooth and Razer devices are listed once their battery has been read.
+Un dispositivo está en la barra mientras su nivel sea inferior a este. Los dispositivos Bluetooth y Razer aparecen en la lista en cuanto se lee su batería.
+
+A few short pages set up the bar the way you like it. Each can be skipped.
+Unas pocas páginas breves dejan la barra a tu gusto. Puedes omitir cualquiera.
+
+A look of its own: each layer's opacity, brightness and saturation
+Un aspecto propio: la opacidad, el brillo y la saturación de cada capa
+
+A new version of NimbleBar is out
+Hay una nueva versión de NimbleBar
+
+A password has 8 to 63 characters
+La contraseña debe tener entre 8 y 63 caracteres
+
+This password has 5, 10, 13 or 26 characters
+Esta contraseña tiene 5, 10, 13 o 26 caracteres
+
+Weak security
+Seguridad débil
+
+A pin set is what's pinned, the apps' order, and the spacers and dividers among them: one for school, another for work. Pinning, unpinning and dragging change the set that's on the bar as they happen, so there's nothing to save. Versions and Reset all settings leave pin sets alone. With more than one, the bar's right-click menu switches between them, and an app's has Pin on every pin set.
+Un conjunto de anclados reúne lo que está anclado, el orden de las aplicaciones y los espaciadores y separadores que hay entre ellas: uno para clase, otro para el trabajo. Anclar, desanclar y arrastrar cambian al momento el conjunto que está en la barra, así que no hay nada que guardar. Las versiones y Restablecer toda la configuración no tocan los conjuntos. Si hay más de uno, se cambia entre ellos en el menú contextual de la barra, y el de cada aplicación incluye Anclar en todos los conjuntos.
+
+A program, file, folder or web address
+Un programa, archivo, carpeta o dirección web
+
+A sample: the inner ring behind pace, the outer ahead of it. Choose a layer to change it; 100% brightness and saturation are the colour as given, and opacity 0 hides a layer.
+Una muestra: el anillo interior va por debajo del ritmo; el exterior, por encima. Elige una capa para cambiarla; con brillo y saturación al 100% el color queda tal cual, y con opacidad 0 la capa se oculta.
+
+A small speaker on apps playing sound
+Un pequeño altavoz en las aplicaciones que reproducen sonido
+
+About
+Acerca de
+
+Accessibility
+Accesibilidad
+
+Accounts
+Cuentas
+
+Activation
+Activación
+
+Add
+Agregar
+
+Add a live icon
+Agregar un icono dinámico
+
+Add an app lists what's on the bar now. Together puts different apps on one button; click a group to change it.
+Agregar una aplicación muestra lo que hay ahora en la barra. Juntas reúne varias aplicaciones en un solo botón; haz clic en un grupo para cambiarlo.
+
+Add an app...
+Agregar una aplicación...
+
+Add bar divider
+Agregar separador
+
+Add bar spacer
+Agregar espaciador
+
+Added 1 pin from Windows.
+Se agregó 1 elemento anclado de Windows.
+
+Added {n} pins from Windows.
+Se agregaron {n} elementos anclados de Windows.
+
+Address
+Dirección
+
+Advanced
+Opciones avanzadas
+
+Ahead of pace
+Por encima del ritmo
+
+AirPods
+AirPods
+
+AirPods are read from what they broadcast nearby. The case only broadcasts while it's open, so its last level stays, greyed when old.
+Los AirPods se leen a partir de lo que emiten cerca. El estuche solo emite mientras está abierto, así que se conserva su último nivel, atenuado cuando es antiguo.
+
+AirPods battery
+Batería de los AirPods
+
+Airplane mode
+Modo avión
+
+Airplane mode: Wi-Fi and Bluetooth off, or back on
+Modo avión: desactiva Wi-Fi y Bluetooth, o los vuelve a activar
+
+All files
+Todos los archivos
+
+Always
+Siempre
+
+Always group
+Agrupar siempre
+
+An icon for {name}
+Un icono para {name}
+
+Another Home Assistant sensor: type its name in the box
+Otro sensor de Home Assistant: escribe su nombre en el cuadro
+
+Another check hasn't finished yet. Try again in a moment
+Otra búsqueda no ha terminado aún. Inténtalo de nuevo en un momento
+
+Another program...
+Otro programa...
+
+Any program or script can put numbers in the live-values folder, one name = value per line, for a live icon to show as value.name.
+Cualquier programa o script puede escribir números en la carpeta de valores dinámicos, un nombre = valor por línea, para que un icono dinámico los muestre como value.name.
+
+App buttons
+Botones de aplicaciones
+
+App buttons, spacers, dividers and tray icons move by dragging. Turn it off to lock them once they're right. Right-click the bar to add a spacer or a divider between apps; right-click one to remove it.
+Los botones de aplicaciones, los espaciadores, los separadores y los iconos de la bandeja se mueven arrastrándolos. Desactívalo para bloquearlos cuando estén a tu gusto. Haz clic con el botón derecho en la barra para agregar un espaciador o un separador entre aplicaciones, y en uno de ellos para quitarlo.
+
+App buttons, the lines under them, grouping, previews and pins.
+Los botones de aplicaciones, las líneas debajo de ellos, la agrupación, las vistas previas y los anclados.
+
+App order: drag the buttons on the bar.
+Orden de las aplicaciones: arrastra los botones en la barra.
+
+Appearance
+Apariencia
+
+Apply
+Aplicar
+
+Apps
+Aplicaciones
+
+Apps with icons of your own
+Aplicaciones con iconos elegidos por ti
+
+Arranging
+Organización
+
+At 0% the focused app's line matches a running app's.
+Al 0%, la línea de la aplicación activa es igual que la de una en ejecución.
+
+At a side of the screen Start is at the top. Where a setting says left, the bar has it nearer the top; right is nearer the bottom.
+En un lado de la pantalla, Inicio queda arriba. Donde una opción dice izquierda, en la barra es más cerca de la parte superior; derecha es más cerca de la inferior.
+
+AutoPlay
+Reproducción automática
+
+Autosave of changes not saved, {when}
+Guardado automático de cambios sin guardar, {when}
+
+Autosave, {when}
+Guardado automático, {when}
+
+Autosaves show here after a save
+Los guardados automáticos aparecen aquí después de guardar
+
+Back
+Atrás
+
+Back to how they were at the last save.
+Vuelven a estar como la última vez que guardaste.
+
+Back to the app's own icon.
+Vuelve al icono propio de la aplicación.
+
+Back up...
+Hacer copia...
+
+Backed up to {file}.
+Copia guardada en {file}.
+
+Background
+Fondo
+
+Backup and settings file
+Copia de seguridad y archivo de configuración
+
+Badges and progress that apps show on their button
+Distintivos y progreso que las aplicaciones muestran en su botón
+
+Bar colour
+Color de la barra
+
+Bar height
+Altura de la barra
+
+Batteries
+Baterías
+
+Battery
+Batería
+
+Battery saver
+Ahorro de batería
+
+Behaviour
+Comportamiento
+
+Behind its own arrow
+Detrás de su propia flecha
+
+Bluetooth
+Bluetooth
+
+Bluetooth & devices
+Bluetooth y dispositivos
+
+Bluetooth recovery
+Recuperación de Bluetooth
+
+Bluetooth settings
+Configuración de Bluetooth
+
+Bottom
+Abajo
+
+Bridge
+Puente
+
+Brightness
+Brillo
+
+Brightness and colour temperature sliders for this light.
+Controles deslizantes de brillo y temperatura de color para esta luz.
+
+Browse...
+Examinar...
+
+Built-in icons
+Iconos incluidos
+
+Button width
+Ancho de los botones
+
+Button {i} needs an entity, like switch.lamp.
+El botón {i} necesita una entidad, como switch.lamp.
+
+Button {n}
+Botón {n}
+
+Buttons
+Botones
+
+Buttons and light sliders on the bar. Nothing connects until a system below is set up.
+Botones y controles deslizantes de luz en la barra. No se conecta nada hasta que configures uno de los sistemas de abajo.
+
+Calendar
+Calendario
+
+Camera in use
+Cámara en uso
+
+Camera privacy
+Privacidad de la cámara
+
+Camera, while an app uses it
+Cámara, mientras una aplicación la usa
+
+Cancel
+Cancelar
+
+Captures
+Capturas
+
+Case
+Estuche
+
+Centred
+Centrado
+
+Change icon...
+Cambiar icono...
+
+Change the icon for every {name}...
+Cambiar el icono de cada {name}...
+
+Change this one's icon ({label})...
+Cambiar el icono de este ({label})...
+
+Change this one's icon...
+Cambiar el icono de este...
+
+Changes apply straight away.
+Los cambios se aplican al momento.
+
+Check for updates
+Buscar actualizaciones
+
+Check once a day, and show a button on the bar when a bigger update is out
+Buscar una vez al día y mostrar un botón en la barra cuando haya una actualización importante
+
+Checking version {v} and putting it in place...
+Comprobando la versión {v} y poniéndola en su lugar...
+
+Choose
+Elegir
+
+Choose a file...
+Elegir un archivo...
+
+Choose a picture
+Elegir una imagen
+
+Choose a picture instead
+Elegir una imagen en su lugar
+
+Choose a picture...
+Elegir una imagen...
+
+Choose the first app.
+Elige la primera aplicación.
+
+Choose what at least one ring shows, or this icon isn't kept.
+Elige qué muestra al menos un anillo; si no, este icono no se conserva.
+
+Circle
+Círculo
+
+Clear
+Borrar
+
+Click a part to see what it can show, or drag it along the bar to move it. Click the bar's empty space for the whole bar. With "Show parts that are off" on, what's off shows faint; turn it off to see just your bar.
+Haz clic en una parte para ver qué puede mostrar, o arrástrala por la barra para moverla. Haz clic en el espacio vacío de la barra para ver las opciones de toda la barra. Con “Mostrar las partes desactivadas” activado, lo que está desactivado se ve tenue; desactívalo para ver solo tu barra.
+
+Click an icon to change it. The switch on each row puts it on the bar on its own.
+Haz clic en un icono para cambiarlo. El interruptor de cada fila lo pone solo en la barra.
+
+Click to put it on the bar
+Haz clic para ponerlo en la barra
+
+Clipboard
+Portapapeles
+
+Clock
+Reloj
+
+Clock and batteries
+Reloj y baterías
+
+Close all {windows} windows
+Cerrar las {windows} ventanas
+
+Close window
+Cerrar ventana
+
+Close {title}
+Cerrar {title}
+
+Colors
+Colores
+
+Colour
+Color
+
+Colour temperature
+Temperatura de color
+
+Colours, sizes, brightness and dimming go back to how they started; pins, Home Assistant and everything else stay. The old settings are kept as a backup in the data folder next to nimblebar.exe.
+Los colores, los tamaños, el brillo y la atenuación vuelven a sus valores iniciales; los anclados, Home Assistant y todo lo demás se conservan. La configuración anterior se guarda como copia de seguridad en la carpeta data, junto a nimblebar.exe.
+
+Connect
+Conectar
+
+Connected
+Conectado
+
+Connecting to {name}...
+Conectando con {name}...
+
+Connecting...
+Conectando...
+
+Corner size
+Tamaño de la esquina
+
+Couldn't ask for the list: {e}
+No se pudo pedir la lista: {e}
+
+Couldn't check for updates: {e}
+No se pudieron buscar actualizaciones: {e}
+
+Couldn't pair: {e}.
+No se pudo emparejar: {e}.
+
+Couldn't reach Home Assistant: {e}
+No se pudo contactar con Home Assistant: {e}
+
+Couldn't read that version.
+No se pudo leer esa versión.
+
+Couldn't read the bridge. Check its address, or pair again.
+No se pudo leer el puente. Comprueba su dirección o vuelve a emparejarlo.
+
+Couldn't save the icon: {e}
+No se pudo guardar el icono: {e}
+
+Couldn't sign in: {e}
+No se pudo iniciar sesión: {e}
+
+Couldn't write the settings file.
+No se pudo escribir el archivo de configuración.
+
+Couldn't write the version's file.
+No se pudo escribir el archivo de la versión.
+
+Cover~blinds, shutters, garage doors
+Persiana
+
+Dark mode
+Modo oscuro
+
+Darkens every app's icon. Right-click an app, Icon brightness, to set one on its own.
+Oscurece el icono de todas las aplicaciones. Para ajustar uno solo, haz clic con el botón derecho en la aplicación y elige Brillo del icono.
+
+Darkens every tray icon. An app's own setting below wins: Never dimmed keeps it bright.
+Oscurece todos los iconos de la bandeja. El ajuste propio de una aplicación, más abajo, tiene prioridad: No atenuar nunca lo mantiene brillante.
+
+Dark~a colour theme
+Oscuro
+
+Date & time
+Fecha y hora
+
+Date and time settings
+Configuración de fecha y hora
+
+Date brightness
+Brillo de la fecha
+
+Date size
+Tamaño de la fecha
+
+Default
+Predeterminado
+
+Default apps
+Aplicaciones predeterminadas
+
+Delay
+Retraso
+
+Device batteries (AirPods, mouse...)
+Baterías de dispositivos (AirPods, mouse...)
+
+Device icons
+Iconos de dispositivos
+
+Dials that show a number, like your PC's CPU or a usage limit, on the bar or in place of an app's icon. Turning them on adds a Live icons page.
+Medidores que muestran un número, como la CPU de tu PC o un límite de uso, en la barra o en lugar del icono de una aplicación. Al activarlos se agrega la página Iconos dinámicos.
+
+Dials that show a number: on the bar on their own, or in place of an app's icon.
+Medidores que muestran un número: solos en la barra o en lugar del icono de una aplicación.
+
+Dials that show a number: usage from Home Assistant, a number any program writes, or this PC's values. Turn one on for a dial of its own:
+Medidores que muestran un número: uso desde Home Assistant, un número que escriba cualquier programa o los valores de este PC. Activa uno para tener su propio medidor:
+
+Dim icons
+Atenuar los iconos
+
+Dim tray icons
+Atenuar la bandeja
+
+Dim {d}%
+Atenuar {d}%
+
+Dims NimbleBar's own white text and icons.
+Atenúa el texto y los iconos blancos propios de NimbleBar.
+
+Disk space (the Windows drive)
+Espacio en disco (la unidad de Windows)
+
+Display~the screen, a page of Windows' settings
+Pantalla
+
+Divider
+Separador
+
+Do not disturb
+No molestar
+
+Do not disturb, on or off
+No molestar, activar o desactivar
+
+Done
+Listo
+
+Done rearranging
+Terminar de reorganizar
+
+Done. Save keeps this live icon itself, if it's new.
+Listo. Guardar conserva también el icono dinámico, si es nuevo.
+
+Downloading version {v}: {p}%
+Descargando la versión {v}: {p}%
+
+Drag a file onto an app to bring it forward
+Arrastrar un archivo sobre una aplicación para traerla al frente
+
+Drop icons here
+Suelta iconos aquí
+
+Drop pictures of your own in that folder and they show here.
+Pon tus propias imágenes en esa carpeta y aparecerán aquí.
+
+Each adds a page of its own while it's on. Nothing connects to a smart home until you set it up there.
+Cada una agrega su propia página mientras está activada. No se conecta con ningún hogar inteligente hasta que lo configures allí.
+
+Each is used with the themes of its mode. Leave it empty for the theme's own.
+Cada uno se usa con los temas de su modo. Déjalo vacío para usar el del propio tema.
+
+Each ring fills with a percent. Time gone, when given, shows behind it how much of a limit's time has passed, so using faster than that shows as ahead of pace.
+Cada anillo se llena según un porcentaje. El tiempo transcurrido, si se indica, muestra detrás qué parte del tiempo de un límite ha pasado; si el uso va más rápido, se ve como por encima del ritmo.
+
+Edge of the screen
+Borde de la pantalla
+
+Edit: {title}
+Editar: {title}
+
+Email & accounts
+Correo electrónico y cuentas
+
+Ember~a colour theme
+Brasa
+
+Emoji
+Emoji
+
+Empty for the device's own name
+Vacío para usar el nombre del propio dispositivo
+
+Empty ring
+Anillo vacío
+
+Empty uses the theme's greys; "accent" uses the theme's accent.
+Vacío usa los grises del tema; “accent” usa el color de énfasis del tema.
+
+Enable click and drag to rearrange icons
+Permitir reorganizar los iconos arrastrándolos
+
+End task
+Finalizar tarea
+
+Entity
+Entidad
+
+Ethernet
+Ethernet
+
+Every Windows pin is already here.
+Todos los anclados de Windows ya están aquí.
+
+Every app that has shown a tray icon, and where its icon goes.
+Todas las aplicaciones que han mostrado un icono en la bandeja y dónde va su icono.
+
+Every copy
+Todas las copias
+
+Every setting is back to how it starts, but your pins, smart home, live icons, menu items and devices. Apply or Save to keep it; Reset goes back.
+Toda la configuración vuelve a sus valores iniciales, salvo los anclados, el hogar inteligente, los iconos dinámicos, los elementos de menú y los dispositivos. Aplicar o Guardar la conserva; Restablecer la deshace.
+
+Everything on these pages is kept in nimblebar.ini, in the settings folder next to nimblebar.exe. Edit it while this window is closed: saving here writes these pages' settings over it.
+Todo lo de estas páginas se guarda en nimblebar.ini, en la carpeta settings, junto a nimblebar.exe. Edítalo con esta ventana cerrada: al guardar aquí se sobrescribe con la configuración de estas páginas.
+
+Extra data
+Datos adicionales
+
+Extra options
+Opciones adicionales
+
+Fan speeds and temperatures aren't here: Windows has no standard way to read them without the maker's driver or a hardware monitor program. Such a program, or a script, can write them to the live-values folder for a live icon to show.
+La velocidad de los ventiladores y las temperaturas no están aquí: Windows no tiene una forma estándar de leerlas sin el controlador del fabricante o un programa de supervisión de hardware. Un programa así, o un script, puede escribirlas en la carpeta de valores dinámicos para que las muestre un icono dinámico.
+
+Fan~the device
+Ventilador
+
+Far left
+Extremo izquierdo
+
+Features
+Funciones
+
+Fill in Home Assistant's address and token above to pick from a list.
+Rellena arriba la dirección y el token de Home Assistant para elegir de una lista.
+
+Fill in Home Assistant's address and token above, or pair a Hue bridge, to pick from a list.
+Rellena arriba la dirección y el token de Home Assistant, o empareja un puente Hue, para elegir de una lista.
+
+Find
+Buscar
+
+Find a setting
+Buscar una opción
+
+Find a setting  (Ctrl+F)
+Buscar una opción  (Ctrl+F)
+
+Find looks for the bridge on your network. To pair, press Pair, then the round button on top of the bridge within 30 seconds.
+Buscar localiza el puente en tu red. Para emparejarlo, presiona Emparejar y, antes de 30 segundos, el botón redondo de la parte superior del puente.
+
+Finish
+Finalizar
+
+Finish with defaults
+Finalizar con los valores predeterminados
+
+Focus
+Concentración
+
+Focus session
+Sesión de concentración
+
+Focused
+Activa
+
+Focused brightness
+Brillo de la activa
+
+Fog~a colour theme
+Niebla
+
+Follow Windows light and dark mode
+Seguir el modo claro y oscuro de Windows
+
+Follow pins made in Windows
+Seguir los anclados hechos en Windows
+
+Fonts
+Fuentes
+
+For developers
+Para desarrolladores
+
+Forget
+Olvidar
+
+Forget {profile}
+Olvidar {profile}
+
+Found a bridge at {one}. Press Pair next.
+Se encontró un puente en {one}. Ahora presiona Emparejar.
+
+Found {n} bridges; using {first}. Type another's address to use it instead.
+Se encontraron {n} puentes; se usa {first}. Escribe la dirección de otro para usarlo en su lugar.
+
+Free software under the GNU General Public License, version 3 or later: you may share and change it under that licence. It comes with no warranty. The licence is the file LICENSE, next to nimblebar.exe.
+Software libre bajo la Licencia Pública General de GNU, versión 3 o posterior: puedes compartirlo y modificarlo según esa licencia. No tiene ninguna garantía. La licencia es el archivo LICENSE, junto a nimblebar.exe.
+
+Frequent
+Frecuentes
+
+From the Home Assistant phone app. The second is optional: the level is greyed while it's off.
+De la aplicación de Home Assistant del teléfono. El segundo es opcional: el nivel se atenúa cuando está desactivado.
+
+From the bottom
+Desde abajo
+
+GPU memory
+Memoria de la GPU
+
+Game Mode
+Modo de juego
+
+Gaming
+Juegos
+
+Gaming, Work, Before the big change...
+Juegos, Trabajo, Antes del gran cambio...
+
+Gets brightness and colour temperature sliders on the bar. Pick lists your lights.
+Recibe en la barra controles deslizantes de brillo y temperatura de color. Elegir muestra tus luces.
+
+GitHub answered with an error (HTTP {s})
+GitHub respondió con un error (HTTP {s})
+
+GitHub takes no more questions from this address for now. Try again in an hour
+GitHub no acepta más consultas desde esta dirección por ahora. Inténtalo de nuevo en una hora
+
+GitHub's answer couldn't be read
+No se pudo leer la respuesta de GitHub
+
+Global scale
+Escala general
+
+Graphics
+Gráficos
+
+Graphite~a colour theme
+Grafito
+
+Green~a colour theme
+Verde
+
+Group windows of the same app
+Agrupar las ventanas de la misma aplicación
+
+Group {n}
+Grupo {n}
+
+Grouping
+Agrupación
+
+Groups
+Grupos
+
+Grow
+Crecer
+
+Headphones
+Auriculares
+
+Helper~a kind of thing in Home Assistant
+Ayudante
+
+Hidden
+Oculto
+
+Hidden icons' arrow
+Flecha de iconos ocultos
+
+Hide from the switcher
+Ocultar del selector
+
+Hide in overflow
+Ocultar en el desbordamiento
+
+Hides until needed
+Se oculta
+
+High contrast~a colour theme
+Contraste alto
+
+Home Assistant
+Home Assistant
+
+Home Assistant didn't answer: {e}
+Home Assistant no respondió: {e}
+
+Home Assistant didn't give its list
+Home Assistant no entregó su lista
+
+Home Assistant refused the token. Make a new one and try again.
+Home Assistant rechazó el token. Crea uno nuevo e inténtalo de nuevo.
+
+Home Assistant: {e}
+Home Assistant: {e}
+
+Home Assistant: {e}.
+Home Assistant: {e}.
+
+How a button shows that its app is starting, from the click until its window appears. Each example plays here.
+Cómo muestra un botón que su aplicación se está iniciando, desde el clic hasta que aparece su ventana. Cada ejemplo se reproduce aquí.
+
+How every live icon looks
+Aspecto de todos los iconos dinámicos
+
+Humidifier
+Humidificador
+
+Icon
+Icono
+
+Icon brightness...
+Brillo del icono...
+
+Icon maker
+Creador de iconos
+
+Icon saved. It's in settings\tray-icons, next to nimblebar.exe.
+Icono guardado. Está en settings\tray-icons, junto a nimblebar.exe.
+
+Icon size
+Tamaño de los iconos
+
+Icons for the device buttons at the bottom of the volume panel. Hidden leaves a device out of the switcher; choosing an icon brings it back.
+Iconos para los botones de dispositivos de la parte inferior del panel de volumen. Oculto deja un dispositivo fuera del selector; al elegir un icono, vuelve.
+
+Icons in a group sit side by side. Behind its own arrow, a group shows as one button that opens it.
+Los iconos de un grupo se colocan uno al lado del otro. Detrás de su propia flecha, un grupo se muestra como un solo botón que lo abre.
+
+If you've used NimbleBar before and made a backup of its settings.
+Si ya has usado NimbleBar y guardaste una copia de su configuración.
+
+Import a backup
+Importar una copia
+
+Import a backup...
+Importar una copia...
+
+Import my Windows pins
+Importar mis anclados de Windows
+
+In place of the icon of: {users}.
+En lugar del icono de: {users}.
+
+Include ones used in the last month
+Incluir los usados en el último mes
+
+Inner ring
+Anillo interior
+
+Install and restart
+Instalar y reiniciar
+
+Installed apps
+Aplicaciones instaladas
+
+Inward
+Hacia dentro
+
+It couldn't be copied to {dir}: {e}
+No se pudo copiar en {dir}: {e}
+
+It searches apps and Windows Settings pages. It takes effect after saving.
+Busca aplicaciones y páginas de Configuración de Windows. Surte efecto después de guardar.
+
+It starts as a copy of the set on the bar now and goes on the bar, to change from there.
+Empieza como una copia del conjunto que está ahora en la barra y pasa a la barra, para cambiarlo desde ahí.
+
+It's told apart from the other {name} by {line}, which stays the same when it restarts.
+Se distingue del otro {name} por {line}, que no cambia cuando se reinicia.
+
+Its letters and colours
+Sus letras y colores
+
+Its time gone
+Su tiempo transcurrido
+
+Its tray icon in the corner
+Su icono de la bandeja en la esquina
+
+JSON merged into the call to Home Assistant. Usually empty; not used for Hue.
+JSON que se combina con la llamada a Home Assistant. Normalmente vacío; no se usa con Hue.
+
+Join
+Conectarse
+
+Join {ssid}
+Conectarse a {ssid}
+
+Keep the open panel when the pointer clips the next button's corner
+Mantener el panel abierto cuando el puntero roza la esquina del botón contiguo
+
+Kept as it is now, with every page's settings, to come back to from Versions. What's pinned isn't part of a version: that's a pin set, on the Apps page.
+Se guarda como está ahora, con la configuración de todas las páginas, para volver a ella desde Versiones. Lo que está anclado no forma parte de una versión: eso es un conjunto de anclados, en la página Aplicaciones.
+
+Kept as “{name}”. It's under Versions.
+Guardada como “{name}”. Está en Versiones.
+
+Keyboard language
+Idioma del teclado
+
+Keyboard language, with two or more
+Idioma del teclado, si hay dos o más
+
+Label
+Etiqueta
+
+Language
+Idioma
+
+Language & region
+Idioma y región
+
+Laptop battery
+Batería del portátil
+
+Left
+Izquierda
+
+Left edge
+Borde izquierdo
+
+Left of {name}
+A la izquierda de {name}
+
+Left to right on the bar, top to bottom here. The arrows move one; the picture above shows it. Ones that are off keep their place for when they're on.
+De izquierda a derecha en la barra, de arriba abajo aquí. Las flechas mueven un elemento; la imagen de arriba lo muestra. Los desactivados conservan su lugar para cuando se activen.
+
+Left-click
+Clic izquierdo
+
+Letter
+Letra
+
+Letters
+Letras
+
+Letters or emoji
+Letras o emoji
+
+Letters' colour
+Color de las letras
+
+Light
+Luz
+
+Light brightness
+Brillo de la luz
+
+Light colour temperature
+Temperatura de color de la luz
+
+Light mode
+Modo claro
+
+Light~a colour theme
+Claro
+
+Light~a lamp
+Luz
+
+Lines under apps
+Líneas debajo de las aplicaciones
+
+Live icons
+Iconos dinámicos
+
+Live icons' sensors
+Sensores de los iconos dinámicos
+
+Live icons: dials that show a number
+Iconos dinámicos: medidores que muestran un número
+
+Live-values folder: {v}
+Carpeta de valores dinámicos: {v}
+
+Live: {name}
+Dinámico: {name}
+
+Loaded {label}. Apply or Save to keep it; Reset goes back.
+Se cargó {label}. Aplicar o Guardar lo conserva; Restablecer lo deshace.
+
+Location
+Ubicación
+
+Lock screen
+Pantalla de bloqueo
+
+Log reveal and hide timings
+Registrar los tiempos de aparición y ocultación
+
+Looking for a Hue bridge...
+Buscando un puente Hue...
+
+Looking for a newer version...
+Buscando una versión más reciente...
+
+Magnifier
+Lupa
+
+Main light
+Luz principal
+
+Make an icon...
+Crear un icono...
+
+Make it
+Crear
+
+Master~the volume of everything
+General
+
+Media brightness
+Brillo multimedia
+
+Media controls
+Controles multimedia
+
+Media player
+Reproductor multimedia
+
+Memory
+Memoria
+
+Menu item {i} needs a name and something to open.
+El elemento de menú {i} necesita un nombre y algo que abrir.
+
+Microphone in use
+Micrófono en uso
+
+Microphone privacy
+Privacidad del micrófono
+
+Microphone, while an app uses it
+Micrófono, mientras una aplicación lo usa
+
+Middle-click an app
+Clic central en una app
+
+Mobile hotspot
+Zona con cobertura inalámbrica móvil
+
+Mobile network
+Red móvil
+
+Mode
+Modo
+
+Monitors
+Monitores
+
+More app settings
+Más opciones de aplicaciones
+
+More apps
+Más aplicaciones
+
+More clock and battery settings
+Más opciones de reloj y batería
+
+More live icon settings
+Más opciones de iconos dinámicos
+
+More settings: theme, colours, sizes
+Más opciones: tema, colores, tamaños
+
+More smart home settings
+Más opciones de hogar inteligente
+
+More sound settings
+Más opciones de sonido
+
+More tray icon settings
+Más opciones de iconos de la bandeja
+
+Mouse
+Mouse
+
+Mouse pointer
+Puntero del mouse
+
+Moving from one button to the next switches panels at once. With this on, the top corner of the button beside the open panel's own is rounded off: crossing it on the way up to the panel keeps that panel open.
+Al pasar de un botón al siguiente, los paneles cambian al instante. Con esta opción, se redondea la esquina superior del botón contiguo al del panel abierto: si la cruzas al subir hacia el panel, este sigue abierto.
+
+Multitasking
+Multitarea
+
+Mute {name}
+Silenciar {name}
+
+Name
+Nombre
+
+Name the new set
+Nombre del conjunto nuevo
+
+Name this version
+Nombre de esta versión
+
+Names when the pointer rests on an app or a tray icon
+Nombres al detener el puntero sobre una aplicación o un icono de la bandeja
+
+Narrator
+Narrador
+
+Network
+Red
+
+Network & internet
+Red e Internet
+
+Network settings
+Configuración de red
+
+Never dim
+No atenuar nunca
+
+Never dimmed
+No atenuar nunca
+
+Never group
+No agrupar nunca
+
+New group ({new_name})
+Nuevo grupo ({new_name})
+
+New group...
+Nuevo grupo...
+
+New pin set...
+Nuevo conjunto de anclados...
+
+New window
+Nueva ventana
+
+Next
+Siguiente
+
+Next month
+Mes siguiente
+
+Next track
+Pista siguiente
+
+Night Paper~a colour theme
+Papel nocturno
+
+Night light
+Luz nocturna
+
+Night light and do not disturb open their Windows settings page where they can't be switched from here. Right-click always opens it.
+Luz nocturna y No molestar abren su página de Configuración de Windows cuando no se pueden cambiar desde aquí. El clic derecho siempre la abre.
+
+Night light, on or off
+Luz nocturna, activar o desactivar
+
+NimbleBar backups
+Copias de NimbleBar
+
+NimbleBar can't read its settings file, so the settings window stays closed and the file is left as it is.\n\n{path}\n{why}\n\nIf you edited it by hand, save it as UTF-8 text and restart NimbleBar. Or move the file somewhere else and restart NimbleBar to start again from the defaults.
+NimbleBar no puede leer su archivo de configuración, así que la ventana de configuración sigue cerrada y el archivo se deja como está.\n\n{path}\n{why}\n\nSi lo editaste a mano, guárdalo como texto UTF-8 y reinicia NimbleBar. O mueve el archivo a otro lugar y reinicia NimbleBar para empezar de nuevo con los valores predeterminados.
+
+NimbleBar can't use this picture:\n{file}\n\n{e}
+NimbleBar no puede usar esta imagen:\n{file}\n\n{e}
+
+NimbleBar couldn't reset its appearance: {e}
+NimbleBar no pudo restablecer su apariencia: {e}
+
+NimbleBar couldn't restart: {e}.
+NimbleBar no pudo reiniciarse: {e}.
+
+NimbleBar is closed and the Windows taskbar is back.\n\nIf it still isn't showing, restart Windows Explorer: Ctrl+Shift+Esc, then Restart on Windows Explorer (docs\TROUBLESHOOTING.md has the details).
+NimbleBar se ha cerrado y la barra de tareas de Windows ha vuelto.\n\nSi aún no aparece, reinicia el Explorador de Windows: Ctrl+Mayús+Esc y luego Reiniciar en Explorador de Windows (los detalles están en docs\TROUBLESHOOTING.md).
+
+NimbleBar is running with the basics.\n\nThere's more when you want it: smart home buttons, a volume slider on the bar, its own Start menu and more. Right-click an empty part of the bar, choose NimbleBar settings: Your bar shows every part the bar can have.
+NimbleBar está funcionando con lo básico.\n\nHay más cuando lo quieras: botones de hogar inteligente, un control de volumen en la barra, su propio menú Inicio y más. Haz clic con el botón derecho en una parte vacía de la barra y elige Configuración de NimbleBar: Tu barra muestra todas las partes que puede tener.
+
+NimbleBar settings
+Configuración de NimbleBar
+
+NimbleBar {version} is out...
+NimbleBar {version} ya está disponible...
+
+NimbleBar's appearance is back to its defaults. Pins, Home Assistant and your other settings are unchanged.\n\n{saved}
+La apariencia de NimbleBar ha vuelto a los valores predeterminados. Los anclados, Home Assistant y el resto de la configuración no han cambiado.\n\n{saved}
+
+NimbleBar's folder can't be written to ({e})
+No se puede escribir en la carpeta de NimbleBar ({e})
+
+NimbleBar's log says what it did and why: what to look at when something seems wrong.
+El registro de NimbleBar dice qué hizo y por qué: es lo que hay que mirar cuando algo parece ir mal.
+
+NimbleBar's own Start menu, on the Windows key too
+El menú Inicio propio de NimbleBar, también con la tecla Windows
+
+No answer from this network
+Esta red no responde
+
+No apps on the bar right now.
+No hay aplicaciones en la barra ahora mismo.
+
+No apps or settings match
+No coincide ninguna aplicación ni opción
+
+No audio device
+No hay ningún dispositivo de audio
+
+No bridge answered. Type its address: the Hue app shows it under Settings, My Hue system, the bridge.
+No respondió ningún puente. Escribe su dirección: la aplicación Hue la muestra en Ajustes, Mi sistema Hue, el puente.
+
+No buttons yet. Add one.
+Aún no hay botones. Agrega uno.
+
+No group
+Sin grupo
+
+No icon
+Sin icono
+
+No icons here
+Aquí no hay iconos
+
+No icons match. Try another word.
+No coincide ningún icono. Prueba con otra palabra en inglés.
+
+No internet
+Sin Internet
+
+No items yet. Add one.
+Aún no hay elementos. Agrega uno.
+
+No live icons yet. Turn on one of this PC's above, or add one.
+Aún no hay iconos dinámicos. Activa arriba uno de los de este PC o agrega uno.
+
+No paired Bluetooth headphones or speakers found.
+No se encontraron auriculares ni altavoces Bluetooth emparejados.
+
+No pinned apps. Right-click an app on the bar to pin it.
+No hay aplicaciones ancladas. Haz clic con el botón derecho en una aplicación de la barra para anclarla.
+
+No setting matches “{words}”.
+Ninguna opción coincide con “{words}”.
+
+No tray icons seen yet.
+Aún no se ha visto ningún icono de la bandeja.
+
+No version has been published yet
+Aún no se ha publicado ninguna versión
+
+None
+Ninguna
+
+None~no movement when an app starts
+Ninguna
+
+Not backed up: {e}.
+No se hizo la copia: {e}.
+
+Not connected
+No conectado
+
+Not encrypted
+Sin cifrar
+
+Not here
+No está aquí
+
+Not imported: {e}.
+No se importó: {e}.
+
+Not in place of any app's icon yet.
+Aún no ocupa el lugar del icono de ninguna aplicación.
+
+Not in range
+Fuera del alcance
+
+Not joined: check the password
+Sin conexión: comprueba la contraseña
+
+Not paired yet.
+Aún no emparejado.
+
+Not running
+No está en ejecución
+
+Not running; last seen today
+No está en ejecución; visto por última vez hoy
+
+Not running; last seen yesterday
+No está en ejecución; visto por última vez ayer
+
+Not running; last seen {d} days ago
+No está en ejecución; visto por última vez hace {d} días
+
+Nothing
+Nada
+
+Nothing by that name fits here.
+Aquí no sirve nada con ese nombre.
+
+Nothing chosen yet
+Aún no se ha elegido nada
+
+Nothing found that fits here.
+No se encontró nada que sirva aquí.
+
+Notifications
+Notificaciones
+
+Notifications button
+Botón de notificaciones
+
+Now playing in the volume panel
+Lo que se está reproduciendo, en el panel de volumen
+
+Now the app that shares a button with {a}.
+Ahora, la aplicación que comparte botón con {a}.
+
+Off
+Desactivado
+
+Offer Bluetooth devices that aren't connected
+Ofrecer dispositivos Bluetooth que no están conectados
+
+On
+Activado
+
+On hover
+Al pasar el puntero
+
+On its own it's information only: clicking it does nothing. In place of an app's icon, the app's button shows the number and still opens the app. For a tray app, Shift+right-click its icon on the bar.
+Solo en la barra es informativo: al hacer clic no pasa nada. En lugar del icono de una aplicación, el botón de esta muestra el número y sigue abriéndola. Para una aplicación de la bandeja, haz Mayús+clic derecho en su icono de la barra.
+
+On right-click
+Con clic derecho
+
+On screen, maximised windows stop at it, and it gives way to a full-screen video or game. Hidden, it comes up when the pointer touches its edge of the screen.
+Si está en pantalla, las ventanas maximizadas llegan hasta ella, y cede el paso a un vídeo o juego a pantalla completa. Si está oculta, aparece cuando el puntero toca su borde de la pantalla.
+
+On the bar
+En la barra
+
+On the bar now
+Ahora en la barra
+
+On the bar on its own, as a dial
+Solo en la barra, como un medidor
+
+One file with all your settings, pins, icons and saved versions, as last saved. It also holds your smart home keys, so keep it to yourself. Files you keep outside NimbleBar's own folders aren't in it.
+Un archivo con toda tu configuración, aplicaciones ancladas, iconos y versiones guardadas, tal como se guardaron por última vez. También contiene las claves de tu hogar inteligente, así que no lo compartas. No incluye los archivos que tengas fuera de las carpetas de NimbleBar.
+
+Only this icon. Turned off, it looks like every other live icon again.
+Solo este icono. Al desactivarlo, vuelve a verse como los demás iconos dinámicos.
+
+Only this one
+Solo este
+
+Opacity
+Opacidad
+
+Open
+Abrir
+
+Open nimblebar.ini
+Abrir nimblebar.ini
+
+Open page ›
+Abrir página ›
+
+Open the icons folder
+Abrir la carpeta de iconos
+
+Open the live-values folder
+Abrir la carpeta de valores dinámicos
+
+Open the log
+Abrir el registro
+
+Opens
+Abre
+
+Opens Windows' Task View: every open window, and your desktops.
+Abre la Vista de tareas de Windows: todas las ventanas abiertas y tus escritorios.
+
+Open~a network without a password
+Abierta
+
+Optional features
+Características opcionales
+
+Optional: sensor.name or value.name
+Opcional: sensor.name o value.name
+
+Or drag it along the bar above. Parts beside each other never overlap; the apps take the room that's left.
+O arrástralo por la barra de arriba. Las partes contiguas nunca se superponen; las aplicaciones ocupan el espacio que queda.
+
+Order: the arrows, or drag icons on the bar. Shift+right-click an icon on the bar for a quick hide.
+Orden: las flechas, o arrastra los iconos en la barra. Mayús+clic derecho en un icono de la barra lo oculta rápidamente.
+
+Other monitors
+Otros monitores
+
+Other monitors show only their own windows
+Los otros monitores muestran solo sus propias ventanas
+
+Outer ring
+Anillo exterior
+
+Outline the corner dead zones on the bar
+Marcar las zonas muertas de las esquinas en la barra
+
+Output devices
+Dispositivos de salida
+
+Output devices on the bar, to switch with one click
+Dispositivos de salida en la barra, para cambiar con un clic
+
+Output devices, to switch with one click
+Dispositivos de salida, para cambiar con un clic
+
+Overflow
+Desbordamiento
+
+Own icon
+Icono propio
+
+Own, -{d}%
+Propio, -{d}%
+
+Own, bright
+Propio, brillante
+
+Padding
+Relleno
+
+Pair
+Emparejar
+
+Pair a Hue bridge above to pick from a list.
+Empareja arriba un puente Hue para elegir de una lista.
+
+Pair a new device
+Emparejar un dispositivo nuevo
+
+Paired with the bridge. Pick its lights and scenes below, then Save.
+Emparejado con el puente. Elige abajo sus luces y escenas, y luego Guardar.
+
+Paired, but couldn't save the key: {e}.
+Emparejado, pero no se pudo guardar la clave: {e}.
+
+Paired. {n} lights, rooms and scenes to pick from below.
+Emparejado. Abajo puedes elegir entre {n} luces, habitaciones y escenas.
+
+Panels on hover
+Paneles al pasar el puntero
+
+Paper~a colour theme
+Papel
+
+Password
+Contraseña
+
+Password for {ssid}
+Contraseña de {ssid}
+
+Paste a long-lived access token
+Pega un token de acceso de larga duración
+
+Pause
+Pausar
+
+Pause and reconnect when Bluetooth headphones drop out
+Pausar y volver a conectar si se cortan los auriculares Bluetooth
+
+Pauses what's playing, reconnects them, and carries on if they're back within 10 minutes. Works with any Bluetooth headphones or speaker.
+Pausa lo que se está reproduciendo, los vuelve a conectar y continúa si regresan en menos de 10 minutos. Funciona con cualquier auricular o altavoz Bluetooth.
+
+Peek at the desktop on the corner strip
+Ver el escritorio desde la franja de la esquina
+
+Pen & Windows Ink
+Lápiz y Windows Ink
+
+Personalization
+Personalización
+
+Philips Hue
+Philips Hue
+
+Phone
+Teléfono
+
+Phone at home
+Teléfono en casa
+
+Phone battery
+Batería del teléfono
+
+Pick
+Elegir
+
+Pick a part of the bar to turn its pieces on or off, or drag it to move it.
+Elige una parte de la barra para activar o desactivar sus elementos, o arrástrala para moverla.
+
+Pictures
+Imágenes
+
+Pictures in your icons folder. Drop more in and they show here at once.
+Imágenes de tu carpeta de iconos. Pon más en ella y aparecerán aquí al momento.
+
+Pin on every pin set
+Anclar en todos los conjuntos
+
+Pin set: {n}
+Conjunto de anclados: {n}
+
+Pin set: {n}  ✓
+Conjunto de anclados: {n}  ✓
+
+Pin sets
+Conjuntos de anclados
+
+Pin to taskbar
+Anclar a la barra de tareas
+
+Pin to this list
+Anclar a esta lista
+
+Pinned
+Anclado
+
+Pinned in “{pin_set}”
+Anclado en “{pin_set}”
+
+Place
+Posición
+
+Place {n} of {of}
+Posición {n} de {of}
+
+Play
+Reproducir
+
+Power & battery
+Inicio/apagado y batería
+
+Power & battery settings
+Configuración de inicio/apagado y batería
+
+Press the round button on top of the bridge now (30 seconds)...
+Presiona ahora el botón redondo de la parte superior del puente (30 segundos)...
+
+Previous month
+Mes anterior
+
+Previous track
+Pista anterior
+
+Previous, play and next while something plays
+Anterior, reproducir y siguiente mientras se reproduce algo
+
+Printers & scanners
+Impresoras y escáneres
+
+Privacy & security
+Privacidad y seguridad
+
+Programs
+Programas
+
+Programs and files
+Programas y archivos
+
+Proxy
+Proxy
+
+Pulse
+Pulso
+
+Put NimbleBar's colours, sizes, brightness and icon dimming back to their defaults?\n\nPins, Home Assistant and your other settings stay. The old settings are kept as a backup in the data folder next to nimblebar.exe, and NimbleBar restarts.
+¿Restablecer los colores, los tamaños, el brillo y la atenuación de iconos de NimbleBar a sus valores predeterminados?\n\nLos anclados, Home Assistant y el resto de la configuración se conservan. La configuración anterior se guarda como copia de seguridad en la carpeta data, junto a nimblebar.exe, y NimbleBar se reinicia.
+
+Quick settings
+Configuración rápida
+
+Quick settings: a panel of the above and more
+Configuración rápida: un panel con lo anterior y más
+
+Quick start
+Inicio rápido
+
+Quick start isn't recommended: it starts with the basics only. You can set the rest up later in Settings.
+No se recomienda el inicio rápido: empieza solo con lo básico. Puedes configurar el resto más adelante en Configuración.
+
+Quit NimbleBar
+Salir de NimbleBar
+
+Reading the list...
+Leyendo la lista...
+
+Rearrange these buttons
+Reorganizar estos botones
+
+Recent
+Recientes
+
+Recovery
+Recuperación
+
+Red~a colour theme
+Rojo
+
+Remote Desktop
+Escritorio remoto
+
+Remote~a remote control
+Control remoto
+
+Remove
+Quitar
+
+Remove button
+Quitar botón
+
+Remove divider
+Quitar separador
+
+Remove from this list
+Quitar de esta lista
+
+Remove spacer
+Quitar espaciador
+
+Remove this icon
+Quitar este icono
+
+Removed the pin set “{name}”. Its file is kept in settings\pin-sets\removed, next to nimblebar.exe.
+Se quitó el conjunto de anclados “{name}”. Su archivo se conserva en settings\pin-sets\removed, junto a nimblebar.exe.
+
+Rename
+Cambiar nombre
+
+Replace
+Reemplazar
+
+Replace NimbleBar's settings and pins with the ones in this backup?\n\n{file}\n\nWhat you have now is kept as a backup in the data folder next to nimblebar.exe, and NimbleBar restarts.\n\nSettings can hold commands to run, so import only a backup you trust.
+¿Reemplazar la configuración y las aplicaciones ancladas de NimbleBar por las de esta copia?\n\n{file}\n\nLo que tienes ahora se guarda como copia en la carpeta data, junto a nimblebar.exe, y NimbleBar se reinicia.\n\nLa configuración puede contener comandos que se ejecutan, así que importa solo una copia de confianza.
+
+Reset
+Restablecer
+
+Reset all settings
+Restablecer toda la configuración
+
+Reset appearance
+Restablecer apariencia
+
+Reset appearance to defaults
+Restablecer la apariencia predeterminada
+
+Restart NimbleBar
+Reiniciar NimbleBar
+
+Restart NimbleBar to use: {what}.
+Reinicia NimbleBar para usar: {what}.
+
+Restart now
+Reiniciar ahora
+
+Restore puts the light back to what the sliders last set.
+Restaurar devuelve la luz a lo último que fijaron los controles deslizantes.
+
+Restore sliders
+Restaurar controles
+
+Reveal over borderless games
+Mostrar sobre juegos sin bordes
+
+Reveal timings in the log
+Tiempos de aparición en el registro
+
+Right
+Derecha
+
+Right edge
+Borde derecho
+
+Right of {name}
+A la derecha de {name}
+
+Right-click
+Clic derecho
+
+Right-click an app on the bar, Change icon, to change one. A live icon's look and what it shows are on the Live icons page.
+Haz clic con el botón derecho en una aplicación de la barra y elige Cambiar icono para cambiar uno. El aspecto de un icono dinámico y lo que muestra están en la página Iconos dinámicos.
+
+Right-click an app on the bar, Change icon, to change one. Live icons are turned off, so apps given one show their own icon.
+Haz clic con el botón derecho en una aplicación de la barra y elige Cambiar icono para cambiar uno. Los iconos dinámicos están desactivados, así que las aplicaciones que tienen uno muestran su propio icono.
+
+Right-click opens them either way.
+El clic derecho los abre en ambos casos.
+
+Room
+Habitación
+
+Rounded square
+Cuadrado redondeado
+
+Run it
+Ejecutar
+
+Running
+En ejecución
+
+Runs
+Ejecuta
+
+Same as Windows
+Igual que Windows
+
+Same as all app icons
+Como todos los iconos de aplicaciones
+
+Same as all tray icons
+Como todos los iconos de la bandeja
+
+Saturation
+Saturación
+
+Save and exit
+Guardar y salir
+
+Save it
+Guardar
+
+Save these settings with a name...
+Guardar esta configuración con un nombre...
+
+Save your changes to NimbleBar's settings?\n\nNo puts the bar back the way it was.
+¿Guardar los cambios en la configuración de NimbleBar?\n\nNo deja la barra como estaba.
+
+Saved
+Guardado
+
+Saved networks ({known})
+Redes guardadas ({known})
+
+Saved.
+Guardado.
+
+Saved. Restart to use the changes named at the top.
+Guardado. Reinicia para usar los cambios indicados arriba.
+
+Saving...
+Guardando...
+
+Scales the whole bar: icons, clock, spacing and height. The app and tray icons have sizes of their own too.
+Cambia la escala de toda la barra: iconos, reloj, espaciado y altura. Los iconos de aplicaciones y de la bandeja tienen además sus propios tamaños.
+
+Scene
+Escena
+
+School, Work, Gaming...
+Clase, Trabajo, Juegos...
+
+Script
+Script
+
+Search apps and settings
+Buscar aplicaciones y configuración
+
+Search icons: light, fan, power...
+Buscar iconos (en inglés): light, fan, power...
+
+Select a button to change its icon, label, entity or mode. Drag the handles to reorder.
+Selecciona un botón para cambiar su icono, etiqueta, entidad o modo. Arrastra los controladores para reordenar.
+
+Send to phone
+Enviar al teléfono
+
+Sensor
+Sensor
+
+Sepia~a colour theme
+Sepia
+
+Set it up (recommended), about 2 minutes
+Configurar (recomendado), unos 2 minutos
+
+Set up smart home
+Configurar hogar inteligente
+
+Settings
+Configuración
+
+Shift switches
+Mayús cambia
+
+Show below
+Mostrar por debajo de
+
+Show desktop
+Mostrar escritorio
+
+Show hidden icons
+Mostrar iconos ocultos
+
+Show on taskbar
+Mostrar en la barra de tareas
+
+Show parts that are off
+Mostrar las partes desactivadas
+
+Show window titles
+Mostrar los títulos de las ventanas
+
+Showing the bar
+Aparición de la barra
+
+Shown
+Visible
+
+Shown only when there's something to show
+Se muestra solo cuando hay algo que mostrar
+
+Shown when you hover over the button
+Se muestra al pasar el puntero sobre el botón
+
+Sign-in needed
+Hay que iniciar sesión
+
+Sign-in options
+Opciones de inicio de sesión
+
+Siren
+Sirena
+
+Size
+Tamaño
+
+Slate~a colour theme
+Pizarra
+
+Slider width
+Ancho del control
+
+Sliders open
+Abrir controles
+
+Smart home
+Hogar inteligente
+
+Smart home buttons and light sliders (Home Assistant, Philips Hue)
+Botones de hogar inteligente y controles deslizantes de luz (Home Assistant, Philips Hue)
+
+Solarized dark~a colour theme
+Solarized oscuro
+
+Sound
+Sonido
+
+Sound devices
+Dispositivos de sonido
+
+Spacer
+Espaciador
+
+Speaker
+Altavoz
+
+Start
+Inicio
+
+Start button
+Botón Inicio
+
+Start over
+Empezar de nuevo
+
+Start with Windows
+Iniciar con Windows
+
+Starting an app
+Al iniciar una aplicación
+
+Startup
+Arranque
+
+Startup apps
+Aplicaciones de inicio
+
+Stays on screen
+Siempre en pantalla
+
+Storage
+Almacenamiento
+
+Sweep
+Barrido
+
+Switch the microphone too, when the device has one
+Cambiar también el micrófono, si el dispositivo tiene uno
+
+Switch windows
+Cambiar de ventana
+
+Switching devices
+Cambio de dispositivo
+
+Switch~a device that is switched on and off
+Interruptor
+
+System control
+Control del sistema
+
+System sounds
+Sonidos del sistema
+
+Take out {a}
+Sacar {a}
+
+Task Manager
+Administrador de tareas
+
+Task View
+Vista de tareas
+
+Task view
+Vista de tareas
+
+Taskbar
+Barra de tareas
+
+Tasks
+Tareas
+
+Text size
+Tamaño del texto
+
+That app shows its own icon again.
+Esa aplicación vuelve a mostrar su propio icono.
+
+The Hue bridge's address should look like 192.168.1.30.
+La dirección del puente Hue debe ser como 192.168.1.30.
+
+The arrow that opens the icons put away: on the tray's left or its right.
+La flecha que abre los iconos apartados: a la izquierda o a la derecha de la bandeja.
+
+The backup wasn't imported: {e}.
+La copia no se importó: {e}.
+
+The bar
+La barra
+
+The bar colour should look like #0F0F10.
+El color de la barra debe ser como #0F0F10.
+
+The bar is busy; try again.
+La barra está ocupada; inténtalo de nuevo.
+
+The bridge's button wasn't pressed in time. Press Pair to try again.
+No se presionó el botón del puente a tiempo. Presiona Emparejar para volver a intentarlo.
+
+The clock's size, and which batteries show on the bar.
+El tamaño del reloj y qué baterías se muestran en la barra.
+
+The first {n} of the {all} pictures in your icons folder. Choose a file reaches the rest.
+Las primeras {n} de las {all} imágenes de tu carpeta de iconos. Con Elegir un archivo se llega al resto.
+
+The icon plus the room around it, so it sets the gap between apps.
+El icono más el espacio que lo rodea; por tanto, fija la separación entre aplicaciones.
+
+The old settings are saved in the data folder next to nimblebar.exe as:\n{n}
+La configuración anterior se ha guardado en la carpeta data, junto a nimblebar.exe, como:\n{n}
+
+The outlines show, in red, the corner of each hover button that keeps a neighbour's panel open.
+Los contornos muestran en rojo la esquina de cada botón que mantiene abierto el panel de un botón contiguo.
+
+The phone comes from Home Assistant: set its sensor on the Smart home page. Greyed while the phone is out.
+El teléfono viene de Home Assistant: indica su sensor en la página Hogar inteligente. Se atenúa cuando el teléfono está fuera de casa.
+
+The pin set on the bar stays. Use another one first, then remove this.
+El conjunto de anclados que está en la barra se queda. Usa otro primero y luego quita este.
+
+The system control icons (Wi-Fi, Bluetooth, volume and the rest) can go dimmer still.
+Los iconos de control del sistema (Wi-Fi, Bluetooth, volumen y los demás) se pueden atenuar aún más.
+
+The time and date follow your Windows region settings: 12 or 24 hour, and the short date.
+La hora y la fecha siguen la configuración regional de Windows: 12 o 24 horas y la fecha corta.
+
+The time and date, as your Windows region settings write them.
+La hora y la fecha, tal como las escribe la configuración regional de Windows.
+
+The whole bar
+Toda la barra
+
+Theme
+Tema
+
+Theme, colours and sizes.
+Tema, colores y tamaños.
+
+Themes
+Temas
+
+There were no settings files to change.
+No había archivos de configuración que cambiar.
+
+There's a pin set called “{name}” already.
+Ya hay un conjunto de anclados llamado “{name}”.
+
+These show at the top when you right-click the bar.
+Aparecen arriba al hacer clic con el botón derecho en la barra.
+
+Thickness
+Grosor
+
+This PC
+Este PC
+
+This PC: {label}
+Este PC: {label}
+
+This copy of NimbleBar was built without smart home support.
+Esta copia de NimbleBar se compiló sin la función de hogar inteligente.
+
+This icon goes on every {name} in the tray: nothing tells these copies apart (same program, same app id, same command line).
+Este icono se aplica a todos los {name} de la bandeja: nada distingue esas copias (mismo programa, mismo identificador de aplicación, misma línea de comandos).
+
+This icon goes on {name} in the tray, every time it runs.
+Este icono se aplica a {name} en la bandeja, cada vez que se ejecute.
+
+This icon goes on {name}'s button on the bar.
+Este icono se aplica al botón de {name} en la barra.
+
+This icon's own colours. Empty ones use the colours set for every live icon, further down.
+Los colores propios de este icono. Los vacíos usan los colores fijados para todos los iconos dinámicos, más abajo.
+
+This is version {this}, the newest.
+Esta es la versión {this}, la más reciente.
+
+This is version {this}.
+Esta es la versión {this}.
+
+This one belongs to the window "{t}".
+Este pertenece a la ventana “{t}”.
+
+Tick any others you use. In the switcher, a click on one connects it and switches to it. Right-click any device there to hide it.
+Marca los demás que uses. En el selector, al hacer clic en uno se conecta y se cambia a él. Haz clic con el botón derecho en un dispositivo para ocultarlo.
+
+Time gone
+Tiempo transcurrido
+
+Time size
+Tamaño de la hora
+
+Together
+Juntas
+
+Toggle
+Alternar
+
+Token
+Token
+
+Top
+Arriba
+
+Touch keyboard
+Teclado táctil
+
+Touchpad
+Panel táctil
+
+Tray apps
+Aplicaciones de la bandeja
+
+Tray icon
+Icono de la bandeja
+
+Tray icons
+Iconos de la bandeja
+
+Troubleshoot
+Solucionar problemas
+
+Turn one on for a dial of its own on the bar. Each is a live icon in the list below, to recolour or change.
+Activa uno para tener su propio medidor en la barra. Cada uno es un icono dinámico de la lista de abajo, donde puedes cambiarlo o darle otros colores.
+
+Turning it on adds a Smart home page to set them up. Nothing connects until you do.
+Al activarlo se agrega la página Hogar inteligente para configurarlos. No se conecta nada hasta que lo hagas.
+
+Type a name for the pin set first.
+Escribe primero un nombre para el conjunto de anclados.
+
+Type a name for this version first.
+Escribe primero un nombre para esta versión.
+
+Type any part of a name.
+Escribe cualquier parte de un nombre.
+
+Type any part of a name. Picking one also fills in the label and the mode.
+Escribe cualquier parte de un nombre. Al elegir uno también se rellenan la etiqueta y el modo.
+
+Type some letters, pick an emoji, or choose a background.
+Escribe unas letras, elige un emoji o elige un fondo.
+
+Type the bridge's address first, or press Find.
+Escribe primero la dirección del puente o presiona Buscar.
+
+Typing
+Escritura
+
+USB
+USB
+
+Unavailable
+No disponible
+
+Unknown
+Desconocido
+
+Unpin from taskbar
+Desanclar de la barra de tareas
+
+Unpin from this list
+Desanclar de esta lista
+
+Unpinned when you Apply or Save.
+Se desanclará cuando elijas Aplicar o Guardar.
+
+Up to four letters read best. Press Win+. in the box for any emoji, or pick one below.
+Se lee mejor con cuatro letras como máximo. Presiona Win+. en el cuadro para insertar cualquier emoji, o elige uno abajo.
+
+Updates
+Actualizaciones
+
+Updates, diagnostics and the settings file.
+Actualizaciones, diagnóstico y el archivo de configuración.
+
+Use it for an app...
+Usarlo en una aplicación...
+
+Use the app's own icon
+Usar el icono propio de la aplicación
+
+Use this icon
+Usar este icono
+
+Use “{n}”
+Usar “{n}”
+
+Used
+Usado
+
+Used, ahead of pace
+Usado, por encima del ritmo
+
+Usually empty
+Normalmente vacío
+
+VPN
+VPN
+
+Version {version} is out. This is version {this}.
+La versión {version} ya está disponible. Esta es la versión {this}.
+
+Version {v} is in place. Restart NimbleBar to use it.
+La versión {v} está lista. Reinicia NimbleBar para usarla.
+
+Version {v} wasn't installed: {e}
+No se instaló la versión {v}: {e}
+
+Versions
+Versiones
+
+Volume
+Volumen
+
+Volume and media
+Volumen y multimedia
+
+Volume and media on the bar, and switching between speakers and headphones.
+Volumen y multimedia en la barra, y cambio entre altavoces y auriculares.
+
+Volume mixer
+Mezclador de volumen
+
+Volume slider
+Control de volumen
+
+Volume slider beside the speaker
+Control deslizante de volumen junto al altavoz
+
+Volume {n}%
+Volumen {n}%
+
+Volume, no audio device
+Volumen, no hay ningún dispositivo de audio
+
+Welcome to NimbleBar
+Te damos la bienvenida a NimbleBar
+
+What NimbleBar itself shows and tells a screen reader. Dates and times follow your region in Windows.
+Lo que NimbleBar muestra y dice a un lector de pantalla. Las fechas y horas siguen tu región en Windows.
+
+What it shows
+Qué muestra
+
+What the menu says
+Lo que dice el menú
+
+Wheel on an app
+Rueda sobre una aplicación
+
+When it shows, and its panels
+Cuándo se muestra y sus paneles
+
+When the bar shows, where, and how its panels open.
+Cuándo se muestra la barra, dónde y cómo se abren sus paneles.
+
+Where it goes
+Dónde va
+
+Where it shows
+Dónde se muestra
+
+Where it starts
+Su lugar inicial
+
+Which icons
+Qué iconos
+
+Wi-Fi
+Wi-Fi
+
+Wi-Fi, Bluetooth and volume, and whichever of these you turn on, together in one group.
+Wi-Fi, Bluetooth y volumen, y los que actives de estos, juntos en un grupo.
+
+Win+1 to 9, Win+T and Win+B use this bar
+Win+1 a 9, Win+T y Win+B usan esta barra
+
+Window
+Ventana
+
+Window previews
+Vistas previas de ventanas
+
+Window previews on hover
+Vistas previas de ventanas al pasar el puntero
+
+Windows Security
+Seguridad de Windows
+
+Windows Update
+Windows Update
+
+Windows can't open it as a picture. Try a PNG or ICO file.
+Windows no puede abrirlo como imagen. Prueba con un archivo PNG o ICO.
+
+Windows couldn't check whether it was withdrawn
+Windows no pudo comprobar si se había revocado
+
+Windows couldn't compute a checksum: {message}
+Windows no pudo calcular una suma de comprobación: {message}
+
+Windows couldn't connect
+Windows no pudo conectarse
+
+Windows doesn't accept the certificate of {host}: {why}
+Windows no acepta el certificado de {host}: {why}
+
+Windows doesn't know who issued it, as with a self-signed one
+Windows no sabe quién lo emitió, como ocurre con uno autofirmado
+
+Windows quick settings
+Configuración rápida de Windows
+
+Windows refused it (error {code})
+Windows lo rechazó (error {code})
+
+Windows taskbar settings
+Configuración de la barra de tareas de Windows
+
+Windows wouldn't forget it
+Windows no quiso olvidarla
+
+Windows' contrast theme
+Tema de contraste de Windows
+
+Windows~the open windows of an app
+Ventanas
+
+Wired network
+Red cableada
+
+Wireless
+Inalámbrico
+
+Wrong password
+Contraseña incorrecta
+
+Your bar
+Tu barra
+
+Your icons folder has no pictures yet. Drop some in and they show here at once.
+Tu carpeta de iconos aún no tiene imágenes. Pon alguna y aparecerá aquí al momento.
+
+Your live icons
+Tus iconos dinámicos
+
+Your other live icons, on the bar
+Tus otros iconos dinámicos, en la barra
+
+Your own menu items
+Tus propios elementos de menú
+
+Your pictures
+Tus imágenes
+
+`{name}` in it is encrypted
+`{name}` está cifrado en el zip
+
+`{name}` in it is too large
+`{name}` es demasiado grande en el zip
+
+`{name}` in the zip is cut short
+`{name}` está incompleto en el zip
+
+`{name}` in the zip is damaged
+`{name}` está dañado en el zip
+
+`{name}` in the zip is packed in a way NimbleBar can't read ({m})
+`{name}` está comprimido en el zip de una forma que NimbleBar no puede leer ({m})
+
+`{url}`: `{h}` isn't an IPv6 address
+`{url}`: `{h}` no es una dirección IPv6
+
+`{url}`: bad port
+`{url}`: puerto no válido
+
+`{url}`: missing ]
+`{url}`: falta ]
+
+`{url}`: missing host
+`{url}`: falta el host
+
+`{url}`: there is a space or another character in it that an address can't have
+`{url}`: contiene un espacio u otro carácter que una dirección no puede tener
+
+a file name in it isn't readable text
+un nombre de archivo del zip no es texto legible
+
+accent, or #6FA8DC
+accent, o #6FA8DC
+
+account, profile, microsoft account
+cuenta, perfil, cuenta microsoft
+
+an app
+una aplicación
+
+antivirus, defender, firewall, virus
+antivirus, defender, firewall, cortafuegos, virus
+
+app volume, audio
+volumen de aplicaciones, audio
+
+Apps the volume panel leaves out. Right-click one in the panel to hide it, or to bring hidden ones back.
+Aplicaciones que el panel de volumen no muestra. Haz clic con el botón derecho en una del panel para ocultarla, o para volver a mostrar las ocultas.
+
+as for every live icon
+como todos los iconos dinámicos
+
+audio, volume, speakers, output, input, microphone
+audio, volumen, altavoces, salida, entrada, micrófono
+
+bad port
+puerto no válido
+
+badge unread count overlay download progress tooltip name label hover
+distintivo globo contador no leídos superposición descarga progreso información nombre etiqueta puntero
+
+behind its own arrow
+detrás de su propia flecha
+
+bigger text, font size
+texto más grande, tamaño de fuente, letra grande
+
+blue light, warm, colour temperature
+luz azul, cálida, temperatura de color
+
+can't find {bridge}
+no se encuentra {bridge}
+
+can't find {bridge}: {e}
+no se encuentra {bridge}: {e}
+
+can't reach the bridge at {bridge}: {e}
+no se puede acceder al puente en {bridge}: {e}
+
+cancelled
+cancelado
+
+charging
+cargando
+
+Charging case
+Estuche de carga
+
+choose
+elegir
+
+choose a colour
+elegir un color
+
+clear
+borrar
+
+click to change
+clic para cambiar
+
+click to close
+clic para cerrar
+
+Clicks and keys
+Clics y teclas
+
+clock, time zone, date
+reloj, zona horaria, fecha, hora
+
+command program script right-click launch run open
+comando programa script clic derecho iniciar ejecutar abrir
+
+connection closed
+conexión cerrada
+
+copy, paste, history
+copiar, pegar, historial
+
+couldn't back up {file}: {e}
+no se pudo hacer una copia de seguridad de {file}: {e}
+
+couldn't connect to {host}: nothing answers there
+no se pudo conectar con {host}: allí no responde nada
+
+couldn't remove {file}: {e}
+no se pudo quitar {file}: {e}
+
+couldn't write {file}: {e}
+no se pudo escribir {file}: {e}
+
+cpu ram memory gpu graphics vram disk system monitor dial
+cpu procesador ram memoria gpu gráfica vram disco sistema monitor medidor
+
+cursor size, pointer colour
+tamaño del cursor, color del puntero
+
+dark mode, light mode, accent colour, theme
+modo oscuro, modo claro, color de énfasis, tema
+
+default browser, open with, file types
+navegador predeterminado, abrir con, tipos de archivo
+
+developer mode, sudo
+modo de desarrollador, sudo
+
+disk, space, cleanup, drives
+disco, espacio, limpieza, unidades
+
+do not disturb, focus assist
+no molestar, asistente de concentración
+
+do not disturb, focus, alerts
+no molestar, concentración, alertas, avisos
+
+done
+listo
+
+drag move order lock spacer divider separator
+arrastrar mover orden bloquear espaciador separador
+
+ease of access
+facilidad de acceso
+
+flight mode
+modo vuelo
+
+forget
+olvidar
+
+game bar, xbox
+game bar, barra de juegos, xbox
+
+game mode, performance
+modo de juego, rendimiento
+
+gestures, trackpad
+gestos, trackpad
+
+gps, location
+gps, ubicación
+
+gpu, graphics preference
+gpu, tarjeta gráfica, preferencia de gráficos
+
+group, {name}
+grupo, {name}
+
+headphones speakers bluetooth output microphone mic
+auriculares altavoces bluetooth salida micrófono micro
+
+hidden
+oculto
+
+Hidden apps
+Ocultas
+
+Hidden here
+Ocultas aquí
+
+hide rename name mouse headphones keyboard bluetooth
+ocultar cambiar nombre mouse ratón auriculares teclado bluetooth
+
+Hide {name}
+Ocultar {name}
+
+hotspot, share internet
+zona wifi, punto de acceso, compartir internet
+
+how it was started (its command line)
+cómo se inició (su línea de comandos)
+
+icon and brightness
+icono y brillo
+
+If it's lowest
+Si es el más bajo
+
+In the pop-up
+En el emergente
+
+internet, connection, network
+internet, conexión, red
+
+it didn't answer
+no respondió
+
+it ended with {s}
+terminó con {s}
+
+it has expired or isn't valid yet (check this PC's date too)
+ha caducado o aún no es válido (comprueba también la fecha de este PC)
+
+it is a kind of zip file (ZIP64) NimbleBar can't read
+es un tipo de archivo zip (ZIP64) que NimbleBar no puede leer
+
+it is damaged or not a valid one
+está dañado o no es válido
+
+it is for another name than the one in the address
+es para un nombre distinto del de la dirección
+
+it is too large to be a NimbleBar backup
+es demasiado grande para ser una copia de NimbleBar
+
+it isn't a NimbleBar backup: it has no nimblebar.ini in a settings folder
+no es una copia de NimbleBar: no tiene nimblebar.ini en una carpeta settings
+
+it isn't a complete zip file
+no es un archivo zip completo
+
+it isn't meant for a server
+no está destinado a un servidor
+
+its issuer has withdrawn it
+su emisor lo ha revocado
+
+its nimblebar.ini can't be read as text
+su nimblebar.ini no se puede leer como texto
+
+Its own icon
+Icono propio
+
+its tray icon
+su icono de la bandeja
+
+keyboard, autocorrect, spell
+teclado, autocorrección, ortografía
+
+language, region, format
+idioma, región, formato
+
+license, product key
+licencia, clave de producto
+
+list add remove edit sensor home assistant app icon tray dial
+lista agregar quitar editar sensor home assistant aplicación icono bandeja medidor
+
+live icon image replace
+icono dinámico imagen reemplazar
+
+live icon {n}
+icono dinámico {n}
+
+live-values folder ini
+valores dinámicos carpeta ini
+
+lock screen
+pantalla de bloqueo
+
+Look
+Aspecto
+
+message too large
+mensaje demasiado grande
+
+mic access
+acceso al micrófono
+
+move down
+bajar
+
+move up
+subir
+
+muted
+silenciado
+
+never always custom group separate together exe
+nunca siempre personalizado grupo separar juntas exe
+
+new button
+nuevo botón
+
+no address
+sin dirección
+
+no encrypted connection could be made with {host}: it may not use https on this port
+no se pudo establecer una conexión cifrada con {host}: puede que no use https en este puerto
+
+no label
+sin etiqueta
+
+no name
+sin nombre
+
+no value yet
+aún sin valor
+
+none
+ninguno
+
+not seen yet
+aún no visto
+
+Numbers from other programs
+Números de otros programas
+
+off
+desactivado
+
+Off: a click opens it, also on the volume button, which otherwise mutes. Window previews and light sliders have settings of their own.
+Desactivado: se abre con un clic, también en el botón de volumen, que si no silencia el sonido. Las vistas previas de ventanas y los controles de luz tienen sus propios ajustes.
+
+on
+activado
+
+on the bar
+en la barra
+
+only https:// addresses are used
+solo se usan direcciones https://
+
+Open a button's panel on hover, without a click
+Abrir el panel de un botón al pasar el puntero, sin hacer clic
+
+overflow
+desbordamiento
+
+pair, devices, airpods, headphones
+emparejar, vincular, dispositivos, airpods, auriculares
+
+password, pin, windows hello, fingerprint, face
+contraseña, pin, windows hello, huella digital, cara
+
+pc name, system info, specs, version, rename
+nombre del pc, información del sistema, especificaciones, versión, cambiar nombre
+
+pointer, scroll, cursor speed, buttons
+puntero, desplazamiento, velocidad del cursor, botones, ratón
+
+printer, scanner, print
+impresora, escáner, imprimir
+
+privacy, permissions
+privacidad, permisos
+
+rdp, remote
+rdp, remoto
+
+read: {e}
+lectura: {e}
+
+recording, screenshots
+grabación, capturas de pantalla
+
+release {version} has no {name}
+la versión {version} no tiene {name}
+
+release {version} has {name} at an address NimbleBar doesn't download from
+la versión {version} tiene {name} en una dirección desde la que NimbleBar no descarga
+
+remove
+quitar
+
+rename
+cambiar nombre
+
+reset, restore, advanced startup
+restablecer, restaurar, inicio avanzado
+
+rings dial usage cpu gpu ram memory disk
+anillos medidor uso cpu gpu ram memoria disco
+
+scene
+escena
+
+screen reader
+lector de pantalla
+
+screen, resolution, scale, brightness, monitor, hdr, night light
+pantalla, resolución, escala, brillo, monitor, hdr, luz nocturna
+
+script
+script
+
+send: {e}
+envío: {e}
+
+server closed the connection
+el servidor cerró la conexión
+
+Show {name}
+Mostrar {name}
+
+shown
+visible
+
+sleep, power plan, screen off, battery
+suspender, plan de energía, apagar pantalla, batería
+
+snap, virtual desktops, alt tab
+acoplar, escritorios virtuales, alt tab
+
+speakers, headphones, microphone
+altavoces, auriculares, micrófono
+
+start menu
+menú inicio
+
+startup, run at login, boot
+inicio, ejecutar al iniciar sesión, arranque
+
+system.cpu, sensor.name or value.name
+system.cpu, sensor.name o value.name
+
+taskbar
+barra de tareas
+
+taskbar, tray
+barra de tareas, bandeja
+
+Text and icons
+Texto e iconos
+
+text message isn't UTF-8
+el mensaje de texto no es UTF-8
+
+the address can't hold a user name or password; NimbleBar signs in with the token
+la dirección no puede llevar usuario ni contraseña; NimbleBar inicia sesión con el token
+
+the address can't start with {s}://. Use http:// or https://, as in your browser
+la dirección no puede empezar por {s}://. Usa http:// o https://, como en tu navegador
+
+the answer from {host} is larger than it should be
+la respuesta de {host} es más grande de lo debido
+
+the answer from {host} made no sense
+la respuesta de {host} no tiene sentido
+
+the app id its windows carry
+el identificador de aplicación que llevan sus ventanas
+
+the bridge's answer wasn't HTTP
+la respuesta del puente no era HTTP
+
+the bridge's answer wasn't readable
+la respuesta del puente no se podía leer
+
+the checksum for {name} isn't one
+la suma de comprobación de {name} no es válida
+
+the connection to {host} failed (Windows error {c})
+falló la conexión con {host} (error de Windows {c})
+
+the connection to {host} was closed
+se cerró la conexión con {host}
+
+the icon's own, or #E03030
+la del icono, #E03030
+
+the last update hasn't finished yet ({e}). Try again in a minute
+la última actualización no ha terminado aún ({e}). Inténtalo de nuevo en un minuto
+
+the latest release has a version NimbleBar can't read (`{tag}`)
+la última publicación tiene una versión que NimbleBar no puede leer (`{tag}`)
+
+the list of checksums can't be read
+no se puede leer la lista de sumas de comprobación
+
+the new version doesn't run on this PC ({why})
+la nueva versión no funciona en este PC ({why})
+
+the picture {p}
+la imagen {p}
+
+the settings folder holds too much for a backup
+la carpeta settings contiene demasiado para una copia
+
+the zip has no {p}
+el zip no contiene {p}
+
+the zip holds a file with a name NimbleBar doesn't accept ({name})
+el zip contiene un archivo con un nombre que NimbleBar no acepta ({name})
+
+the zip holds {name} twice
+el zip contiene {name} dos veces
+
+theme, cursor
+tema, cursor
+
+there are no settings yet
+todavía no hay configuración
+
+there are two checksums for {name}
+hay dos sumas de comprobación para {name}
+
+there is no address for the name {host}
+no hay ninguna dirección para el nombre {host}
+
+there is no checksum for {name}
+no hay suma de comprobación para {name}
+
+this tray app
+esta aplicación de la bandeja
+
+today
+hoy
+
+toggle
+alternar
+
+tray icons
+iconos de la bandeja
+
+troubleshooters, fix
+solucionadores de problemas, reparar, arreglar
+
+Troubleshooting
+Solución de problemas
+
+unavailable
+no disponible
+
+unexpected answer
+respuesta inesperada
+
+uninstall, programs, apps, remove
+desinstalar, programas, aplicaciones, quitar
+
+unpin
+desanclar
+
+updates, patch, upgrade
+actualizaciones, revisión, parche, actualizar
+
+usb devices
+dispositivos usb
+
+usb, removable
+usb, extraíble
+
+volume audio speaker media music
+volumen audio altavoz multimedia música
+
+wallpaper, colours, themes
+fondo de pantalla, colores, temas
+
+wallpaper, desktop picture
+fondo de pantalla, imagen de escritorio
+
+webcam, camera access
+webcam, cámara web, acceso a la cámara
+
+wired, lan
+cable, lan
+
+wireless, wifi, networks
+inalámbrico, wifi, redes
+
+{file} couldn't be deleted ({e})
+no se pudo eliminar {file} ({e})
+
+{file} couldn't be read ({e})
+no se pudo leer {file} ({e})
+
+{file} couldn't be written ({e})
+no se pudo escribir {file} ({e})
+
+{file} is in the way
+{file} impide continuar
+
+{host} asks for a certificate from this PC, which NimbleBar can't give
+{host} pide un certificado de este PC, que NimbleBar no puede dar
+
+{host} didn't answer in time
+{host} no respondió a tiempo
+
+{host} refused the websocket connection (HTTP {status}); is this Home Assistant's address?
+{host} rechazó la conexión websocket (HTTP {status}); ¿es esta la dirección de Home Assistant?
+
+{icon} (current)
+{icon} (actual)
+
+{i} and {o}
+{i} y {o}
+
+{k} (live-values folder)
+{k} (carpeta de valores dinámicos)
+
+{more} more. Type any part of a name to narrow the list.
+{more} más. Escribe cualquier parte de un nombre para acotar la lista.
+
+{name} battery, {level}%
+Batería de {name}, {level}%
+
+{name} case~the charging case of earbuds
+Estuche de {name}
+
+{name} didn't connect
+{name} no se conectó
+
+{name} has its own icon again.
+{name} vuelve a tener su propio icono.
+
+{name} isn't the file that was published: its checksum is another
+{name} no es el archivo publicado: su suma de comprobación es distinta
+
+{name} now has “{p}”.
+{name} ahora tiene “{p}”.
+
+{name} volume
+Volumen de {name}
+
+{name}, Settings
+{name}, Configuración
+
+{name}: connect and switch
+{name}: conectar y usar
+
+{n}  ✓  (click to stop)
+{n}  ✓  (clic para detener)
+
+{n} more in nimblebar.ini didn't read, and are kept there as they are.
+{n} más en nimblebar.ini no se pudieron leer y se conservan allí tal como están.
+
+{p} couldn't be replaced ({e})
+no se pudo reemplazar {p} ({e})
+
+{p}, open page
+{p}, abrir página
+
+{why}. Not everything could be put back; what you had is in {file}, in the data folder
+{why}. No se pudo restaurar todo; lo que tenías está en {file}, en la carpeta data
+
+{why}. These couldn't be put back, so move them back by hand: {files}
+{why}. Estos no se pudieron devolver a su sitio, así que muévelos a mano: {files}
+
+“{name}” goes on the bar.
+“{name}” pasa a la barra.
+
+“{name}” is on the bar: a copy of “{from}”, to change from here.
+“{name}” está en la barra: una copia de “{from}”, para cambiarla desde aquí.

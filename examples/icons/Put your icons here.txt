@@ -1,0 +1,8 @@
+Drop pictures in this folder to use them as icons in NimbleBar.
+
+Name a picture after an app and that app uses it: spotify.png for Spotify,
+chrome.ico for Chrome. Any other name is fine too: right-click the app on
+the bar, Change icon, Choose an image.
+
+PNG, ICO, JPG, BMP and GIF all work, at any size, and WebP if this PC can
+open it. Square ones with a see-through background look best.

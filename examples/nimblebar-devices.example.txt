@@ -1,0 +1,18 @@
+# Extra battery devices for NimbleBar. Copy this file to
+# settings\nimblebar-devices.txt (next to nimblebar.exe) to use it. It's read at
+# every battery check, so edits count within a few minutes, no restart.
+# Lines starting with # are comments.
+#
+# Razer devices are asked for their battery without any list. Add a line
+# only to give one a better name, or if it isn't found:
+#   razer <product id> <transaction id or auto> <name>
+# The product id is the 4 hex digits after PID_ in Device Manager >
+# the device > Details > Hardware Ids (VID_1532&PID_00C1 is 00C1).
+#razer 00C1 1F Razer Viper V3 Pro
+#razer 007C auto My DeathAdder
+#
+# Never ask one Razer device (if asking it misbehaves):
+#ignore razer 0084
+#
+# Leave a device off the bar by the start of its name:
+#hide Xbox Wireless Controller

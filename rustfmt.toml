@@ -1,0 +1,3 @@
+# Wide lines, filled: many Windows calls take long argument lists.
+max_width = 120
+use_small_heuristics = "Max"

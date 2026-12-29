@@ -1,0 +1,8 @@
+/target
+/dist
+*.log
+
+# NimbleBar keeps its files in two folders next to its exe. That is normally
+# inside target; these lines are for an exe run from this folder.
+/settings/
+/data/

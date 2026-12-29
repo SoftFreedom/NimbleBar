@@ -1,0 +1,3025 @@
+code: ja
+name: 日本語
+windows: ja
+font: Yu Gothic UI
+
+"Pin to taskbar" in Explorer, Start or an installer adds the app here too, and unpinning it there takes it off. Import adds the ones pinned before.
+エクスプローラー、スタート、インストーラーで「タスク バーにピン留めする」を選ぶと、アプリがここにも追加され、そこでピン留めを外すとここからも消えます。すでにピン留めしてあるものは「インポート」で追加できます。
+
+(no label)
+(ラベルなし)
+
+(no name)
+(名前なし)
+
+, 1 window
+、ウィンドウ 1 個
+
+, about {h} h {m} min left
+、残り約 {h} 時間 {m} 分
+
+, about {m} min left
+、残り約 {m} 分
+
+, battery saver on
+、バッテリー節約機能オン
+
+, busy
+、処理中
+
+, charging
+、充電中
+
+, error at {done}%
+、{done}% でエラー
+
+, has a badge
+、バッジあり
+
+, in front
+、最前面
+
+, needs attention
+、確認が必要
+
+, paused at {done}%
+、{done}% で一時停止中
+
+, playing sound
+、音声を再生中
+
+, plugged in
+、電源に接続
+
+, running
+、実行中
+
+, {done}% done
+、{done}% 完了
+
+, {n} windows
+、ウィンドウ {n} 個
+
+0 shows them as soon as the pointer is on an app.
+0 にすると、ポインターをアプリに合わせるとすぐに表示されます。
+
+A bar on every monitor
+すべてのモニターにバーを表示
+
+A check asks GitHub, where NimbleBar is published, for the newest version. Nothing is downloaded or installed until you click. Installing saves your settings and restarts the bar. The button shows for a bigger update (1.1 after 1.0); smaller ones (1.0.1) only show here, when you check.
+NimbleBar の公開元である GitHub に、最新バージョンを問い合わせます。クリックするまで、ダウンロードやインストールは行われません。インストールすると、設定を保存してバーを再起動します。ボタンが表示されるのは大きな更新 (1.0 の次の 1.1) のときです。小さな更新 (1.0.1) は、ここで確認したときにだけ表示されます。
+
+A command line, run without a window and stopped if it takes over a minute.
+コマンド ライン。ウィンドウなしで実行され、1 分を超えると停止します。
+
+A device is on the bar while its level is below this. Bluetooth and Razer devices are listed once their battery has been read.
+残量がこの値を下回っている間、デバイスがバーに表示されます。Bluetooth と Razer のデバイスは、残量が読み取られると一覧に加わります。
+
+A few short pages set up the bar the way you like it. Each can be skipped.
+いくつかの短いページで、バーを好みに合わせて設定します。どのページもスキップできます。
+
+A look of its own: each layer's opacity, brightness and saturation
+独自の外観: レイヤーごとの不透明度、明るさ、鮮やかさ
+
+A new version of NimbleBar is out
+NimbleBar の新しいバージョンがあります
+
+A password has 8 to 63 characters
+パスワードは 8 ～ 63 文字です
+
+This password has 5, 10, 13 or 26 characters
+このパスワードは 5、10、13、26 文字のいずれかです
+
+Weak security
+弱いセキュリティ
+
+A pin set is what's pinned, the apps' order, and the spacers and dividers among them: one for school, another for work. Pinning, unpinning and dragging change the set that's on the bar as they happen, so there's nothing to save. Versions and Reset all settings leave pin sets alone. With more than one, the bar's right-click menu switches between them, and an app's has Pin on every pin set.
+ピン留めセットは、ピン留めしたアプリ、アプリの順序、その間のスペーサーと区切り線をまとめたものです。学校用、仕事用のように使い分けられます。ピン留め、ピン留めの解除、ドラッグは、バーで使用中のセットにその場で反映されるので、保存は不要です。「バージョン」と「すべての設定をリセット」では、ピン留めセットは変わりません。セットが 2 つ以上あると、バーの右クリック メニューで切り替えられ、アプリの右クリック メニューに「すべてのピン留めセットにピン留めする」が表示されます。
+
+A program, file, folder or web address
+プログラム、ファイル、フォルダー、または Web アドレス
+
+A sample: the inner ring behind pace, the outer ahead of it. Choose a layer to change it; 100% brightness and saturation are the colour as given, and opacity 0 hides a layer.
+見本: 内側のリングはペース内、外側はペース超過です。レイヤーを選ぶと変更できます。明るさと鮮やかさが 100% なら指定した色のまま、不透明度が 0 ならレイヤーは表示されません。
+
+A small speaker on apps playing sound
+音声を再生中のアプリに小さなスピーカーを表示
+
+About
+バージョン情報
+
+Accessibility
+アクセシビリティ
+
+Accounts
+アカウント
+
+Activation
+ライセンス認証
+
+Add
+追加
+
+Add a live icon
+ライブ アイコンを追加
+
+Add an app lists what's on the bar now. Together puts different apps on one button; click a group to change it.
+「アプリを追加」には、今バーにあるアプリが表示されます。「まとめる」では、異なるアプリを 1 つのボタンにまとめます。グループをクリックすると変更できます。
+
+Add an app...
+アプリを追加...
+
+Add bar divider
+バーに区切り線を追加
+
+Add bar spacer
+バーにスペーサーを追加
+
+Added 1 pin from Windows.
+Windows からピン留めを 1 個追加しました。
+
+Added {n} pins from Windows.
+Windows からピン留めを {n} 個追加しました。
+
+Address
+アドレス
+
+Advanced
+詳細設定
+
+Ahead of pace
+ペース超過
+
+AirPods
+AirPods
+
+AirPods are read from what they broadcast nearby. The case only broadcasts while it's open, so its last level stays, greyed when old.
+AirPods の情報は、近くに発信している電波から読み取ります。ケースはふたが開いているときだけ発信するため、最後の残量が表示されたままになり、古くなると淡色になります。
+
+AirPods battery
+AirPods のバッテリー
+
+Airplane mode
+機内モード
+
+Airplane mode: Wi-Fi and Bluetooth off, or back on
+機内モード: Wi-Fi と Bluetooth をオフにする、または元に戻す
+
+All files
+すべてのファイル
+
+Always
+常に表示
+
+Always group
+常にグループ化
+
+An icon for {name}
+{name} のアイコン
+
+Another Home Assistant sensor: type its name in the box
+別の Home Assistant センサー: ボックスに名前を入力してください
+
+Another check hasn't finished yet. Try again in a moment
+別の確認がまだ終わっていません。しばらくしてからもう一度お試しください
+
+Another program...
+別のプログラム...
+
+Any program or script can put numbers in the live-values folder, one name = value per line, for a live icon to show as value.name.
+どのプログラムやスクリプトでも、ライブ値フォルダーに「名前 = 値」を 1 行に 1 つずつ書き込めば、ライブ アイコンに value.name として表示できます。
+
+App buttons
+アプリのボタン
+
+App buttons, spacers, dividers and tray icons move by dragging. Turn it off to lock them once they're right. Right-click the bar to add a spacer or a divider between apps; right-click one to remove it.
+アプリのボタン、スペーサー、区切り線、トレイ アイコンは、ドラッグで移動できます。配置が決まったらオフにすると固定されます。アプリの間にスペーサーや区切り線を追加するにはバーを、削除するにはその項目を右クリックします。
+
+App buttons, the lines under them, grouping, previews and pins.
+アプリのボタン、その下の線、グループ化、プレビュー、ピン留め。
+
+App order: drag the buttons on the bar.
+アプリの順序: バーのボタンをドラッグします。
+
+Appearance
+外観
+
+Apply
+適用
+
+Apps
+アプリ
+
+Apps with icons of your own
+独自のアイコンを設定したアプリ
+
+Arranging
+並べ替え
+
+At 0% the focused app's line matches a running app's.
+0% では、使用中のアプリの線は実行中のアプリの線と同じになります。
+
+At a side of the screen Start is at the top. Where a setting says left, the bar has it nearer the top; right is nearer the bottom.
+画面の左右の端に置くと、スタートは上になります。設定で「左」とあるものは上寄り、「右」とあるものは下寄りになります。
+
+AutoPlay
+自動再生
+
+Autosave of changes not saved, {when}
+保存していない変更の自動保存、{when}
+
+Autosave, {when}
+自動保存、{when}
+
+Autosaves show here after a save
+自動保存は、保存するとここに表示されます
+
+Back
+戻る
+
+Back to how they were at the last save.
+前回保存したときの状態に戻しました。
+
+Back to the app's own icon.
+アプリ本来のアイコンに戻しました。
+
+Back up...
+バックアップ...
+
+Backed up to {file}.
+{file} にバックアップしました。
+
+Background
+背景
+
+Backup and settings file
+バックアップと設定ファイル
+
+Badges and progress that apps show on their button
+アプリがボタンに表示するバッジと進行状況
+
+Bar colour
+バーの色
+
+Bar height
+バーの高さ
+
+Batteries
+バッテリー
+
+Battery
+バッテリー
+
+Battery saver
+バッテリー節約機能
+
+Behaviour
+動作
+
+Behind its own arrow
+専用の矢印の中
+
+Bluetooth
+Bluetooth
+
+Bluetooth & devices
+Bluetooth とデバイス
+
+Bluetooth recovery
+Bluetooth の復帰
+
+Bluetooth settings
+Bluetooth の設定
+
+Bottom
+下
+
+Bridge
+ブリッジ
+
+Brightness
+明るさ
+
+Brightness and colour temperature sliders for this light.
+このライトの明るさと色温度のスライダー。
+
+Browse...
+参照...
+
+Built-in icons
+内蔵アイコン
+
+Button width
+ボタンの幅
+
+Button {i} needs an entity, like switch.lamp.
+ボタン {i} には switch.lamp のようなエンティティが必要です。
+
+Button {n}
+ボタン {n}
+
+Buttons
+ボタン
+
+Buttons and light sliders on the bar. Nothing connects until a system below is set up.
+バーに置くボタンとライトのスライダー。下のシステムを設定するまで、何にも接続しません。
+
+Calendar
+カレンダー
+
+Camera in use
+カメラを使用中
+
+Camera privacy
+カメラのプライバシー
+
+Camera, while an app uses it
+カメラ (アプリが使用中のとき)
+
+Cancel
+キャンセル
+
+Captures
+キャプチャ
+
+Case
+ケース
+
+Centred
+中央
+
+Change icon...
+アイコンの変更...
+
+Change the icon for every {name}...
+すべての {name} のアイコンを変更...
+
+Change this one's icon ({label})...
+これだけアイコンを変更 ({label})...
+
+Change this one's icon...
+これだけアイコンを変更...
+
+Changes apply straight away.
+変更はすぐに適用されます。
+
+Check for updates
+更新プログラムの確認
+
+Check once a day, and show a button on the bar when a bigger update is out
+1 日 1 回確認し、大きな更新があればバーにボタンを表示する
+
+Checking version {v} and putting it in place...
+バージョン {v} を検証して配置しています...
+
+Choose
+選択
+
+Choose a file...
+ファイルを選択...
+
+Choose a picture
+画像を選択
+
+Choose a picture instead
+代わりに画像を選択
+
+Choose a picture...
+画像を選択...
+
+Choose the first app.
+最初のアプリを選択してください。
+
+Choose what at least one ring shows, or this icon isn't kept.
+少なくとも 1 つのリングに表示する値を選んでください。選ばないと、このアイコンは保存されません。
+
+Circle
+円
+
+Clear
+クリア
+
+Click a part to see what it can show, or drag it along the bar to move it. Click the bar's empty space for the whole bar. With "Show parts that are off" on, what's off shows faint; turn it off to see just your bar.
+部分をクリックすると表示できる内容を確認でき、バーに沿ってドラッグすると移動できます。バー全体の設定は、バーの空いている場所をクリックします。「オフの部分も表示」がオンのときは、オフの部分が薄く表示されます。オフにすると、実際のバーだけが表示されます。
+
+Click an icon to change it. The switch on each row puts it on the bar on its own.
+アイコンをクリックすると変更できます。各行のスイッチで、バーに単独で表示できます。
+
+Click to put it on the bar
+クリックするとバーに表示します
+
+Clipboard
+クリップボード
+
+Clock
+時計
+
+Clock and batteries
+時計とバッテリー
+
+Close all {windows} windows
+{windows} 個のウィンドウをすべて閉じる
+
+Close window
+ウィンドウを閉じる
+
+Close {title}
+{title} を閉じる
+
+Colors
+色
+
+Colour
+色
+
+Colour temperature
+色温度
+
+Colours, sizes, brightness and dimming go back to how they started; pins, Home Assistant and everything else stay. The old settings are kept as a backup in the data folder next to nimblebar.exe.
+色、サイズ、明るさ、暗さを初期状態に戻します。ピン留め、Home Assistant、その他の設定はそのままです。以前の設定は、nimblebar.exe と同じ場所の data フォルダーにバックアップとして残ります。
+
+Connect
+接続
+
+Connected
+接続済み
+
+Connecting to {name}...
+{name} に接続しています...
+
+Connecting...
+接続しています...
+
+Corner size
+角のサイズ
+
+Couldn't ask for the list: {e}
+一覧を取得できませんでした: {e}
+
+Couldn't check for updates: {e}
+更新プログラムを確認できませんでした: {e}
+
+Couldn't pair: {e}.
+ペアリングできませんでした: {e}。
+
+Couldn't reach Home Assistant: {e}
+Home Assistant に接続できませんでした: {e}
+
+Couldn't read that version.
+そのバージョンを読み取れませんでした。
+
+Couldn't read the bridge. Check its address, or pair again.
+ブリッジを読み取れませんでした。アドレスを確認するか、もう一度ペアリングしてください。
+
+Couldn't save the icon: {e}
+アイコンを保存できませんでした: {e}
+
+Couldn't sign in: {e}
+サインインできませんでした: {e}
+
+Couldn't write the settings file.
+設定ファイルに書き込めませんでした。
+
+Couldn't write the version's file.
+バージョンのファイルに書き込めませんでした。
+
+Cover~blinds, shutters, garage doors
+カバー
+
+Dark mode
+ダーク モード
+
+Darkens every app's icon. Right-click an app, Icon brightness, to set one on its own.
+すべてのアプリのアイコンを暗くします。1 つだけ設定するには、アプリを右クリックして「アイコンの明るさ」を選びます。
+
+Darkens every tray icon. An app's own setting below wins: Never dimmed keeps it bright.
+すべてのトレイ アイコンを暗くします。下のアプリごとの設定が優先され、「暗くしない」なら明るいままです。
+
+Dark~a colour theme
+ダーク
+
+Date & time
+日付と時刻
+
+Date and time settings
+日付と時刻の設定
+
+Date brightness
+日付の明るさ
+
+Date size
+日付のサイズ
+
+Default
+既定
+
+Default apps
+既定のアプリ
+
+Delay
+待ち時間
+
+Device batteries (AirPods, mouse...)
+デバイスのバッテリー (AirPods、マウスなど)
+
+Device icons
+デバイスのアイコン
+
+Dials that show a number, like your PC's CPU or a usage limit, on the bar or in place of an app's icon. Turning them on adds a Live icons page.
+PC の CPU や使用量の上限などの数値を示すメーターを、バーに置くか、アプリのアイコンの代わりに表示します。オンにすると「ライブ アイコン」ページが追加されます。
+
+Dials that show a number: on the bar on their own, or in place of an app's icon.
+数値を示すメーター: バーに単独で置くか、アプリのアイコンの代わりに表示します。
+
+Dials that show a number: usage from Home Assistant, a number any program writes, or this PC's values. Turn one on for a dial of its own:
+数値を示すメーター: Home Assistant の使用量、プログラムが書き込む数値、この PC の値を表示できます。オンにすると、専用のメーターが表示されます:
+
+Dim icons
+アイコンを暗くする
+
+Dim tray icons
+トレイ アイコンを暗くする
+
+Dim {d}%
+暗さ {d}%
+
+Dims NimbleBar's own white text and icons.
+NimbleBar 自身の白い文字とアイコンを暗くします。
+
+Disk space (the Windows drive)
+ディスク領域 (Windows ドライブ)
+
+Display~the screen, a page of Windows' settings
+ディスプレイ
+
+Divider
+区切り線
+
+Do not disturb
+応答不可
+
+Do not disturb, on or off
+応答不可のオン/オフ
+
+Done
+完了
+
+Done rearranging
+並べ替えを終了
+
+Done. Save keeps this live icon itself, if it's new.
+完了しました。新しいライブ アイコンの場合、ライブ アイコン自体は「保存」で保存されます。
+
+Downloading version {v}: {p}%
+バージョン {v} をダウンロードしています: {p}%
+
+Drag a file onto an app to bring it forward
+ファイルをアプリの上にドラッグすると、そのアプリを前面に表示
+
+Drop icons here
+ここにアイコンをドロップ
+
+Drop pictures of your own in that folder and they show here.
+そのフォルダーに自分の画像を入れると、ここに表示されます。
+
+Each adds a page of its own while it's on. Nothing connects to a smart home until you set it up there.
+オンにしている間、それぞれ専用のページが追加されます。スマート ホームには、そのページで設定するまで接続しません。
+
+Each is used with the themes of its mode. Leave it empty for the theme's own.
+それぞれ、同じモードのテーマで使われます。空欄にすると、テーマの色になります。
+
+Each ring fills with a percent. Time gone, when given, shows behind it how much of a limit's time has passed, so using faster than that shows as ahead of pace.
+各リングはパーセントで満たされます。経過時間を指定すると、上限の期間がどれだけ過ぎたかがリングの背後に表示され、それより速く使うとペース超過として示されます。
+
+Edge of the screen
+画面の端
+
+Edit: {title}
+編集: {title}
+
+Email & accounts
+メールとアカウント
+
+Ember~a colour theme
+残り火
+
+Emoji
+絵文字
+
+Empty for the device's own name
+空欄ならデバイス本来の名前
+
+Empty ring
+空のリング
+
+Empty uses the theme's greys; "accent" uses the theme's accent.
+空欄ならテーマのグレー、「accent」ならテーマのアクセント カラーを使います。
+
+Enable click and drag to rearrange icons
+クリックしてドラッグでアイコンを並べ替えられるようにする
+
+End task
+タスクの終了
+
+Entity
+エンティティ
+
+Ethernet
+イーサネット
+
+Every Windows pin is already here.
+Windows のピン留めは、すべてここにあります。
+
+Every app that has shown a tray icon, and where its icon goes.
+トレイ アイコンを表示したことのあるすべてのアプリと、そのアイコンの表示場所。
+
+Every copy
+すべて
+
+Every setting is back to how it starts, but your pins, smart home, live icons, menu items and devices. Apply or Save to keep it; Reset goes back.
+ピン留め、スマート ホーム、ライブ アイコン、メニュー項目、デバイスを除く、すべての設定が初期状態に戻りました。このままにするには「適用」または「保存」、元に戻すには「リセット」を押します。
+
+Everything on these pages is kept in nimblebar.ini, in the settings folder next to nimblebar.exe. Edit it while this window is closed: saving here writes these pages' settings over it.
+これらのページの内容はすべて、nimblebar.exe と同じ場所の settings フォルダーにある nimblebar.ini に保存されます。編集は、このウィンドウを閉じてから行ってください。ここで保存すると、これらのページの設定で上書きされます。
+
+Extra data
+追加データ
+
+Extra options
+追加オプション
+
+Fan speeds and temperatures aren't here: Windows has no standard way to read them without the maker's driver or a hardware monitor program. Such a program, or a script, can write them to the live-values folder for a live icon to show.
+ファンの回転数と温度はここにはありません。Windows には、メーカーのドライバーやハードウェア監視プログラムなしでそれらを読み取る標準の方法がないためです。そうしたプログラムやスクリプトがライブ値フォルダーに書き込めば、ライブ アイコンに表示できます。
+
+Fan~the device
+ファン
+
+Far left
+左端
+
+Features
+機能
+
+Fill in Home Assistant's address and token above to pick from a list.
+一覧から選ぶには、上に Home Assistant のアドレスとトークンを入力してください。
+
+Fill in Home Assistant's address and token above, or pair a Hue bridge, to pick from a list.
+一覧から選ぶには、上に Home Assistant のアドレスとトークンを入力するか、Hue ブリッジをペアリングしてください。
+
+Find
+検索
+
+Find a setting
+設定の検索
+
+Find a setting  (Ctrl+F)
+設定の検索  (Ctrl+F)
+
+Find looks for the bridge on your network. To pair, press Pair, then the round button on top of the bridge within 30 seconds.
+「検索」で、ネットワーク上のブリッジを探します。ペアリングするには、「ペアリング」を押してから 30 秒以内に、ブリッジ上部の丸いボタンを押します。
+
+Finish
+完了
+
+Finish with defaults
+既定値で完了
+
+Focus
+フォーカス
+
+Focus session
+フォーカス セッション
+
+Focused
+使用中
+
+Focused brightness
+使用中の明るさ
+
+Fog~a colour theme
+霧
+
+Follow Windows light and dark mode
+Windows のライト/ダーク モードに合わせる
+
+Follow pins made in Windows
+Windows でのピン留めに合わせる
+
+Fonts
+フォント
+
+For developers
+開発者向け
+
+Forget
+削除
+
+Forget {profile}
+{profile} を削除
+
+Found a bridge at {one}. Press Pair next.
+{one} にブリッジが見つかりました。次に「ペアリング」を押してください。
+
+Found {n} bridges; using {first}. Type another's address to use it instead.
+{n} 台のブリッジが見つかりました。{first} を使います。別のブリッジを使うには、そのアドレスを入力してください。
+
+Free software under the GNU General Public License, version 3 or later: you may share and change it under that licence. It comes with no warranty. The licence is the file LICENSE, next to nimblebar.exe.
+GNU General Public License バージョン 3 以降に基づくフリー ソフトウェアです。このライセンスの下で共有および変更できます。保証は一切ありません。ライセンスは nimblebar.exe と同じ場所の LICENSE ファイルにあります。
+
+Frequent
+よく使うもの
+
+From the Home Assistant phone app. The second is optional: the level is greyed while it's off.
+Home Assistant のスマートフォン アプリから取得します。2 つ目は省略できます。オフの間、残量は淡色で表示されます。
+
+From the bottom
+下から
+
+GPU memory
+GPU メモリ
+
+Game Mode
+ゲーム モード
+
+Gaming
+ゲーム
+
+Gaming, Work, Before the big change...
+ゲーム用、仕事用、大きな変更の前など
+
+Gets brightness and colour temperature sliders on the bar. Pick lists your lights.
+バーに明るさと色温度のスライダーを表示します。「選択」でライトの一覧が表示されます。
+
+GitHub answered with an error (HTTP {s})
+GitHub がエラーを返しました (HTTP {s})
+
+GitHub takes no more questions from this address for now. Try again in an hour
+GitHub は現在、このアドレスからの問い合わせを受け付けていません。1 時間後にもう一度お試しください
+
+GitHub's answer couldn't be read
+GitHub の応答を読み取れませんでした
+
+Global scale
+全体の倍率
+
+Graphics
+グラフィック
+
+Graphite~a colour theme
+グラファイト
+
+Green~a colour theme
+緑
+
+Group windows of the same app
+同じアプリのウィンドウをグループ化
+
+Group {n}
+グループ {n}
+
+Grouping
+グループ化
+
+Groups
+グループ
+
+Grow
+拡大
+
+Headphones
+ヘッドホン
+
+Helper~a kind of thing in Home Assistant
+ヘルパー
+
+Hidden
+非表示
+
+Hidden icons' arrow
+非表示のアイコンの矢印
+
+Hide from the switcher
+切り替えリストに表示しない
+
+Hide in overflow
+オーバーフローに隠す
+
+Hides until needed
+必要なときだけ表示
+
+High contrast~a colour theme
+ハイ コントラスト
+
+Home Assistant
+Home Assistant
+
+Home Assistant didn't answer: {e}
+Home Assistant が応答しませんでした: {e}
+
+Home Assistant didn't give its list
+Home Assistant から一覧を取得できませんでした
+
+Home Assistant refused the token. Make a new one and try again.
+Home Assistant がトークンを拒否しました。新しいトークンを作成して、もう一度お試しください。
+
+Home Assistant: {e}
+Home Assistant: {e}
+
+Home Assistant: {e}.
+Home Assistant: {e}。
+
+How a button shows that its app is starting, from the click until its window appears. Each example plays here.
+クリックしてからウィンドウが表示されるまでの間、アプリの起動中であることをボタンでどう示すか。それぞれの例がここで再生されます。
+
+How every live icon looks
+すべてのライブ アイコンの外観
+
+Humidifier
+加湿器
+
+Icon
+アイコン
+
+Icon brightness...
+アイコンの明るさ...
+
+Icon maker
+アイコン作成
+
+Icon saved. It's in settings\tray-icons, next to nimblebar.exe.
+アイコンを保存しました。nimblebar.exe と同じ場所の settings\tray-icons にあります。
+
+Icon size
+アイコンのサイズ
+
+Icons for the device buttons at the bottom of the volume panel. Hidden leaves a device out of the switcher; choosing an icon brings it back.
+音量パネルの下部にあるデバイス ボタンのアイコン。「非表示」にすると、デバイスは切り替えリストに表示されません。アイコンを選ぶと再び表示されます。
+
+Icons in a group sit side by side. Behind its own arrow, a group shows as one button that opens it.
+グループ内のアイコンは隣り合って並びます。「専用の矢印の中」にすると、グループは 1 つのボタンになり、押すと開きます。
+
+If you've used NimbleBar before and made a backup of its settings.
+以前に NimbleBar を使っていて、設定のバックアップがある場合。
+
+Import a backup
+バックアップをインポート
+
+Import a backup...
+バックアップをインポート...
+
+Import my Windows pins
+Windows のピン留めをインポート
+
+In place of the icon of: {users}.
+次のアプリのアイコンの代わりに表示中: {users}。
+
+Include ones used in the last month
+過去 1 か月に使ったものを含める
+
+Inner ring
+内側のリング
+
+Install and restart
+インストールして再起動
+
+Installed apps
+インストールされているアプリ
+
+Inward
+内向き
+
+It couldn't be copied to {dir}: {e}
+{dir} にコピーできませんでした: {e}
+
+It searches apps and Windows Settings pages. It takes effect after saving.
+アプリと Windows の設定ページを検索します。保存すると有効になります。
+
+It starts as a copy of the set on the bar now and goes on the bar, to change from there.
+今バーにあるセットのコピーとして作成され、バーに表示されます。そこから変更していけます。
+
+It's told apart from the other {name} by {line}, which stays the same when it restarts.
+他の {name} とは{line}で区別されます。これは再起動しても変わりません。
+
+Its letters and colours
+文字と色
+
+Its time gone
+その経過時間
+
+Its tray icon in the corner
+隅のトレイ アイコン
+
+JSON merged into the call to Home Assistant. Usually empty; not used for Hue.
+Home Assistant への呼び出しに追加する JSON。通常は空欄です。Hue では使いません。
+
+Join
+接続
+
+Join {ssid}
+{ssid} に接続
+
+Keep the open panel when the pointer clips the next button's corner
+ポインターが隣のボタンの角をかすめても、開いているパネルを保つ
+
+Kept as it is now, with every page's settings, to come back to from Versions. What's pinned isn't part of a version: that's a pin set, on the Apps page.
+すべてのページの設定を今の状態で保存し、「バージョン」からいつでも戻せるようにします。ピン留めしたものはバージョンには含まれません。それは「アプリ」ページのピン留めセットです。
+
+Kept as “{name}”. It's under Versions.
+「{name}」として保存しました。「バージョン」にあります。
+
+Keyboard language
+入力言語
+
+Keyboard language, with two or more
+入力言語 (2 つ以上あるとき)
+
+Label
+ラベル
+
+Language
+言語
+
+Language & region
+言語と地域
+
+Laptop battery
+ノート PC のバッテリー
+
+Left
+左
+
+Left edge
+左端
+
+Left of {name}
+{name} の左
+
+Left to right on the bar, top to bottom here. The arrows move one; the picture above shows it. Ones that are off keep their place for when they're on.
+バーの左から右の順に、ここでは上から下に並びます。矢印で 1 つずつ移動でき、上の図に反映されます。オフのものも、オンにしたときのために位置を保ちます。
+
+Left-click
+左クリック
+
+Letter
+文字
+
+Letters
+文字
+
+Letters or emoji
+文字または絵文字
+
+Letters' colour
+文字の色
+
+Light
+ライト
+
+Light brightness
+ライトの明るさ
+
+Light colour temperature
+ライトの色温度
+
+Light mode
+ライト モード
+
+Light~a colour theme
+ライト
+
+Light~a lamp
+ライト
+
+Lines under apps
+アプリの下の線
+
+Live icons
+ライブ アイコン
+
+Live icons' sensors
+ライブ アイコンのセンサー
+
+Live icons: dials that show a number
+ライブ アイコン: 数値を示すメーター
+
+Live-values folder: {v}
+ライブ値フォルダー: {v}
+
+Live: {name}
+ライブ: {name}
+
+Loaded {label}. Apply or Save to keep it; Reset goes back.
+{label} を読み込みました。このままにするには「適用」または「保存」、元に戻すには「リセット」を押します。
+
+Location
+位置情報
+
+Lock screen
+ロック画面
+
+Log reveal and hide timings
+表示と非表示の所要時間をログに記録
+
+Looking for a Hue bridge...
+Hue ブリッジを探しています...
+
+Looking for a newer version...
+新しいバージョンを確認しています...
+
+Magnifier
+拡大鏡
+
+Main light
+メイン ライト
+
+Make an icon...
+アイコンを作成...
+
+Make it
+作成
+
+Master~the volume of everything
+マスター
+
+Media brightness
+メディアの明るさ
+
+Media controls
+メディア コントロール
+
+Media player
+メディア プレーヤー
+
+Memory
+メモリ
+
+Menu item {i} needs a name and something to open.
+メニュー項目 {i} には、名前と開くものが必要です。
+
+Microphone in use
+マイクを使用中
+
+Microphone privacy
+マイクのプライバシー
+
+Microphone, while an app uses it
+マイク (アプリが使用中のとき)
+
+Middle-click an app
+アプリを中央クリック
+
+Mobile hotspot
+モバイル ホットスポット
+
+Mobile network
+モバイル ネットワーク
+
+Mode
+モード
+
+Monitors
+モニター
+
+More app settings
+アプリのその他の設定
+
+More apps
+その他のアプリ
+
+More clock and battery settings
+時計とバッテリーのその他の設定
+
+More live icon settings
+ライブ アイコンのその他の設定
+
+More settings: theme, colours, sizes
+その他の設定: テーマ、色、サイズ
+
+More smart home settings
+スマート ホームのその他の設定
+
+More sound settings
+サウンドのその他の設定
+
+More tray icon settings
+トレイ アイコンのその他の設定
+
+Mouse
+マウス
+
+Mouse pointer
+マウス ポインター
+
+Moving from one button to the next switches panels at once. With this on, the top corner of the button beside the open panel's own is rounded off: crossing it on the way up to the panel keeps that panel open.
+ボタンから隣のボタンに移ると、パネルはすぐに切り替わります。これをオンにすると、開いているパネルのボタンの隣にあるボタンの上の角が丸く除外され、パネルに向かう途中でそこを横切っても、パネルは開いたままになります。
+
+Multitasking
+マルチタスク
+
+Mute {name}
+{name} をミュート
+
+Name
+名前
+
+Name the new set
+新しいセットの名前
+
+Name this version
+このバージョンの名前
+
+Names when the pointer rests on an app or a tray icon
+ポインターをアプリやトレイ アイコンに合わせたときに名前を表示
+
+Narrator
+ナレーター
+
+Network
+ネットワーク
+
+Network & internet
+ネットワークとインターネット
+
+Network settings
+ネットワーク設定
+
+Never dim
+暗くしない
+
+Never dimmed
+暗くしない
+
+Never group
+グループ化しない
+
+New group ({new_name})
+新しいグループ ({new_name})
+
+New group...
+新しいグループ...
+
+New pin set...
+新しいピン留めセット...
+
+New window
+新しいウィンドウ
+
+Next
+次へ
+
+Next month
+翌月
+
+Next track
+次のトラック
+
+Night Paper~a colour theme
+夜の紙
+
+Night light
+夜間モード
+
+Night light and do not disturb open their Windows settings page where they can't be switched from here. Right-click always opens it.
+夜間モードと応答不可は、ここから切り替えられない場合、Windows の設定ページを開きます。右クリックすると、常に設定ページが開きます。
+
+Night light, on or off
+夜間モードのオン/オフ
+
+NimbleBar backups
+NimbleBar のバックアップ
+
+NimbleBar can't read its settings file, so the settings window stays closed and the file is left as it is.\n\n{path}\n{why}\n\nIf you edited it by hand, save it as UTF-8 text and restart NimbleBar. Or move the file somewhere else and restart NimbleBar to start again from the defaults.
+NimbleBar は設定ファイルを読み取れません。そのため設定ウィンドウは開かず、ファイルには手を加えません。\n\n{path}\n{why}\n\n手動で編集した場合は、UTF-8 テキストとして保存し、NimbleBar を再起動してください。または、ファイルを別の場所に移してから NimbleBar を再起動すると、既定値から始められます。
+
+NimbleBar can't use this picture:\n{file}\n\n{e}
+NimbleBar はこの画像を使えません:\n{file}\n\n{e}
+
+NimbleBar couldn't reset its appearance: {e}
+NimbleBar の外観をリセットできませんでした: {e}
+
+NimbleBar couldn't restart: {e}.
+NimbleBar を再起動できませんでした: {e}。
+
+NimbleBar is closed and the Windows taskbar is back.\n\nIf it still isn't showing, restart Windows Explorer: Ctrl+Shift+Esc, then Restart on Windows Explorer (docs\TROUBLESHOOTING.md has the details).
+NimbleBar を終了し、Windows のタスク バーに戻しました。\n\nまだ表示されない場合は、エクスプローラーを再起動してください。Ctrl+Shift+Esc を押し、「エクスプローラー」で「再起動」を選びます (詳しくは docs\TROUBLESHOOTING.md をご覧ください)。
+
+NimbleBar is running with the basics.\n\nThere's more when you want it: smart home buttons, a volume slider on the bar, its own Start menu and more. Right-click an empty part of the bar, choose NimbleBar settings: Your bar shows every part the bar can have.
+NimbleBar を基本的な機能で実行しています。\n\nスマート ホームのボタン、バーの音量スライダー、独自のスタート メニューなど、ほかの機能も必要なときに使えます。バーの空いている場所を右クリックして「NimbleBar の設定」を選んでください。「バーの構成」に、バーに表示できるすべての部分があります。
+
+NimbleBar settings
+NimbleBar の設定
+
+NimbleBar {version} is out...
+NimbleBar {version} が公開されました...
+
+NimbleBar's appearance is back to its defaults. Pins, Home Assistant and your other settings are unchanged.\n\n{saved}
+NimbleBar の外観を既定値に戻しました。ピン留め、Home Assistant、その他の設定は変わっていません。\n\n{saved}
+
+NimbleBar's folder can't be written to ({e})
+NimbleBar のフォルダーに書き込めません ({e})
+
+NimbleBar's log says what it did and why: what to look at when something seems wrong.
+NimbleBar のログには、何をなぜ行ったかが記録されます。何かおかしいと感じたときに確認してください。
+
+NimbleBar's own Start menu, on the Windows key too
+NimbleBar 独自のスタート メニュー (Windows キーでも開きます)
+
+No answer from this network
+このネットワークから応答がありません
+
+No apps on the bar right now.
+現在バーにアプリはありません。
+
+No apps or settings match
+一致するアプリや設定はありません
+
+No audio device
+オーディオ デバイスがありません
+
+No bridge answered. Type its address: the Hue app shows it under Settings, My Hue system, the bridge.
+ブリッジから応答がありませんでした。アドレスを入力してください。Hue アプリの「設定」>「マイ Hue システム」> ブリッジに表示されています。
+
+No buttons yet. Add one.
+ボタンはまだありません。追加してください。
+
+No group
+グループなし
+
+No icon
+アイコンなし
+
+No icons here
+ここにアイコンはありません
+
+No icons match. Try another word.
+一致するアイコンがありません。別の言葉でお試しください。
+
+No internet
+インターネットなし
+
+No items yet. Add one.
+項目はまだありません。追加してください。
+
+No live icons yet. Turn on one of this PC's above, or add one.
+ライブ アイコンはまだありません。上にあるこの PC の値をオンにするか、追加してください。
+
+No paired Bluetooth headphones or speakers found.
+ペアリング済みの Bluetooth ヘッドホンやスピーカーが見つかりません。
+
+No pinned apps. Right-click an app on the bar to pin it.
+ピン留めしたアプリはありません。バーのアプリを右クリックするとピン留めできます。
+
+No setting matches “{words}”.
+「{words}」に一致する設定はありません。
+
+No tray icons seen yet.
+トレイ アイコンはまだ表示されていません。
+
+No version has been published yet
+公開されているバージョンはまだありません
+
+None
+なし
+
+None~no movement when an app starts
+なし
+
+Not backed up: {e}.
+バックアップできませんでした: {e}。
+
+Not connected
+未接続
+
+Not encrypted
+暗号化されていません
+
+Not here
+近くにありません
+
+Not imported: {e}.
+インポートできませんでした: {e}。
+
+Not in place of any app's icon yet.
+まだどのアプリのアイコンの代わりにもなっていません。
+
+Not in range
+範囲外
+
+Not joined: check the password
+接続できませんでした。パスワードを確認してください
+
+Not paired yet.
+まだペアリングされていません。
+
+Not running
+実行されていません
+
+Not running; last seen today
+実行されていません。最後に確認: 今日
+
+Not running; last seen yesterday
+実行されていません。最後に確認: 昨日
+
+Not running; last seen {d} days ago
+実行されていません。最後に確認: {d} 日前
+
+Nothing
+なし
+
+Nothing by that name fits here.
+その名前で、ここに使えるものはありません。
+
+Nothing chosen yet
+まだ何も選択されていません
+
+Nothing found that fits here.
+ここに使えるものは見つかりませんでした。
+
+Notifications
+通知
+
+Notifications button
+通知ボタン
+
+Now playing in the volume panel
+音量パネルに再生中のメディアを表示
+
+Now the app that shares a button with {a}.
+次は、{a} とボタンを共有するアプリです。
+
+Off
+オフ
+
+Offer Bluetooth devices that aren't connected
+接続していない Bluetooth デバイスも表示する
+
+On
+オン
+
+On hover
+ポインターを合わせたとき
+
+On its own it's information only: clicking it does nothing. In place of an app's icon, the app's button shows the number and still opens the app. For a tray app, Shift+right-click its icon on the bar.
+単独で置くと情報を表示するだけで、クリックしても何も起きません。アプリのアイコンの代わりにすると、アプリのボタンが数値を表示し、クリックすれば今までどおりアプリが開きます。トレイ アプリの場合は、バーのアイコンを Shift キーを押しながら右クリックします。
+
+On right-click
+右クリックしたとき
+
+On screen, maximised windows stop at it, and it gives way to a full-screen video or game. Hidden, it comes up when the pointer touches its edge of the screen.
+常に表示すると、最大化したウィンドウはバーの手前で止まり、全画面のビデオやゲームのときはバーが隠れます。必要なときだけ表示すると、ポインターが画面のその端に触れたときにバーが現れます。
+
+On the bar
+バーに表示
+
+On the bar now
+今バーに表示中
+
+On the bar on its own, as a dial
+バーに単独で、メーターとして表示
+
+One file with all your settings, pins, icons and saved versions, as last saved. It also holds your smart home keys, so keep it to yourself. Files you keep outside NimbleBar's own folders aren't in it.
+最後に保存した時点の設定、ピン留め、アイコン、保存したバージョンをすべて 1 つのファイルにまとめます。スマートホームのキーも含まれるため、他の人に渡さないでください。NimbleBar のフォルダーの外にあるファイルは含まれません。
+
+Only this icon. Turned off, it looks like every other live icon again.
+このアイコンだけに適用します。オフにすると、他のすべてのライブ アイコンと同じ外観に戻ります。
+
+Only this one
+これだけ
+
+Opacity
+不透明度
+
+Open
+開く
+
+Open nimblebar.ini
+nimblebar.ini を開く
+
+Open page ›
+ページを開く ›
+
+Open the icons folder
+アイコン フォルダーを開く
+
+Open the live-values folder
+ライブ値フォルダーを開く
+
+Open the log
+ログを開く
+
+Opens
+開くもの
+
+Opens Windows' Task View: every open window, and your desktops.
+Windows のタスク ビューを開きます。開いているすべてのウィンドウとデスクトップが表示されます。
+
+Open~a network without a password
+オープン
+
+Optional features
+オプション機能
+
+Optional: sensor.name or value.name
+省略可: sensor.name または value.name
+
+Or drag it along the bar above. Parts beside each other never overlap; the apps take the room that's left.
+上のバーに沿ってドラッグすることもできます。隣り合う部分が重なることはなく、残りの場所にアプリが入ります。
+
+Order: the arrows, or drag icons on the bar. Shift+right-click an icon on the bar for a quick hide.
+順序: 矢印を使うか、バーのアイコンをドラッグします。すばやく隠すには、バーのアイコンを Shift キーを押しながら右クリックします。
+
+Other monitors
+他のモニター
+
+Other monitors show only their own windows
+他のモニターには、そのモニターのウィンドウだけを表示
+
+Outer ring
+外側のリング
+
+Outline the corner dead zones on the bar
+バー上に角の除外範囲の輪郭を表示
+
+Output devices
+出力デバイス
+
+Output devices on the bar, to switch with one click
+バーに出力デバイスを表示し、1 クリックで切り替える
+
+Output devices, to switch with one click
+出力デバイス (1 クリックで切り替え)
+
+Overflow
+オーバーフロー
+
+Own icon
+独自のアイコン
+
+Own, -{d}%
+独自、-{d}%
+
+Own, bright
+独自、明るいまま
+
+Padding
+余白
+
+Pair
+ペアリング
+
+Pair a Hue bridge above to pick from a list.
+一覧から選ぶには、上で Hue ブリッジをペアリングしてください。
+
+Pair a new device
+新しいデバイスのペアリング
+
+Paired with the bridge. Pick its lights and scenes below, then Save.
+ブリッジとペアリングしました。下でライトとシーンを選び、「保存」を押してください。
+
+Paired, but couldn't save the key: {e}.
+ペアリングしましたが、キーを保存できませんでした: {e}。
+
+Paired. {n} lights, rooms and scenes to pick from below.
+ペアリングしました。下で {n} 個のライト、部屋、シーンから選べます。
+
+Panels on hover
+ポインターを合わせて開くパネル
+
+Paper~a colour theme
+紙
+
+Password
+パスワード
+
+Password for {ssid}
+{ssid} のパスワード
+
+Paste a long-lived access token
+長期間有効なアクセス トークンを貼り付け
+
+Pause
+一時停止
+
+Pause and reconnect when Bluetooth headphones drop out
+Bluetooth ヘッドホンが切れたら一時停止し、再接続する
+
+Pauses what's playing, reconnects them, and carries on if they're back within 10 minutes. Works with any Bluetooth headphones or speaker.
+再生中のものを一時停止して再接続し、10 分以内に戻れば再生を続けます。どの Bluetooth ヘッドホンやスピーカーでも使えます。
+
+Peek at the desktop on the corner strip
+隅の細い部分でデスクトップをプレビュー
+
+Pen & Windows Ink
+ペンと Windows Ink
+
+Personalization
+個人用設定
+
+Philips Hue
+Philips Hue
+
+Phone
+スマートフォン
+
+Phone at home
+自宅にあるスマートフォン
+
+Phone battery
+スマートフォンのバッテリー
+
+Pick
+選択
+
+Pick a part of the bar to turn its pieces on or off, or drag it to move it.
+バーの部分を選んで中の項目をオンまたはオフにするか、ドラッグして移動します。
+
+Pictures
+画像
+
+Pictures in your icons folder. Drop more in and they show here at once.
+アイコン フォルダーの画像。画像を追加すると、すぐここに表示されます。
+
+Pin on every pin set
+すべてのピン留めセットにピン留めする
+
+Pin set: {n}
+ピン留めセット: {n}
+
+Pin set: {n}  ✓
+ピン留めセット: {n}  ✓
+
+Pin sets
+ピン留めセット
+
+Pin to taskbar
+タスク バーにピン留めする
+
+Pin to this list
+この一覧にピン留めする
+
+Pinned
+ピン留め済み
+
+Pinned in “{pin_set}”
+「{pin_set}」にピン留め済み
+
+Place
+位置
+
+Place {n} of {of}
+{of} 個中 {n} 番目
+
+Play
+再生
+
+Power & battery
+電源とバッテリー
+
+Power & battery settings
+電源とバッテリーの設定
+
+Press the round button on top of the bridge now (30 seconds)...
+ブリッジ上部の丸いボタンを今押してください (30 秒以内)...
+
+Previous month
+前月
+
+Previous track
+前のトラック
+
+Previous, play and next while something plays
+再生中に前へ、再生、次へを表示
+
+Printers & scanners
+プリンターとスキャナー
+
+Privacy & security
+プライバシーとセキュリティ
+
+Programs
+プログラム
+
+Programs and files
+プログラムとファイル
+
+Proxy
+プロキシ
+
+Pulse
+パルス
+
+Put NimbleBar's colours, sizes, brightness and icon dimming back to their defaults?\n\nPins, Home Assistant and your other settings stay. The old settings are kept as a backup in the data folder next to nimblebar.exe, and NimbleBar restarts.
+NimbleBar の色、サイズ、明るさ、アイコンの暗さを既定値に戻しますか?\n\nピン留め、Home Assistant、その他の設定はそのままです。以前の設定は nimblebar.exe と同じ場所の data フォルダーにバックアップとして残り、NimbleBar が再起動します。
+
+Quick settings
+クイック設定
+
+Quick settings: a panel of the above and more
+クイック設定: 上の項目などをまとめたパネル
+
+Quick start
+クイック スタート
+
+Quick start isn't recommended: it starts with the basics only. You can set the rest up later in Settings.
+クイック スタートはお勧めしません。基本的な機能だけで始まります。残りは後で「設定」から追加できます。
+
+Quit NimbleBar
+NimbleBar を終了
+
+Reading the list...
+一覧を読み取っています...
+
+Rearrange these buttons
+これらのボタンを並べ替える
+
+Recent
+最近使ったもの
+
+Recovery
+回復
+
+Red~a colour theme
+赤
+
+Remote Desktop
+リモート デスクトップ
+
+Remote~a remote control
+リモコン
+
+Remove
+削除
+
+Remove button
+ボタンを削除
+
+Remove divider
+区切り線を削除
+
+Remove from this list
+この一覧から削除する
+
+Remove spacer
+スペーサーを削除
+
+Remove this icon
+このアイコンを削除
+
+Removed the pin set “{name}”. Its file is kept in settings\pin-sets\removed, next to nimblebar.exe.
+ピン留めセット「{name}」を削除しました。ファイルは nimblebar.exe と同じ場所の settings\pin-sets\removed に残っています。
+
+Rename
+名前の変更
+
+Replace
+置き換え
+
+Replace NimbleBar's settings and pins with the ones in this backup?\n\n{file}\n\nWhat you have now is kept as a backup in the data folder next to nimblebar.exe, and NimbleBar restarts.\n\nSettings can hold commands to run, so import only a backup you trust.
+NimbleBar の設定とピン留めを、このバックアップの内容に置き換えますか?\n\n{file}\n\n現在の内容は nimblebar.exe の隣の data フォルダーにバックアップとして残り、NimbleBar は再起動します。\n\n設定には実行されるコマンドが含まれることがあります。信頼できるバックアップだけをインポートしてください。
+
+Reset
+リセット
+
+Reset all settings
+すべての設定をリセット
+
+Reset appearance
+外観をリセット
+
+Reset appearance to defaults
+外観を既定値にリセット
+
+Restart NimbleBar
+NimbleBar を再起動
+
+Restart NimbleBar to use: {what}.
+次の変更を使うには NimbleBar を再起動してください: {what}。
+
+Restart now
+今すぐ再起動
+
+Restore puts the light back to what the sliders last set.
+「スライダーの値に戻す」を選ぶと、ライトはスライダーで最後に設定した状態に戻ります。
+
+Restore sliders
+スライダーの値に戻す
+
+Reveal over borderless games
+枠なし表示のゲーム上でもバーを表示する
+
+Reveal timings in the log
+表示の所要時間をログに記録
+
+Right
+右
+
+Right edge
+右端
+
+Right of {name}
+{name} の右
+
+Right-click
+右クリック
+
+Right-click an app on the bar, Change icon, to change one. A live icon's look and what it shows are on the Live icons page.
+変更するには、バーのアプリを右クリックして「アイコンの変更」を選びます。ライブ アイコンの外観と表示内容は「ライブ アイコン」ページにあります。
+
+Right-click an app on the bar, Change icon, to change one. Live icons are turned off, so apps given one show their own icon.
+変更するには、バーのアプリを右クリックして「アイコンの変更」を選びます。ライブ アイコンはオフになっているため、ライブ アイコンを設定したアプリも本来のアイコンで表示されます。
+
+Right-click opens them either way.
+どちらの場合も、右クリックで開きます。
+
+Room
+部屋
+
+Rounded square
+角丸四角形
+
+Run it
+実行する
+
+Running
+実行中
+
+Runs
+実行するもの
+
+Same as Windows
+Windows と同じ
+
+Same as all app icons
+すべてのアプリ アイコンと同じ
+
+Same as all tray icons
+すべてのトレイ アイコンと同じ
+
+Saturation
+鮮やかさ
+
+Save and exit
+保存して終了
+
+Save it
+保存
+
+Save these settings with a name...
+これらの設定に名前を付けて保存...
+
+Save your changes to NimbleBar's settings?\n\nNo puts the bar back the way it was.
+NimbleBar の設定への変更を保存しますか?\n\n「いいえ」を選ぶと、バーは元の状態に戻ります。
+
+Saved
+保存済み
+
+Saved networks ({known})
+保存済みのネットワーク ({known})
+
+Saved.
+保存しました。
+
+Saved. Restart to use the changes named at the top.
+保存しました。上に示した変更を使うには再起動してください。
+
+Saving...
+保存しています...
+
+Scales the whole bar: icons, clock, spacing and height. The app and tray icons have sizes of their own too.
+バー全体の大きさを変えます: アイコン、時計、間隔、高さ。アプリ アイコンとトレイ アイコンには、個別のサイズ設定もあります。
+
+Scene
+シーン
+
+School, Work, Gaming...
+学校用、仕事用、ゲーム用...
+
+Script
+スクリプト
+
+Search apps and settings
+アプリと設定を検索
+
+Search icons: light, fan, power...
+アイコンを英語で検索: light、fan、power...
+
+Select a button to change its icon, label, entity or mode. Drag the handles to reorder.
+ボタンを選ぶと、アイコン、ラベル、エンティティ、モードを変更できます。順序を変えるには、ハンドルをドラッグします。
+
+Send to phone
+スマートフォンに送る
+
+Sensor
+センサー
+
+Sepia~a colour theme
+セピア
+
+Set it up (recommended), about 2 minutes
+設定する (推奨)、約 2 分
+
+Set up smart home
+スマート ホームを設定
+
+Settings
+設定
+
+Shift switches
+Shift キーで切り替え
+
+Show below
+表示する残量
+
+Show desktop
+デスクトップの表示
+
+Show hidden icons
+非表示のアイコンを表示
+
+Show on taskbar
+タスク バーに表示
+
+Show parts that are off
+オフの部分も表示
+
+Show window titles
+ウィンドウのタイトルを表示
+
+Showing the bar
+バーの表示
+
+Shown
+表示
+
+Shown only when there's something to show
+表示するものがあるときだけ表示されます
+
+Shown when you hover over the button
+ボタンにポインターを合わせると表示されます
+
+Sign-in needed
+サインインが必要
+
+Sign-in options
+サインイン オプション
+
+Siren
+サイレン
+
+Size
+サイズ
+
+Slate~a colour theme
+スレート
+
+Slider width
+スライダーの幅
+
+Sliders open
+スライダーを開く操作
+
+Smart home
+スマート ホーム
+
+Smart home buttons and light sliders (Home Assistant, Philips Hue)
+スマート ホームのボタンとライトのスライダー (Home Assistant、Philips Hue)
+
+Solarized dark~a colour theme
+Solarized ダーク
+
+Sound
+サウンド
+
+Sound devices
+サウンド デバイス
+
+Spacer
+スペーサー
+
+Speaker
+スピーカー
+
+Start
+スタート
+
+Start button
+スタート ボタン
+
+Start over
+初期状態に戻す
+
+Start with Windows
+Windows の起動時に開始
+
+Starting an app
+アプリの起動
+
+Startup
+スタートアップ
+
+Startup apps
+スタートアップ アプリ
+
+Stays on screen
+常に画面に表示
+
+Storage
+ストレージ
+
+Sweep
+スイープ
+
+Switch the microphone too, when the device has one
+デバイスにマイクがある場合は、マイクも切り替える
+
+Switch windows
+ウィンドウを切り替え
+
+Switching devices
+デバイスの切り替え
+
+Switch~a device that is switched on and off
+スイッチ
+
+System control
+システム コントロール
+
+System sounds
+システム音
+
+Take out {a}
+{a} を外す
+
+Task Manager
+タスク マネージャー
+
+Task View
+タスク ビュー
+
+Task view
+タスク ビュー
+
+Taskbar
+タスク バー
+
+Tasks
+タスク
+
+Text size
+テキストのサイズ
+
+That app shows its own icon again.
+そのアプリは本来のアイコンに戻りました。
+
+The Hue bridge's address should look like 192.168.1.30.
+Hue ブリッジのアドレスは 192.168.1.30 のような形式です。
+
+The arrow that opens the icons put away: on the tray's left or its right.
+しまってあるアイコンを開く矢印: トレイの左側または右側。
+
+The backup wasn't imported: {e}.
+バックアップはインポートされませんでした: {e}。
+
+The bar
+バー
+
+The bar colour should look like #0F0F10.
+バーの色は #0F0F10 のような形式です。
+
+The bar is busy; try again.
+バーが処理中です。もう一度お試しください。
+
+The bridge's button wasn't pressed in time. Press Pair to try again.
+時間内にブリッジのボタンが押されませんでした。もう一度「ペアリング」を押してください。
+
+The clock's size, and which batteries show on the bar.
+時計のサイズと、バーに表示するバッテリー。
+
+The first {n} of the {all} pictures in your icons folder. Choose a file reaches the rest.
+アイコン フォルダーにある {all} 個の画像のうち、最初の {n} 個です。残りは「ファイルを選択」で選べます。
+
+The icon plus the room around it, so it sets the gap between apps.
+アイコンとそのまわりの余白です。アプリの間隔はこれで決まります。
+
+The old settings are saved in the data folder next to nimblebar.exe as:\n{n}
+以前の設定は、nimblebar.exe と同じ場所の data フォルダーに次の名前で保存しました:\n{n}
+
+The outlines show, in red, the corner of each hover button that keeps a neighbour's panel open.
+ポインターを合わせて開くボタンの角のうち、隣のパネルを開いたままに保つ部分を赤い輪郭で示します。
+
+The phone comes from Home Assistant: set its sensor on the Smart home page. Greyed while the phone is out.
+スマートフォンの情報は Home Assistant から取得します。センサーは「スマート ホーム」ページで設定してください。スマートフォンが外出先にある間は淡色で表示されます。
+
+The pin set on the bar stays. Use another one first, then remove this.
+バーで使用中のピン留めセットは削除できません。先に別のセットに切り替えてから、削除してください。
+
+The system control icons (Wi-Fi, Bluetooth, volume and the rest) can go dimmer still.
+システム コントロールのアイコン (Wi-Fi、Bluetooth、音量など) は、さらに暗くできます。
+
+The time and date follow your Windows region settings: 12 or 24 hour, and the short date.
+時刻と日付は Windows の地域設定に従います: 12 時間制または 24 時間制と、短い形式の日付。
+
+The time and date, as your Windows region settings write them.
+Windows の地域設定の形式で表示した時刻と日付。
+
+The whole bar
+バー全体
+
+Theme
+テーマ
+
+Theme, colours and sizes.
+テーマ、色、サイズ。
+
+Themes
+テーマ
+
+There were no settings files to change.
+変更する設定ファイルはありませんでした。
+
+There's a pin set called “{name}” already.
+「{name}」というピン留めセットは既にあります。
+
+These show at the top when you right-click the bar.
+バーを右クリックしたとき、メニューの一番上に表示されます。
+
+Thickness
+太さ
+
+This PC
+この PC
+
+This PC: {label}
+この PC: {label}
+
+This copy of NimbleBar was built without smart home support.
+この NimbleBar は、スマート ホームに対応せずにビルドされています。
+
+This icon goes on every {name} in the tray: nothing tells these copies apart (same program, same app id, same command line).
+このアイコンは、トレイのすべての {name} に使われます。同じプログラム、同じアプリ ID、同じコマンド ラインのため、互いに区別できません。
+
+This icon goes on {name} in the tray, every time it runs.
+このアイコンは、トレイの {name} に、実行されるたびに使われます。
+
+This icon goes on {name}'s button on the bar.
+このアイコンは、バーの {name} のボタンに使われます。
+
+This icon's own colours. Empty ones use the colours set for every live icon, further down.
+このアイコン独自の色です。空欄にすると、下にあるすべてのライブ アイコン共通の色が使われます。
+
+This is version {this}, the newest.
+バージョン {this} です。最新の状態です。
+
+This is version {this}.
+バージョン {this} です。
+
+This one belongs to the window "{t}".
+これはウィンドウ「{t}」のものです。
+
+Tick any others you use. In the switcher, a click on one connects it and switches to it. Right-click any device there to hide it.
+他に使うものがあればオンにしてください。切り替えリストでクリックすると、接続してそのデバイスに切り替わります。リストのデバイスを右クリックすると非表示にできます。
+
+Time gone
+経過時間
+
+Time size
+時刻のサイズ
+
+Together
+まとめる
+
+Toggle
+切り替え
+
+Token
+トークン
+
+Top
+上
+
+Touch keyboard
+タッチ キーボード
+
+Touchpad
+タッチパッド
+
+Tray apps
+トレイ アプリ
+
+Tray icon
+トレイ アイコン
+
+Tray icons
+トレイ アイコン
+
+Troubleshoot
+トラブルシューティング
+
+Turn one on for a dial of its own on the bar. Each is a live icon in the list below, to recolour or change.
+オンにすると、バーに専用のメーターが表示されます。それぞれ下の一覧のライブ アイコンになり、色や内容を変更できます。
+
+Turning it on adds a Smart home page to set them up. Nothing connects until you do.
+オンにすると、設定用の「スマート ホーム」ページが追加されます。設定するまで、何にも接続しません。
+
+Type a name for the pin set first.
+先にピン留めセットの名前を入力してください。
+
+Type a name for this version first.
+先にこのバージョンの名前を入力してください。
+
+Type any part of a name.
+名前の一部を入力してください。
+
+Type any part of a name. Picking one also fills in the label and the mode.
+名前の一部を入力してください。選ぶと、ラベルとモードも入力されます。
+
+Type some letters, pick an emoji, or choose a background.
+文字を入力するか、絵文字または背景を選んでください。
+
+Type the bridge's address first, or press Find.
+先にブリッジのアドレスを入力するか、「検索」を押してください。
+
+Typing
+入力
+
+USB
+USB
+
+Unavailable
+利用不可
+
+Unknown
+不明
+
+Unpin from taskbar
+タスク バーからピン留めを外す
+
+Unpin from this list
+この一覧からピン留めを外す
+
+Unpinned when you Apply or Save.
+「適用」または「保存」を押すとピン留めが外れます。
+
+Up to four letters read best. Press Win+. in the box for any emoji, or pick one below.
+4 文字までが読みやすくなります。ボックスで Win+. を押すと好きな絵文字を入力できます。下から選ぶこともできます。
+
+Updates
+更新プログラム
+
+Updates, diagnostics and the settings file.
+更新プログラム、診断、設定ファイル。
+
+Use it for an app...
+アプリに使う...
+
+Use the app's own icon
+アプリ本来のアイコンを使う
+
+Use this icon
+このアイコンを使う
+
+Use “{n}”
+「{n}」を使う
+
+Used
+使用量
+
+Used, ahead of pace
+使用量 (ペース超過)
+
+Usually empty
+通常は空欄
+
+VPN
+VPN
+
+Version {version} is out. This is version {this}.
+バージョン {version} が公開されています。現在のバージョンは {this} です。
+
+Version {v} is in place. Restart NimbleBar to use it.
+バージョン {v} の準備ができました。使うには NimbleBar を再起動してください。
+
+Version {v} wasn't installed: {e}
+バージョン {v} をインストールできませんでした: {e}
+
+Versions
+バージョン
+
+Volume
+音量
+
+Volume and media
+音量とメディア
+
+Volume and media on the bar, and switching between speakers and headphones.
+バーの音量とメディア、スピーカーとヘッドホンの切り替え。
+
+Volume mixer
+音量ミキサー
+
+Volume slider
+音量スライダー
+
+Volume slider beside the speaker
+スピーカーの横に音量スライダーを表示
+
+Volume {n}%
+音量 {n}%
+
+Volume, no audio device
+音量、オーディオ デバイスなし
+
+Welcome to NimbleBar
+NimbleBar へようこそ
+
+What NimbleBar itself shows and tells a screen reader. Dates and times follow your region in Windows.
+NimbleBar 自体が表示し、スクリーン リーダーに伝える言語です。日付と時刻は Windows の地域設定に従います。
+
+What it shows
+表示する内容
+
+What the menu says
+メニューに表示する名前
+
+Wheel on an app
+アプリ上でのホイール操作
+
+When it shows, and its panels
+表示するタイミングとパネル
+
+When the bar shows, where, and how its panels open.
+バーを表示するタイミングと場所、パネルの開き方。
+
+Where it goes
+配置場所
+
+Where it shows
+表示場所
+
+Where it starts
+最初の位置
+
+Which icons
+対象のアイコン
+
+Wi-Fi
+Wi-Fi
+
+Wi-Fi, Bluetooth and volume, and whichever of these you turn on, together in one group.
+Wi-Fi、Bluetooth、音量と、次のうちオンにしたものを 1 つのグループにまとめて表示します。
+
+Win+1 to 9, Win+T and Win+B use this bar
+Win+1 ～ 9、Win+T、Win+B をこのバーで使う
+
+Window
+ウィンドウ
+
+Window previews
+ウィンドウのプレビュー
+
+Window previews on hover
+ポインターを合わせたときにウィンドウをプレビュー
+
+Windows Security
+Windows セキュリティ
+
+Windows Update
+Windows Update
+
+Windows can't open it as a picture. Try a PNG or ICO file.
+Windows で画像として開けません。PNG または ICO ファイルをお試しください。
+
+Windows couldn't check whether it was withdrawn
+Windows は、失効しているかどうかを確認できませんでした
+
+Windows couldn't compute a checksum: {message}
+Windows はチェックサムを計算できませんでした: {message}
+
+Windows couldn't connect
+Windows は接続できませんでした
+
+Windows doesn't accept the certificate of {host}: {why}
+Windows は {host} の証明書を受け入れません: {why}
+
+Windows doesn't know who issued it, as with a self-signed one
+自己署名証明書などのため、Windows は発行元を確認できません
+
+Windows quick settings
+Windows のクイック設定
+
+Windows refused it (error {code})
+Windows に拒否されました (エラー {code})
+
+Windows taskbar settings
+Windows のタスク バーの設定
+
+Windows wouldn't forget it
+Windows はネットワークを削除できませんでした
+
+Windows' contrast theme
+Windows のコントラスト テーマ
+
+Windows~the open windows of an app
+ウィンドウ
+
+Wired network
+有線ネットワーク
+
+Wireless
+ワイヤレス
+
+Wrong password
+パスワードが違います
+
+Your bar
+バーの構成
+
+Your icons folder has no pictures yet. Drop some in and they show here at once.
+アイコン フォルダーにはまだ画像がありません。画像を入れると、すぐここに表示されます。
+
+Your live icons
+自分のライブ アイコン
+
+Your other live icons, on the bar
+バーにある他のライブ アイコン
+
+Your own menu items
+独自のメニュー項目
+
+Your pictures
+自分の画像
+
+`{name}` in it is encrypted
+その中の `{name}` は暗号化されています
+
+`{name}` in it is too large
+その中の `{name}` は大きすぎます
+
+`{name}` in the zip is cut short
+zip 内の `{name}` が途中で切れています
+
+`{name}` in the zip is damaged
+zip 内の `{name}` が破損しています
+
+`{name}` in the zip is packed in a way NimbleBar can't read ({m})
+zip 内の `{name}` は NimbleBar が読み取れない方法で圧縮されています ({m})
+
+`{url}`: `{h}` isn't an IPv6 address
+`{url}`: `{h}` は IPv6 アドレスではありません
+
+`{url}`: bad port
+`{url}`: ポートが正しくありません
+
+`{url}`: missing ]
+`{url}`: ] がありません
+
+`{url}`: missing host
+`{url}`: ホストがありません
+
+`{url}`: there is a space or another character in it that an address can't have
+`{url}`: 空白など、アドレスに使えない文字が含まれています
+
+a file name in it isn't readable text
+その中のファイル名が読み取れるテキストではありません
+
+accent, or #6FA8DC
+accent または #6FA8DC
+
+account, profile, microsoft account
+アカウント, プロフィール, プロファイル, microsoft アカウント, マイクロソフト
+
+an app
+アプリ
+
+antivirus, defender, firewall, virus
+ウイルス対策, ウイルス, ウィルス, defender, ディフェンダー, ファイアウォール
+
+app volume, audio
+アプリの音量, 音量, オーディオ, 音
+
+Apps the volume panel leaves out. Right-click one in the panel to hide it, or to bring hidden ones back.
+音量パネルに表示しないアプリです。パネルのアプリを右クリックすると、非表示にしたり、非表示のアプリを戻したりできます。
+
+as for every live icon
+すべてのライブ アイコンと同じ
+
+audio, volume, speakers, output, input, microphone
+オーディオ, 音量, 音, スピーカー, 出力, 入力, マイク
+
+bad port
+ポートが正しくありません
+
+badge unread count overlay download progress tooltip name label hover
+バッジ 未読 件数 オーバーレイ ダウンロード 進行状況 ツールヒント 名前 ラベル ホバー
+
+behind its own arrow
+専用の矢印の中
+
+bigger text, font size
+大きな文字, 文字サイズ, フォント サイズ, 文字の大きさ
+
+blue light, warm, colour temperature
+ブルーライト, 暖色, 色温度, ナイトモード
+
+can't find {bridge}
+{bridge} が見つかりません
+
+can't find {bridge}: {e}
+{bridge} が見つかりません: {e}
+
+can't reach the bridge at {bridge}: {e}
+{bridge} のブリッジに接続できません: {e}
+
+cancelled
+キャンセルされました
+
+charging
+充電中
+
+Charging case
+充電ケース
+
+choose
+選択
+
+choose a colour
+色を選択
+
+clear
+クリア
+
+click to change
+クリックして変更
+
+click to close
+クリックして閉じる
+
+Clicks and keys
+クリックとキー
+
+clock, time zone, date
+時計, タイムゾーン, 時間, 日付
+
+command program script right-click launch run open
+コマンド プログラム スクリプト 右クリック 起動 実行 開く
+
+connection closed
+接続が閉じられました
+
+copy, paste, history
+コピー, 貼り付け, ペースト, 履歴
+
+couldn't back up {file}: {e}
+{file} をバックアップできませんでした: {e}
+
+couldn't connect to {host}: nothing answers there
+{host} に接続できませんでした。応答するものがありません
+
+couldn't remove {file}: {e}
+{file} を削除できませんでした: {e}
+
+couldn't write {file}: {e}
+{file} に書き込めませんでした: {e}
+
+cpu ram memory gpu graphics vram disk system monitor dial
+cpu ram メモリ gpu グラフィック vram ディスク システム モニター メーター
+
+cursor size, pointer colour
+カーソルのサイズ, カーソルの大きさ, ポインターの色
+
+dark mode, light mode, accent colour, theme
+ダークモード, ライトモード, アクセントカラー, テーマ, 色, 配色
+
+default browser, open with, file types
+既定のブラウザー, 標準のブラウザ, プログラムから開く, ファイルの種類
+
+developer mode, sudo
+開発者モード, sudo
+
+disk, space, cleanup, drives
+ディスク, 容量, 空き領域, クリーンアップ, ドライブ
+
+do not disturb, focus assist
+応答不可, 集中モード, 通知オフ
+
+do not disturb, focus, alerts
+応答不可, フォーカス, 集中モード, アラート, 通知
+
+done
+完了
+
+drag move order lock spacer divider separator
+ドラッグ 移動 順序 並べ替え ロック 固定 スペーサー 区切り線 セパレーター
+
+ease of access
+簡単操作, ユーザー補助
+
+flight mode
+フライトモード, 機内モード, 飛行機
+
+forget
+削除
+
+game bar, xbox
+ゲームバー, xbox
+
+game mode, performance
+ゲームモード, パフォーマンス
+
+gestures, trackpad
+ジェスチャ, トラックパッド, タッチパッド
+
+gps, location
+gps, 位置情報, 現在地
+
+gpu, graphics preference
+gpu, グラフィックの設定, グラフィックス
+
+group, {name}
+グループ、{name}
+
+headphones speakers bluetooth output microphone mic
+ヘッドホン ヘッドフォン スピーカー bluetooth 出力 マイク
+
+hidden
+非表示
+
+Hidden apps
+非表示のアプリ
+
+Hidden here
+ここで非表示
+
+hide rename name mouse headphones keyboard bluetooth
+非表示 名前の変更 名前 マウス ヘッドホン キーボード bluetooth
+
+Hide {name}
+{name} を非表示にする
+
+hotspot, share internet
+ホットスポット, テザリング, インターネット共有
+
+how it was started (its command line)
+起動方法 (コマンド ライン)
+
+icon and brightness
+アイコンと明るさ
+
+If it's lowest
+最も低いとき
+
+In the pop-up
+ポップアップ内
+
+internet, connection, network
+インターネット, 接続, ネットワーク
+
+it didn't answer
+応答がありませんでした
+
+it ended with {s}
+{s} で終了しました
+
+it has expired or isn't valid yet (check this PC's date too)
+有効期限が切れているか、まだ有効ではありません (この PC の日付も確認してください)
+
+it is a kind of zip file (ZIP64) NimbleBar can't read
+NimbleBar が読み取れない種類の zip ファイル (ZIP64) です
+
+it is damaged or not a valid one
+破損しているか、有効なものではありません
+
+it is for another name than the one in the address
+アドレスとは別の名前に対するものです
+
+it is too large to be a NimbleBar backup
+NimbleBar のバックアップとしては大きすぎます
+
+it isn't a NimbleBar backup: it has no nimblebar.ini in a settings folder
+NimbleBar のバックアップではありません: settings フォルダーに nimblebar.ini がありません
+
+it isn't a complete zip file
+完全な zip ファイルではありません
+
+it isn't meant for a server
+サーバー用のものではありません
+
+its issuer has withdrawn it
+発行元によって失効しています
+
+its nimblebar.ini can't be read as text
+中の nimblebar.ini をテキストとして読み取れません
+
+Its own icon
+専用アイコン
+
+its tray icon
+トレイ アイコン
+
+keyboard, autocorrect, spell
+キーボード, 自動修正, スペル チェック, 日本語入力, ime
+
+language, region, format
+言語, 地域, 形式, 書式
+
+license, product key
+ライセンス, プロダクトキー, 認証
+
+list add remove edit sensor home assistant app icon tray dial
+一覧 追加 削除 編集 センサー home assistant アプリ アイコン トレイ メーター
+
+live icon image replace
+ライブ アイコン 画像 置き換え
+
+live icon {n}
+ライブ アイコン {n}
+
+live-values folder ini
+ライブ値 フォルダー ini
+
+lock screen
+ロック画面, ロックスクリーン
+
+Look
+外観
+
+message too large
+メッセージが大きすぎます
+
+mic access
+マイクへのアクセス, マイク
+
+move down
+下へ移動
+
+move up
+上へ移動
+
+muted
+ミュート
+
+never always custom group separate together exe
+しない 常に カスタム グループ 別々 まとめる exe
+
+new button
+新しいボタン
+
+no address
+アドレスがありません
+
+no encrypted connection could be made with {host}: it may not use https on this port
+{host} と暗号化された接続を確立できませんでした。このポートでは https を使っていない可能性があります
+
+no label
+ラベルなし
+
+no name
+名前なし
+
+no value yet
+まだ値がありません
+
+none
+なし
+
+not seen yet
+まだ検出されていません
+
+Numbers from other programs
+他のプログラムの数値
+
+off
+オフ
+
+Off: a click opens it, also on the volume button, which otherwise mutes. Window previews and light sliders have settings of their own.
+オフ: クリックで開きます。通常はクリックでミュートになる音量ボタンも同じです。ウィンドウのプレビューとライトのスライダーには、それぞれ別の設定があります。
+
+on
+オン
+
+on the bar
+バーに表示
+
+only https:// addresses are used
+https:// で始まるアドレスだけを使えます
+
+Open a button's panel on hover, without a click
+ポインターを合わせるだけで、クリックせずにボタンのパネルを開く
+
+overflow
+オーバーフロー
+
+pair, devices, airpods, headphones
+ペアリング, デバイス, airpods, ヘッドホン, ヘッドフォン
+
+password, pin, windows hello, fingerprint, face
+パスワード, pin, 暗証番号, windows hello, 指紋, 顔認証
+
+pc name, system info, specs, version, rename
+pc 名, システム情報, 仕様, スペック, バージョン, 名前の変更
+
+pointer, scroll, cursor speed, buttons
+ポインター, スクロール, カーソルの速度, ボタン
+
+printer, scanner, print
+プリンター, プリンタ, スキャナー, スキャナ, 印刷
+
+privacy, permissions
+プライバシー, アクセス許可, 権限
+
+rdp, remote
+rdp, リモート, リモートデスクトップ
+
+read: {e}
+読み取り: {e}
+
+recording, screenshots
+録画, 録音, スクリーンショット
+
+release {version} has no {name}
+リリース {version} に {name} がありません
+
+release {version} has {name} at an address NimbleBar doesn't download from
+リリース {version} の {name} は、NimbleBar のダウンロード元ではないアドレスにあります
+
+remove
+削除
+
+rename
+名前の変更
+
+reset, restore, advanced startup
+リセット, 初期化, 復元, 起動オプション
+
+rings dial usage cpu gpu ram memory disk
+リング メーター 使用量 cpu gpu ram メモリ ディスク
+
+scene
+シーン
+
+screen reader
+スクリーンリーダー, 読み上げ
+
+screen, resolution, scale, brightness, monitor, hdr, night light
+画面, ディスプレイ, 解像度, 拡大縮小, 明るさ, モニター, hdr, 夜間モード
+
+script
+スクリプト
+
+send: {e}
+送信: {e}
+
+server closed the connection
+サーバーが接続を閉じました
+
+Show {name}
+{name} を表示する
+
+shown
+表示
+
+sleep, power plan, screen off, battery
+スリープ, 電源プラン, 画面オフ, バッテリー, 省エネ
+
+snap, virtual desktops, alt tab
+スナップ, 仮想デスクトップ, alt tab
+
+speakers, headphones, microphone
+スピーカー, ヘッドホン, ヘッドフォン, マイク
+
+start menu
+スタートメニュー
+
+startup, run at login, boot
+スタートアップ, 自動起動, ログイン時に起動, ブート
+
+system.cpu, sensor.name or value.name
+system.cpu、sensor.name、または value.name
+
+taskbar
+タスク バー
+
+taskbar, tray
+タスクバー, トレイ, 通知領域
+
+Text and icons
+文字とアイコン
+
+text message isn't UTF-8
+テキスト メッセージが UTF-8 ではありません
+
+the address can't hold a user name or password; NimbleBar signs in with the token
+アドレスにユーザー名やパスワードを含めることはできません。NimbleBar はトークンでサインインします
+
+the address can't start with {s}://. Use http:// or https://, as in your browser
+アドレスを {s}:// で始めることはできません。ブラウザーと同じく http:// または https:// を使ってください
+
+the answer from {host} is larger than it should be
+{host} の応答が想定より大きすぎます
+
+the answer from {host} made no sense
+{host} の応答を理解できませんでした
+
+the app id its windows carry
+ウィンドウのアプリ ID
+
+the bridge's answer wasn't HTTP
+ブリッジの応答が HTTP ではありませんでした
+
+the bridge's answer wasn't readable
+ブリッジの応答を読み取れませんでした
+
+the checksum for {name} isn't one
+{name} のチェックサムが正しい形式ではありません
+
+the connection to {host} failed (Windows error {c})
+{host} への接続に失敗しました (Windows エラー {c})
+
+the connection to {host} was closed
+{host} への接続が閉じられました
+
+the icon's own, or #E03030
+元の色、#E03030
+
+the last update hasn't finished yet ({e}). Try again in a minute
+前回の更新がまだ終わっていません ({e})。1 分後にもう一度お試しください
+
+the latest release has a version NimbleBar can't read (`{tag}`)
+最新リリースのバージョンを NimbleBar が読み取れません (`{tag}`)
+
+the list of checksums can't be read
+チェックサムの一覧を読み取れません
+
+the new version doesn't run on this PC ({why})
+新しいバージョンはこの PC で動作しません ({why})
+
+the picture {p}
+画像 {p}
+
+the settings folder holds too much for a backup
+settings フォルダーの内容が多すぎてバックアップできません
+
+the zip has no {p}
+zip に {p} がありません
+
+the zip holds a file with a name NimbleBar doesn't accept ({name})
+zip に、NimbleBar が受け入れない名前のファイルが含まれています ({name})
+
+the zip holds {name} twice
+zip に {name} が 2 つ含まれています
+
+theme, cursor
+テーマ, カーソル
+
+there are no settings yet
+まだ設定がありません
+
+there are two checksums for {name}
+{name} のチェックサムが 2 つあります
+
+there is no address for the name {host}
+{host} という名前のアドレスはありません
+
+there is no checksum for {name}
+{name} のチェックサムがありません
+
+this tray app
+このトレイ アプリ
+
+today
+今日
+
+toggle
+切り替え
+
+tray icons
+トレイ アイコン
+
+troubleshooters, fix
+トラブルシューティング ツール, 修復, 修正
+
+Troubleshooting
+トラブルシューティング
+
+unavailable
+利用不可
+
+unexpected answer
+予期しない応答
+
+uninstall, programs, apps, remove
+アンインストール, プログラム, アプリ, 削除
+
+unpin
+ピン留めを外す
+
+updates, patch, upgrade
+更新, アップデート, 修正プログラム, アップグレード
+
+usb devices
+usb デバイス, usb 機器
+
+usb, removable
+usb, リムーバブル, 外付け
+
+volume audio speaker media music
+音量 オーディオ 音 スピーカー メディア 音楽
+
+wallpaper, colours, themes
+壁紙, 色, テーマ
+
+wallpaper, desktop picture
+壁紙, デスクトップの背景, 画像
+
+webcam, camera access
+web カメラ, ウェブカメラ, カメラへのアクセス
+
+wired, lan
+有線, lan
+
+wireless, wifi, networks
+ワイヤレス, 無線, wifi, ネットワーク
+
+{file} couldn't be deleted ({e})
+{file} を削除できませんでした ({e})
+
+{file} couldn't be read ({e})
+{file} を読み取れませんでした ({e})
+
+{file} couldn't be written ({e})
+{file} に書き込めませんでした ({e})
+
+{file} is in the way
+{file} が妨げになっています
+
+{host} asks for a certificate from this PC, which NimbleBar can't give
+{host} がこの PC の証明書を要求していますが、NimbleBar は提示できません
+
+{host} didn't answer in time
+{host} が時間内に応答しませんでした
+
+{host} refused the websocket connection (HTTP {status}); is this Home Assistant's address?
+{host} が WebSocket 接続を拒否しました (HTTP {status})。Home Assistant のアドレスで間違いありませんか?
+
+{icon} (current)
+{icon} (現在)
+
+{i} and {o}
+{i} と {o}
+
+{k} (live-values folder)
+{k} (ライブ値フォルダー)
+
+{more} more. Type any part of a name to narrow the list.
+ほかに {more} 件あります。名前の一部を入力すると絞り込めます。
+
+{name} battery, {level}%
+{name} のバッテリー、{level}%
+
+{name} case~the charging case of earbuds
+{name} のケース
+
+{name} didn't connect
+{name} に接続できませんでした
+
+{name} has its own icon again.
+{name} は本来のアイコンに戻りました。
+
+{name} isn't the file that was published: its checksum is another
+{name} は公開されたファイルと異なります。チェックサムが一致しません
+
+{name} now has “{p}”.
+{name} に「{p}」を設定しました。
+
+{name} volume
+{name} の音量
+
+{name}, Settings
+{name}、設定
+
+{name}: connect and switch
+{name}: 接続して切り替え
+
+{n}  ✓  (click to stop)
+{n}  ✓  (クリックして停止)
+
+{n} more in nimblebar.ini didn't read, and are kept there as they are.
+nimblebar.ini には読み取れなかったものがほかに {n} 個あり、そのまま残してあります。
+
+{p} couldn't be replaced ({e})
+{p} を置き換えられませんでした ({e})
+
+{p}, open page
+{p}、ページを開く
+
+{why}. Not everything could be put back; what you had is in {file}, in the data folder
+{why}。一部を元に戻せませんでした。以前の内容は data フォルダーの {file} にあります
+
+{why}. These couldn't be put back, so move them back by hand: {files}
+{why}。次のファイルは元に戻せなかったため、手動で戻してください: {files}
+
+“{name}” goes on the bar.
+「{name}」をバーに表示します。
+
+“{name}” is on the bar: a copy of “{from}”, to change from here.
+「{name}」をバーに表示しました。「{from}」のコピーです。ここから変更していけます。

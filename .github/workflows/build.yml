@@ -1,0 +1,47 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  # A fixed version: a newer one's extra Clippy checks shouldn't fail a
+  # change that didn't cause them.
+  RUST: 1.101.0
+
+jobs:
+  checks:
+    name: Formatting and Clippy
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install $env:RUST --profile minimal --component rustfmt,clippy
+      - run: rustup default $env:RUST
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets --locked -- -D warnings
+      - name: Without smart home
+        run: cargo check --no-default-features --locked
+
+  tests:
+    name: Tests and release build
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install $env:RUST --profile minimal
+      - run: rustup default $env:RUST
+      - run: cargo test --locked
+      - run: cargo build --release --locked
+
+  oldest-rust:
+    name: Builds with the oldest Rust the README names
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install 1.87 --profile minimal
+      - run: cargo +1.87 check --locked

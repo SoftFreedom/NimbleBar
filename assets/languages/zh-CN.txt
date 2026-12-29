@@ -1,0 +1,3025 @@
+code: zh-CN
+name: 简体中文
+windows: zh-CN zh-SG zh-Hans
+font: Microsoft YaHei UI
+
+"Pin to taskbar" in Explorer, Start or an installer adds the app here too, and unpinning it there takes it off. Import adds the ones pinned before.
+在文件资源管理器、“开始”菜单或安装程序中选择“固定到任务栏”，也会把应用添加到这里；在那里取消固定，这里也会移除。“导入”会添加之前已固定的应用。
+
+(no label)
+（无标签）
+
+(no name)
+（无名称）
+
+, 1 window
+，1 个窗口
+
+, about {h} h {m} min left
+，约剩 {h} 小时 {m} 分钟
+
+, about {m} min left
+，约剩 {m} 分钟
+
+, battery saver on
+，节电模式已开启
+
+, busy
+，正忙
+
+, charging
+，正在充电
+
+, error at {done}%
+，在 {done}% 处出错
+
+, has a badge
+，有角标
+
+, in front
+，在最前面
+
+, needs attention
+，需要注意
+
+, paused at {done}%
+，已在 {done}% 处暂停
+
+, playing sound
+，正在播放声音
+
+, plugged in
+，已接通电源
+
+, running
+，正在运行
+
+, {done}% done
+，已完成 {done}%
+
+, {n} windows
+，{n} 个窗口
+
+0 shows them as soon as the pointer is on an app.
+设为 0 时，指针一移到应用上就会显示。
+
+A bar on every monitor
+在每台显示器上显示任务栏
+
+A check asks GitHub, where NimbleBar is published, for the newest version. Nothing is downloaded or installed until you click. Installing saves your settings and restarts the bar. The button shows for a bigger update (1.1 after 1.0); smaller ones (1.0.1) only show here, when you check.
+检查时会向发布 NimbleBar 的 GitHub 查询最新版本。在你单击之前，不会下载或安装任何内容。安装时会保存你的设置并重启任务栏。较大的更新（1.0 之后的 1.1）才会显示按钮；较小的更新（1.0.1）只有在此处检查时才会显示。
+
+A command line, run without a window and stopped if it takes over a minute.
+一条命令行，运行时不显示窗口，超过一分钟会被停止。
+
+A device is on the bar while its level is below this. Bluetooth and Razer devices are listed once their battery has been read.
+电量低于此值时，设备会显示在任务栏上。蓝牙和 Razer 设备在读取到电量后会出现在列表中。
+
+A few short pages set up the bar the way you like it. Each can be skipped.
+通过几个简短的页面，按你的喜好设置任务栏。每一页都可以跳过。
+
+A look of its own: each layer's opacity, brightness and saturation
+单独的外观：每一层的不透明度、亮度和饱和度
+
+A new version of NimbleBar is out
+NimbleBar 有新版本了
+
+A password has 8 to 63 characters
+密码长度为 8 到 63 个字符
+
+This password has 5, 10, 13 or 26 characters
+此密码长度为 5、10、13 或 26 个字符
+
+Weak security
+安全性弱
+
+A pin set is what's pinned, the apps' order, and the spacers and dividers among them: one for school, another for work. Pinning, unpinning and dragging change the set that's on the bar as they happen, so there's nothing to save. Versions and Reset all settings leave pin sets alone. With more than one, the bar's right-click menu switches between them, and an app's has Pin on every pin set.
+固定方案包括固定的应用、应用的顺序，以及其中的间隔和分隔线：比如一个用于学习，另一个用于工作。固定、取消固定和拖动会立即更改任务栏上的当前方案，因此无需保存。“版本”和“重置所有设置”不会影响固定方案。有多个方案时，可以在任务栏的右键菜单中切换，应用的右键菜单中则有“固定到所有固定方案”。
+
+A program, file, folder or web address
+程序、文件、文件夹或网址
+
+A sample: the inner ring behind pace, the outer ahead of it. Choose a layer to change it; 100% brightness and saturation are the colour as given, and opacity 0 hides a layer.
+示例：内环落后于进度，外环超前于进度。选择一层即可更改；亮度和饱和度为 100% 时即为所设的颜色，不透明度为 0 时隐藏该层。
+
+A small speaker on apps playing sound
+在播放声音的应用上显示小扬声器
+
+About
+关于
+
+Accessibility
+辅助功能
+
+Accounts
+帐户
+
+Activation
+激活
+
+Add
+添加
+
+Add a live icon
+添加动态图标
+
+Add an app lists what's on the bar now. Together puts different apps on one button; click a group to change it.
+“添加应用”会列出任务栏上现有的应用。“合并”可将不同的应用放在同一个按钮上；单击某个组即可更改。
+
+Add an app...
+添加应用...
+
+Add bar divider
+添加分隔线
+
+Add bar spacer
+添加间隔
+
+Added 1 pin from Windows.
+已从 Windows 添加 1 个固定项。
+
+Added {n} pins from Windows.
+已从 Windows 添加 {n} 个固定项。
+
+Address
+地址
+
+Advanced
+高级
+
+Ahead of pace
+超前于进度
+
+AirPods
+AirPods
+
+AirPods are read from what they broadcast nearby. The case only broadcasts while it's open, so its last level stays, greyed when old.
+AirPods 的电量读取自它们在附近发出的广播。充电盒只在打开时广播，因此会保留上次的电量，时间久了会变灰。
+
+AirPods battery
+AirPods 电量
+
+Airplane mode
+飞行模式
+
+Airplane mode: Wi-Fi and Bluetooth off, or back on
+飞行模式：关闭 WLAN 和蓝牙，或重新打开
+
+All files
+所有文件
+
+Always
+始终
+
+Always group
+始终分组
+
+An icon for {name}
+{name} 的图标
+
+Another Home Assistant sensor: type its name in the box
+其他 Home Assistant 传感器：在框中键入其名称
+
+Another check hasn't finished yet. Try again in a moment
+上一次检查尚未完成。请稍后重试
+
+Another program...
+其他程序...
+
+Any program or script can put numbers in the live-values folder, one name = value per line, for a live icon to show as value.name.
+任何程序或脚本都可以把数值写入实时值文件夹，每行一个 name = value，供动态图标以 value.name 的形式显示。
+
+App buttons
+应用按钮
+
+App buttons, spacers, dividers and tray icons move by dragging. Turn it off to lock them once they're right. Right-click the bar to add a spacer or a divider between apps; right-click one to remove it.
+应用按钮、间隔、分隔线和托盘图标可以通过拖动来移动。排好后关闭此项即可锁定。右键单击任务栏可在应用之间添加间隔或分隔线；右键单击间隔或分隔线可将其移除。
+
+App buttons, the lines under them, grouping, previews and pins.
+应用按钮、按钮下方的线条、分组、预览和固定项。
+
+App order: drag the buttons on the bar.
+应用顺序：在任务栏上拖动按钮。
+
+Appearance
+外观
+
+Apply
+应用
+
+Apps
+应用
+
+Apps with icons of your own
+使用自选图标的应用
+
+Arranging
+排列
+
+At 0% the focused app's line matches a running app's.
+设为 0% 时，焦点应用的线条与正在运行的应用相同。
+
+At a side of the screen Start is at the top. Where a setting says left, the bar has it nearer the top; right is nearer the bottom.
+任务栏位于屏幕侧边时，“开始”在顶部。设置中说的“左”对应靠近顶部，“右”对应靠近底部。
+
+AutoPlay
+自动播放
+
+Autosave of changes not saved, {when}
+未保存更改的自动保存，{when}
+
+Autosave, {when}
+自动保存，{when}
+
+Autosaves show here after a save
+保存后，自动保存的版本会显示在这里
+
+Back
+返回
+
+Back to how they were at the last save.
+已恢复到上次保存时的状态。
+
+Back to the app's own icon.
+已恢复为应用自己的图标。
+
+Back up...
+备份...
+
+Backed up to {file}.
+已备份到 {file}。
+
+Background
+背景
+
+Backup and settings file
+备份和设置文件
+
+Badges and progress that apps show on their button
+应用在其按钮上显示的角标和进度
+
+Bar colour
+任务栏颜色
+
+Bar height
+任务栏高度
+
+Batteries
+电池
+
+Battery
+电池
+
+Battery saver
+节电模式
+
+Behaviour
+行为
+
+Behind its own arrow
+收到单独的箭头中
+
+Bluetooth
+蓝牙
+
+Bluetooth & devices
+蓝牙和其他设备
+
+Bluetooth recovery
+蓝牙恢复
+
+Bluetooth settings
+蓝牙设置
+
+Bottom
+底部
+
+Bridge
+桥接器
+
+Brightness
+亮度
+
+Brightness and colour temperature sliders for this light.
+此灯的亮度和色温滑块。
+
+Browse...
+浏览...
+
+Built-in icons
+内置图标
+
+Button width
+按钮宽度
+
+Button {i} needs an entity, like switch.lamp.
+按钮 {i} 需要一个实体，例如 switch.lamp。
+
+Button {n}
+按钮 {n}
+
+Buttons
+按钮
+
+Buttons and light sliders on the bar. Nothing connects until a system below is set up.
+任务栏上的按钮和灯光滑块。在设置好下面的某个系统之前，不会进行任何连接。
+
+Calendar
+日历
+
+Camera in use
+相机正在使用中
+
+Camera privacy
+相机隐私
+
+Camera, while an app uses it
+相机（有应用使用时）
+
+Cancel
+取消
+
+Captures
+捕获
+
+Case
+充电盒
+
+Centred
+居中
+
+Change icon...
+更改图标...
+
+Change the icon for every {name}...
+更改所有 {name} 的图标...
+
+Change this one's icon ({label})...
+更改此项的图标（{label}）...
+
+Change this one's icon...
+更改此项的图标...
+
+Changes apply straight away.
+更改会立即生效。
+
+Check for updates
+检查更新
+
+Check once a day, and show a button on the bar when a bigger update is out
+每天检查一次，有较大更新时在任务栏上显示按钮
+
+Checking version {v} and putting it in place...
+正在检查版本 {v} 并安装到位...
+
+Choose
+选择
+
+Choose a file...
+选择文件...
+
+Choose a picture
+选择图片
+
+Choose a picture instead
+改为选择图片
+
+Choose a picture...
+选择图片...
+
+Choose the first app.
+选择第一个应用。
+
+Choose what at least one ring shows, or this icon isn't kept.
+请至少为一个圆环选择显示内容，否则不会保留此图标。
+
+Circle
+圆形
+
+Clear
+清除
+
+Click a part to see what it can show, or drag it along the bar to move it. Click the bar's empty space for the whole bar. With "Show parts that are off" on, what's off shows faint; turn it off to see just your bar.
+单击某个部分可查看它能显示的内容，沿任务栏拖动可移动它。单击任务栏的空白处可设置整个任务栏。开启“显示已关闭的部分”时，已关闭的部分会淡淡显示；关闭它则只显示你的任务栏。
+
+Click an icon to change it. The switch on each row puts it on the bar on its own.
+单击图标可进行更改。每行的开关可将其单独放在任务栏上。
+
+Click to put it on the bar
+单击可放到任务栏上
+
+Clipboard
+剪贴板
+
+Clock
+时钟
+
+Clock and batteries
+时钟和电池
+
+Close all {windows} windows
+关闭所有 {windows} 个窗口
+
+Close window
+关闭窗口
+
+Close {title}
+关闭 {title}
+
+Colors
+颜色
+
+Colour
+颜色
+
+Colour temperature
+色温
+
+Colours, sizes, brightness and dimming go back to how they started; pins, Home Assistant and everything else stay. The old settings are kept as a backup in the data folder next to nimblebar.exe.
+颜色、大小、亮度和变暗程度会恢复为初始状态；固定项、Home Assistant 和其他所有内容保持不变。旧设置会作为备份保存在 nimblebar.exe 旁的 data 文件夹中。
+
+Connect
+连接
+
+Connected
+已连接
+
+Connecting to {name}...
+正在连接到 {name}...
+
+Connecting...
+正在连接...
+
+Corner size
+角落大小
+
+Couldn't ask for the list: {e}
+无法请求列表：{e}
+
+Couldn't check for updates: {e}
+无法检查更新：{e}
+
+Couldn't pair: {e}.
+无法配对：{e}。
+
+Couldn't reach Home Assistant: {e}
+无法连接到 Home Assistant：{e}
+
+Couldn't read that version.
+无法读取该版本。
+
+Couldn't read the bridge. Check its address, or pair again.
+无法读取桥接器。请检查其地址，或重新配对。
+
+Couldn't save the icon: {e}
+无法保存图标：{e}
+
+Couldn't sign in: {e}
+无法登录：{e}
+
+Couldn't write the settings file.
+无法写入设置文件。
+
+Couldn't write the version's file.
+无法写入该版本的文件。
+
+Cover~blinds, shutters, garage doors
+卷帘
+
+Dark mode
+深色模式
+
+Darkens every app's icon. Right-click an app, Icon brightness, to set one on its own.
+使所有应用的图标变暗。右键单击应用并选择“图标亮度”，可单独设置某个应用。
+
+Darkens every tray icon. An app's own setting below wins: Never dimmed keeps it bright.
+使所有托盘图标变暗。下面各应用自己的设置优先：“从不变暗”会使其保持明亮。
+
+Dark~a colour theme
+深色
+
+Date & time
+日期和时间
+
+Date and time settings
+日期和时间设置
+
+Date brightness
+日期亮度
+
+Date size
+日期大小
+
+Default
+默认
+
+Default apps
+默认应用
+
+Delay
+延迟
+
+Device batteries (AirPods, mouse...)
+设备电池（AirPods、鼠标...）
+
+Device icons
+设备图标
+
+Dials that show a number, like your PC's CPU or a usage limit, on the bar or in place of an app's icon. Turning them on adds a Live icons page.
+显示数值的仪表，例如电脑的 CPU 或用量限额，可放在任务栏上，或取代应用的图标。开启后会添加“动态图标”页面。
+
+Dials that show a number: on the bar on their own, or in place of an app's icon.
+显示数值的仪表：单独放在任务栏上，或取代应用的图标。
+
+Dials that show a number: usage from Home Assistant, a number any program writes, or this PC's values. Turn one on for a dial of its own:
+显示数值的仪表：来自 Home Assistant 的用量、任何程序写入的数值，或这台电脑的数据。开启一项即可获得单独的仪表：
+
+Dim icons
+图标变暗
+
+Dim tray icons
+托盘图标变暗
+
+Dim {d}%
+变暗 {d}%
+
+Dims NimbleBar's own white text and icons.
+使 NimbleBar 自己的白色文字和图标变暗。
+
+Disk space (the Windows drive)
+磁盘空间（Windows 驱动器）
+
+Display~the screen, a page of Windows' settings
+屏幕
+
+Divider
+分隔线
+
+Do not disturb
+请勿打扰
+
+Do not disturb, on or off
+开启或关闭请勿打扰
+
+Done
+完成
+
+Done rearranging
+完成排列
+
+Done. Save keeps this live icon itself, if it's new.
+完成。如果这是新建的动态图标，保存后才会保留。
+
+Downloading version {v}: {p}%
+正在下载版本 {v}：{p}%
+
+Drag a file onto an app to bring it forward
+将文件拖到应用上可将其窗口置于前面
+
+Drop icons here
+将图标拖放到此处
+
+Drop pictures of your own in that folder and they show here.
+将你自己的图片放入该文件夹，它们就会显示在这里。
+
+Each adds a page of its own while it's on. Nothing connects to a smart home until you set it up there.
+每项开启后都会添加自己的页面。在你进行设置之前，不会连接任何智能家居系统。
+
+Each is used with the themes of its mode. Leave it empty for the theme's own.
+每种颜色用于对应模式的主题。留空则使用主题自己的颜色。
+
+Each ring fills with a percent. Time gone, when given, shows behind it how much of a limit's time has passed, so using faster than that shows as ahead of pace.
+每个圆环按百分比填充。如果设置了“已过时间”，圆环后面会显示限额周期已过去多少，因此用得比时间快时会显示为超前于进度。
+
+Edge of the screen
+屏幕边缘
+
+Edit: {title}
+编辑：{title}
+
+Email & accounts
+电子邮件和帐户
+
+Ember~a colour theme
+余烬
+
+Emoji
+表情符号
+
+Empty for the device's own name
+留空则使用设备自己的名称
+
+Empty ring
+空环
+
+Empty uses the theme's greys; "accent" uses the theme's accent.
+留空则使用主题的灰色；填写“accent”则使用主题的主题色。
+
+Enable click and drag to rearrange icons
+允许通过拖动重新排列图标
+
+End task
+结束任务
+
+Entity
+实体
+
+Ethernet
+以太网
+
+Every Windows pin is already here.
+Windows 的所有固定项都已在这里。
+
+Every app that has shown a tray icon, and where its icon goes.
+所有显示过托盘图标的应用，以及图标的位置。
+
+Every copy
+所有同名项
+
+Every setting is back to how it starts, but your pins, smart home, live icons, menu items and devices. Apply or Save to keep it; Reset goes back.
+除固定项、智能家居、动态图标、菜单项和设备外，所有设置都已恢复为初始状态。选择“应用”或“保存”可保留；选择“还原”可退回。
+
+Everything on these pages is kept in nimblebar.ini, in the settings folder next to nimblebar.exe. Edit it while this window is closed: saving here writes these pages' settings over it.
+这些页面上的所有内容都保存在 nimblebar.exe 旁 settings 文件夹中的 nimblebar.ini 里。请在关闭此窗口后编辑：在此处保存会用这些页面的设置覆盖它。
+
+Extra data
+附加数据
+
+Extra options
+附加选项
+
+Fan speeds and temperatures aren't here: Windows has no standard way to read them without the maker's driver or a hardware monitor program. Such a program, or a script, can write them to the live-values folder for a live icon to show.
+这里没有风扇转速和温度：如果没有制造商的驱动程序或硬件监控程序，Windows 没有读取它们的标准方法。这类程序或脚本可以将数值写入实时值文件夹，供动态图标显示。
+
+Fan~the device
+风扇
+
+Far left
+最左侧
+
+Features
+功能
+
+Fill in Home Assistant's address and token above to pick from a list.
+请在上面填写 Home Assistant 的地址和令牌，以便从列表中选取。
+
+Fill in Home Assistant's address and token above, or pair a Hue bridge, to pick from a list.
+请在上面填写 Home Assistant 的地址和令牌，或配对 Hue 桥接器，以便从列表中选取。
+
+Find
+查找
+
+Find a setting
+查找设置
+
+Find a setting  (Ctrl+F)
+查找设置  (Ctrl+F)
+
+Find looks for the bridge on your network. To pair, press Pair, then the round button on top of the bridge within 30 seconds.
+“查找”会在你的网络中寻找桥接器。要配对，请按“配对”，然后在 30 秒内按桥接器顶部的圆形按钮。
+
+Finish
+完成
+
+Finish with defaults
+使用默认设置完成
+
+Focus
+专注
+
+Focus session
+专注时段
+
+Focused
+焦点应用
+
+Focused brightness
+焦点应用亮度
+
+Fog~a colour theme
+雾
+
+Follow Windows light and dark mode
+跟随 Windows 的浅色和深色模式
+
+Follow pins made in Windows
+同步在 Windows 中固定的应用
+
+Fonts
+字体
+
+For developers
+开发者选项
+
+Forget
+忘记
+
+Forget {profile}
+忘记 {profile}
+
+Found a bridge at {one}. Press Pair next.
+在 {one} 找到桥接器。接下来请按“配对”。
+
+Found {n} bridges; using {first}. Type another's address to use it instead.
+找到 {n} 个桥接器；正在使用 {first}。要改用其他桥接器，请键入其地址。
+
+Free software under the GNU General Public License, version 3 or later: you may share and change it under that licence. It comes with no warranty. The licence is the file LICENSE, next to nimblebar.exe.
+本软件是自由软件，依据 GNU 通用公共许可证第 3 版或更高版本授权：你可以按照该许可证分享和修改它。本软件不提供任何担保。许可证见 nimblebar.exe 旁的 LICENSE 文件。
+
+Frequent
+常用
+
+From the Home Assistant phone app. The second is optional: the level is greyed while it's off.
+来自 Home Assistant 手机应用。第二项可选：它为关闭状态时，电量会变灰。
+
+From the bottom
+距底部
+
+GPU memory
+GPU 内存
+
+Game Mode
+游戏模式
+
+Gaming
+游戏
+
+Gaming, Work, Before the big change...
+游戏、工作、大改动之前...
+
+Gets brightness and colour temperature sliders on the bar. Pick lists your lights.
+在任务栏上提供亮度和色温滑块。“选取”会列出你的灯。
+
+GitHub answered with an error (HTTP {s})
+GitHub 返回了错误（HTTP {s}）
+
+GitHub takes no more questions from this address for now. Try again in an hour
+GitHub 暂时不再接受来自此地址的查询。请一小时后重试
+
+GitHub's answer couldn't be read
+无法读取 GitHub 的响应
+
+Global scale
+整体缩放
+
+Graphics
+显示卡
+
+Graphite~a colour theme
+石墨
+
+Green~a colour theme
+绿色
+
+Group windows of the same app
+将同一应用的窗口分组
+
+Group {n}
+组 {n}
+
+Grouping
+分组
+
+Groups
+组
+
+Grow
+放大
+
+Headphones
+耳机
+
+Helper~a kind of thing in Home Assistant
+辅助元素
+
+Hidden
+隐藏
+
+Hidden icons' arrow
+隐藏图标的箭头
+
+Hide from the switcher
+从切换器中隐藏
+
+Hide in overflow
+移到隐藏的图标
+
+Hides until needed
+需要时才显示
+
+High contrast~a colour theme
+高对比度
+
+Home Assistant
+Home Assistant
+
+Home Assistant didn't answer: {e}
+Home Assistant 没有响应：{e}
+
+Home Assistant didn't give its list
+Home Assistant 没有提供列表
+
+Home Assistant refused the token. Make a new one and try again.
+Home Assistant 拒绝了该令牌。请新建一个令牌再试。
+
+Home Assistant: {e}
+Home Assistant：{e}
+
+Home Assistant: {e}.
+Home Assistant：{e}。
+
+How a button shows that its app is starting, from the click until its window appears. Each example plays here.
+从单击到窗口出现期间，按钮如何表示应用正在启动。每个示例都会在此播放。
+
+How every live icon looks
+所有动态图标的外观
+
+Humidifier
+加湿器
+
+Icon
+图标
+
+Icon brightness...
+图标亮度...
+
+Icon maker
+图标制作
+
+Icon saved. It's in settings\tray-icons, next to nimblebar.exe.
+图标已保存，位于 nimblebar.exe 旁的 settings\tray-icons 中。
+
+Icon size
+图标大小
+
+Icons for the device buttons at the bottom of the volume panel. Hidden leaves a device out of the switcher; choosing an icon brings it back.
+音量面板底部设备按钮的图标。选择“隐藏”会使设备不出现在切换器中；选择一个图标可使其重新出现。
+
+Icons in a group sit side by side. Behind its own arrow, a group shows as one button that opens it.
+同组的图标并排显示。收到单独的箭头中时，该组显示为一个按钮，单击即可展开。
+
+If you've used NimbleBar before and made a backup of its settings.
+如果你以前用过 NimbleBar 并备份过设置。
+
+Import a backup
+导入备份
+
+Import a backup...
+导入备份...
+
+Import my Windows pins
+导入我的 Windows 固定项
+
+In place of the icon of: {users}.
+取代以下应用的图标：{users}。
+
+Include ones used in the last month
+包括上个月内使用过的设备
+
+Inner ring
+内环
+
+Install and restart
+安装并重启
+
+Installed apps
+安装的应用
+
+Inward
+向内
+
+It couldn't be copied to {dir}: {e}
+无法将其复制到 {dir}：{e}
+
+It searches apps and Windows Settings pages. It takes effect after saving.
+它可以搜索应用和 Windows 设置页面。保存后生效。
+
+It starts as a copy of the set on the bar now and goes on the bar, to change from there.
+新方案以任务栏上当前方案的副本开始，并立即用于任务栏，之后可以在此基础上更改。
+
+It's told apart from the other {name} by {line}, which stays the same when it restarts.
+它与其他 {name} 的区别在于{line}，重新启动后保持不变。
+
+Its letters and colours
+它的字母和颜色
+
+Its time gone
+其已过时间
+
+Its tray icon in the corner
+其在角落的托盘图标
+
+JSON merged into the call to Home Assistant. Usually empty; not used for Hue.
+合并到 Home Assistant 调用中的 JSON。通常留空；不用于 Hue。
+
+Join
+加入
+
+Join {ssid}
+加入 {ssid}
+
+Keep the open panel when the pointer clips the next button's corner
+指针擦过相邻按钮的角落时，保持已打开的面板
+
+Kept as it is now, with every page's settings, to come back to from Versions. What's pinned isn't part of a version: that's a pin set, on the Apps page.
+保留当前状态，包括每个页面的设置，以后可以从“版本”中恢复。固定的内容不属于版本：那是固定方案，位于“应用”页面。
+
+Kept as “{name}”. It's under Versions.
+已保存为“{name}”，可在“版本”中找到。
+
+Keyboard language
+键盘语言
+
+Keyboard language, with two or more
+键盘语言（有两种或更多时）
+
+Label
+标签
+
+Language
+语言
+
+Language & region
+语言和区域
+
+Laptop battery
+笔记本电脑电池
+
+Left
+左
+
+Left edge
+左边缘
+
+Left of {name}
+{name} 的左侧
+
+Left to right on the bar, top to bottom here. The arrows move one; the picture above shows it. Ones that are off keep their place for when they're on.
+任务栏上从左到右，对应这里的从上到下。用箭头移动某一项；上方的图片会显示效果。已关闭的项会保留位置，开启后仍在原处。
+
+Left-click
+左键单击
+
+Letter
+字母
+
+Letters
+字母
+
+Letters or emoji
+字母或表情符号
+
+Letters' colour
+字母颜色
+
+Light
+灯
+
+Light brightness
+灯光亮度
+
+Light colour temperature
+灯光色温
+
+Light mode
+浅色模式
+
+Light~a colour theme
+浅色
+
+Light~a lamp
+灯
+
+Lines under apps
+应用下方的线条
+
+Live icons
+动态图标
+
+Live icons' sensors
+动态图标的传感器
+
+Live icons: dials that show a number
+动态图标：显示数值的仪表
+
+Live-values folder: {v}
+实时值文件夹：{v}
+
+Live: {name}
+动态：{name}
+
+Loaded {label}. Apply or Save to keep it; Reset goes back.
+已加载 {label}。选择“应用”或“保存”可保留；选择“还原”可退回。
+
+Location
+位置
+
+Lock screen
+锁屏界面
+
+Log reveal and hide timings
+记录显示和隐藏的耗时
+
+Looking for a Hue bridge...
+正在查找 Hue 桥接器...
+
+Looking for a newer version...
+正在查找新版本...
+
+Magnifier
+放大镜
+
+Main light
+主灯
+
+Make an icon...
+制作图标...
+
+Make it
+创建
+
+Master~the volume of everything
+主音量
+
+Media brightness
+媒体亮度
+
+Media controls
+媒体控件
+
+Media player
+媒体播放器
+
+Memory
+内存
+
+Menu item {i} needs a name and something to open.
+菜单项 {i} 需要名称和要打开的内容。
+
+Microphone in use
+麦克风正在使用中
+
+Microphone privacy
+麦克风隐私
+
+Microphone, while an app uses it
+麦克风（有应用使用时）
+
+Middle-click an app
+中键单击应用
+
+Mobile hotspot
+移动热点
+
+Mobile network
+移动网络
+
+Mode
+模式
+
+Monitors
+显示器
+
+More app settings
+更多应用设置
+
+More apps
+更多应用
+
+More clock and battery settings
+更多时钟和电池设置
+
+More live icon settings
+更多动态图标设置
+
+More settings: theme, colours, sizes
+更多设置：主题、颜色、大小
+
+More smart home settings
+更多智能家居设置
+
+More sound settings
+更多声音设置
+
+More tray icon settings
+更多托盘图标设置
+
+Mouse
+鼠标
+
+Mouse pointer
+鼠标指针
+
+Moving from one button to the next switches panels at once. With this on, the top corner of the button beside the open panel's own is rounded off: crossing it on the way up to the panel keeps that panel open.
+指针从一个按钮移到下一个按钮时，面板会立即切换。开启此项后，与已打开面板所属按钮相邻的按钮，其顶角会被削圆：指针移向面板途中经过这个角落时，面板保持打开。
+
+Multitasking
+多任务处理
+
+Mute {name}
+将 {name} 静音
+
+Name
+名称
+
+Name the new set
+新方案名称
+
+Name this version
+版本名称
+
+Names when the pointer rests on an app or a tray icon
+指针停在应用或托盘图标上时显示名称
+
+Narrator
+讲述人
+
+Network
+网络
+
+Network & internet
+网络和 Internet
+
+Network settings
+网络设置
+
+Never dim
+从不变暗
+
+Never dimmed
+从不变暗
+
+Never group
+从不分组
+
+New group ({new_name})
+新建组（{new_name}）
+
+New group...
+新建组...
+
+New pin set...
+新建固定方案...
+
+New window
+新建窗口
+
+Next
+下一步
+
+Next month
+下个月
+
+Next track
+下一首
+
+Night Paper~a colour theme
+夜纸
+
+Night light
+夜间模式
+
+Night light and do not disturb open their Windows settings page where they can't be switched from here. Right-click always opens it.
+如果无法在这里切换夜间模式和请勿打扰，则会打开它们的 Windows 设置页面。右键单击始终会打开该页面。
+
+Night light, on or off
+开启或关闭夜间模式
+
+NimbleBar backups
+NimbleBar 备份
+
+NimbleBar can't read its settings file, so the settings window stays closed and the file is left as it is.\n\n{path}\n{why}\n\nIf you edited it by hand, save it as UTF-8 text and restart NimbleBar. Or move the file somewhere else and restart NimbleBar to start again from the defaults.
+NimbleBar 无法读取其设置文件，因此不会打开设置窗口，该文件也保持原样。\n\n{path}\n{why}\n\n如果你手动编辑过该文件，请将其另存为 UTF-8 文本，然后重启 NimbleBar。或者将该文件移到其他位置，再重启 NimbleBar，以默认设置重新开始。
+
+NimbleBar can't use this picture:\n{file}\n\n{e}
+NimbleBar 无法使用此图片：\n{file}\n\n{e}
+
+NimbleBar couldn't reset its appearance: {e}
+NimbleBar 无法重置外观：{e}
+
+NimbleBar couldn't restart: {e}.
+NimbleBar 无法重启：{e}。
+
+NimbleBar is closed and the Windows taskbar is back.\n\nIf it still isn't showing, restart Windows Explorer: Ctrl+Shift+Esc, then Restart on Windows Explorer (docs\TROUBLESHOOTING.md has the details).
+NimbleBar 已关闭，Windows 任务栏已恢复。\n\n如果任务栏仍未显示，请重启 Windows 资源管理器：按 Ctrl+Shift+Esc，然后对“Windows 资源管理器”选择“重新启动”（详见 docs\TROUBLESHOOTING.md）。
+
+NimbleBar is running with the basics.\n\nThere's more when you want it: smart home buttons, a volume slider on the bar, its own Start menu and more. Right-click an empty part of the bar, choose NimbleBar settings: Your bar shows every part the bar can have.
+NimbleBar 正在以基本功能运行。\n\n需要时还有更多功能：智能家居按钮、任务栏上的音量滑块、自带的“开始”菜单等。右键单击任务栏的空白处，选择“NimbleBar 设置”：“你的任务栏”会显示任务栏可以包含的所有部分。
+
+NimbleBar settings
+NimbleBar 设置
+
+NimbleBar {version} is out...
+NimbleBar {version} 已发布...
+
+NimbleBar's appearance is back to its defaults. Pins, Home Assistant and your other settings are unchanged.\n\n{saved}
+NimbleBar 的外观已恢复为默认设置。固定项、Home Assistant 和其他设置均未更改。\n\n{saved}
+
+NimbleBar's folder can't be written to ({e})
+无法写入 NimbleBar 的文件夹（{e}）
+
+NimbleBar's log says what it did and why: what to look at when something seems wrong.
+NimbleBar 的日志记录了它做了什么以及原因：出现问题时可以查看。
+
+NimbleBar's own Start menu, on the Windows key too
+NimbleBar 自带的“开始”菜单，也用于 Windows 键
+
+No answer from this network
+此网络没有响应
+
+No apps on the bar right now.
+任务栏上目前没有应用。
+
+No apps or settings match
+没有匹配的应用或设置
+
+No audio device
+没有音频设备
+
+No bridge answered. Type its address: the Hue app shows it under Settings, My Hue system, the bridge.
+没有桥接器响应。请键入其地址：可在 Hue 应用的“设置”>“我的 Hue 系统”中的桥接器下查看。
+
+No buttons yet. Add one.
+还没有按钮。请添加一个。
+
+No group
+无分组
+
+No icon
+无图标
+
+No icons here
+此处没有图标
+
+No icons match. Try another word.
+没有匹配的图标。请换个词试试。
+
+No internet
+无 Internet
+
+No items yet. Add one.
+还没有菜单项。请添加一个。
+
+No live icons yet. Turn on one of this PC's above, or add one.
+还没有动态图标。请开启上面这台电脑的某一项，或添加一个。
+
+No paired Bluetooth headphones or speakers found.
+未找到已配对的蓝牙耳机或扬声器。
+
+No pinned apps. Right-click an app on the bar to pin it.
+没有固定的应用。右键单击任务栏上的应用即可固定。
+
+No setting matches “{words}”.
+没有与“{words}”匹配的设置。
+
+No tray icons seen yet.
+尚未发现托盘图标。
+
+No version has been published yet
+尚未发布任何版本
+
+None
+无
+
+None~no movement when an app starts
+无
+
+Not backed up: {e}.
+未备份：{e}。
+
+Not connected
+未连接
+
+Not encrypted
+未加密
+
+Not here
+不在附近
+
+Not imported: {e}.
+未导入：{e}。
+
+Not in place of any app's icon yet.
+尚未取代任何应用的图标。
+
+Not in range
+不在范围内
+
+Not joined: check the password
+未加入：请检查密码
+
+Not paired yet.
+尚未配对。
+
+Not running
+未运行
+
+Not running; last seen today
+未运行；上次出现于今天
+
+Not running; last seen yesterday
+未运行；上次出现于昨天
+
+Not running; last seen {d} days ago
+未运行；上次出现于 {d} 天前
+
+Nothing
+无
+
+Nothing by that name fits here.
+此处没有可用的同名项。
+
+Nothing chosen yet
+尚未选择
+
+Nothing found that fits here.
+没有找到可用于此处的项。
+
+Notifications
+通知
+
+Notifications button
+通知按钮
+
+Now playing in the volume panel
+在音量面板中显示正在播放的内容
+
+Now the app that shares a button with {a}.
+现在选择与 {a} 共用一个按钮的应用。
+
+Off
+关
+
+Offer Bluetooth devices that aren't connected
+列出未连接的蓝牙设备
+
+On
+开
+
+On hover
+悬停时
+
+On its own it's information only: clicking it does nothing. In place of an app's icon, the app's button shows the number and still opens the app. For a tray app, Shift+right-click its icon on the bar.
+单独放置时仅供查看：单击无反应。取代应用的图标时，该应用的按钮会显示数值，并仍可打开应用。对于托盘应用，请按住 Shift 并右键单击其在任务栏上的图标。
+
+On right-click
+右键单击时
+
+On screen, maximised windows stop at it, and it gives way to a full-screen video or game. Hidden, it comes up when the pointer touches its edge of the screen.
+任务栏显示在屏幕上时，最大化的窗口不会盖住它，全屏视频或游戏则会取代它。隐藏时，指针触及它所在的屏幕边缘，它就会出现。
+
+On the bar
+在任务栏上
+
+On the bar now
+当前在任务栏上
+
+On the bar on its own, as a dial
+作为仪表单独放在任务栏上
+
+One file with all your settings, pins, icons and saved versions, as last saved. It also holds your smart home keys, so keep it to yourself. Files you keep outside NimbleBar's own folders aren't in it.
+一个文件，包含你上次保存时的所有设置、固定项、图标和已保存的版本。其中也有你的智能家居密钥，请勿分享给他人。你放在 NimbleBar 自身文件夹之外的文件不包含在内。
+
+Only this icon. Turned off, it looks like every other live icon again.
+仅限此图标。关闭后，它的外观会重新与其他动态图标一致。
+
+Only this one
+仅此一个
+
+Opacity
+不透明度
+
+Open
+打开
+
+Open nimblebar.ini
+打开 nimblebar.ini
+
+Open page ›
+打开页面 ›
+
+Open the icons folder
+打开图标文件夹
+
+Open the live-values folder
+打开实时值文件夹
+
+Open the log
+打开日志
+
+Opens
+打开
+
+Opens Windows' Task View: every open window, and your desktops.
+打开 Windows 的任务视图：显示所有打开的窗口和你的桌面。
+
+Open~a network without a password
+开放
+
+Optional features
+可选功能
+
+Optional: sensor.name or value.name
+可选：sensor.name 或 value.name
+
+Or drag it along the bar above. Parts beside each other never overlap; the apps take the room that's left.
+或沿上方的任务栏拖动它。相邻的部分不会重叠；应用占用剩余的空间。
+
+Order: the arrows, or drag icons on the bar. Shift+right-click an icon on the bar for a quick hide.
+顺序：使用箭头，或在任务栏上拖动图标。按住 Shift 并右键单击任务栏上的图标可快速隐藏它。
+
+Other monitors
+其他显示器
+
+Other monitors show only their own windows
+其他显示器只显示其自己的窗口
+
+Outer ring
+外环
+
+Outline the corner dead zones on the bar
+在任务栏上标出角落死区
+
+Output devices
+输出设备
+
+Output devices on the bar, to switch with one click
+在任务栏上显示输出设备，单击即可切换
+
+Output devices, to switch with one click
+输出设备，单击即可切换
+
+Overflow
+隐藏的图标
+
+Own icon
+自选图标
+
+Own, -{d}%
+自选，-{d}%
+
+Own, bright
+自选，明亮
+
+Padding
+边距
+
+Pair
+配对
+
+Pair a Hue bridge above to pick from a list.
+请在上面配对 Hue 桥接器，以便从列表中选取。
+
+Pair a new device
+配对新设备
+
+Paired with the bridge. Pick its lights and scenes below, then Save.
+已与桥接器配对。请在下面选取其灯和场景，然后保存。
+
+Paired, but couldn't save the key: {e}.
+已配对，但无法保存密钥：{e}。
+
+Paired. {n} lights, rooms and scenes to pick from below.
+已配对。可从下面的 {n} 个灯、房间和场景中选取。
+
+Panels on hover
+悬停面板
+
+Paper~a colour theme
+纸张
+
+Password
+密码
+
+Password for {ssid}
+{ssid} 的密码
+
+Paste a long-lived access token
+粘贴长期访问令牌
+
+Pause
+暂停
+
+Pause and reconnect when Bluetooth headphones drop out
+蓝牙耳机断开时暂停并重新连接
+
+Pauses what's playing, reconnects them, and carries on if they're back within 10 minutes. Works with any Bluetooth headphones or speaker.
+暂停正在播放的内容，重新连接；如果设备在 10 分钟内恢复，则继续播放。适用于任何蓝牙耳机或音箱。
+
+Peek at the desktop on the corner strip
+在角落条上速览桌面
+
+Pen & Windows Ink
+笔和 Windows Ink
+
+Personalization
+个性化
+
+Philips Hue
+Philips Hue
+
+Phone
+手机
+
+Phone at home
+手机在家
+
+Phone battery
+手机电量
+
+Pick
+选取
+
+Pick a part of the bar to turn its pieces on or off, or drag it to move it.
+选取任务栏的某个部分，可开启或关闭其中的内容，或拖动以移动它。
+
+Pictures
+图片
+
+Pictures in your icons folder. Drop more in and they show here at once.
+图标文件夹中的图片。放入更多图片，它们会立即显示在这里。
+
+Pin on every pin set
+固定到所有固定方案
+
+Pin set: {n}
+固定方案：{n}
+
+Pin set: {n}  ✓
+固定方案：{n}  ✓
+
+Pin sets
+固定方案
+
+Pin to taskbar
+固定到任务栏
+
+Pin to this list
+固定到此列表
+
+Pinned
+已固定
+
+Pinned in “{pin_set}”
+固定在“{pin_set}”中
+
+Place
+位置
+
+Place {n} of {of}
+第 {n} 个，共 {of} 个
+
+Play
+播放
+
+Power & battery
+电源和电池
+
+Power & battery settings
+电源和电池设置
+
+Press the round button on top of the bridge now (30 seconds)...
+请立即按桥接器顶部的圆形按钮（30 秒内）...
+
+Previous month
+上个月
+
+Previous track
+上一首
+
+Previous, play and next while something plays
+播放内容时显示上一首、播放和下一首
+
+Printers & scanners
+打印机和扫描仪
+
+Privacy & security
+隐私和安全性
+
+Programs
+程序
+
+Programs and files
+程序和文件
+
+Proxy
+代理
+
+Pulse
+脉动
+
+Put NimbleBar's colours, sizes, brightness and icon dimming back to their defaults?\n\nPins, Home Assistant and your other settings stay. The old settings are kept as a backup in the data folder next to nimblebar.exe, and NimbleBar restarts.
+要将 NimbleBar 的颜色、大小、亮度和图标变暗程度恢复为默认设置吗？\n\n固定项、Home Assistant 和其他设置保持不变。旧设置会作为备份保存在 nimblebar.exe 旁的 data 文件夹中，NimbleBar 将重启。
+
+Quick settings
+快速设置
+
+Quick settings: a panel of the above and more
+快速设置：包含以上内容及更多功能的面板
+
+Quick start
+快速开始
+
+Quick start isn't recommended: it starts with the basics only. You can set the rest up later in Settings.
+不建议使用快速开始：它只启用基本功能。其余功能可以稍后在“设置”中设置。
+
+Quit NimbleBar
+退出 NimbleBar
+
+Reading the list...
+正在读取列表...
+
+Rearrange these buttons
+重新排列这些按钮
+
+Recent
+最近
+
+Recovery
+恢复
+
+Red~a colour theme
+红色
+
+Remote Desktop
+远程桌面
+
+Remote~a remote control
+遥控器
+
+Remove
+移除
+
+Remove button
+移除按钮
+
+Remove divider
+移除分隔线
+
+Remove from this list
+从此列表中删除
+
+Remove spacer
+移除间隔
+
+Remove this icon
+移除此图标
+
+Removed the pin set “{name}”. Its file is kept in settings\pin-sets\removed, next to nimblebar.exe.
+已移除固定方案“{name}”。其文件保留在 nimblebar.exe 旁的 settings\pin-sets\removed 中。
+
+Rename
+重命名
+
+Replace
+替换
+
+Replace NimbleBar's settings and pins with the ones in this backup?\n\n{file}\n\nWhat you have now is kept as a backup in the data folder next to nimblebar.exe, and NimbleBar restarts.\n\nSettings can hold commands to run, so import only a backup you trust.
+用此备份中的设置和固定项替换 NimbleBar 当前的设置和固定项吗？\n\n{file}\n\n当前的内容会作为备份保留在 nimblebar.exe 旁的 data 文件夹中，然后 NimbleBar 会重新启动。\n\n设置中可能包含要运行的命令，因此只导入你信任的备份。
+
+Reset
+还原
+
+Reset all settings
+重置所有设置
+
+Reset appearance
+重置外观
+
+Reset appearance to defaults
+将外观重置为默认设置
+
+Restart NimbleBar
+重启 NimbleBar
+
+Restart NimbleBar to use: {what}.
+重启 NimbleBar 后生效：{what}。
+
+Restart now
+立即重启
+
+Restore puts the light back to what the sliders last set.
+“恢复”会使灯回到滑块上次设置的状态。
+
+Restore sliders
+恢复滑块设置
+
+Reveal over borderless games
+在无边框游戏上方显示
+
+Reveal timings in the log
+日志中的显示耗时
+
+Right
+右
+
+Right edge
+右边缘
+
+Right of {name}
+{name} 的右侧
+
+Right-click
+右键单击
+
+Right-click an app on the bar, Change icon, to change one. A live icon's look and what it shows are on the Live icons page.
+右键单击任务栏上的应用，选择“更改图标”即可更改。动态图标的外观和显示内容在“动态图标”页面上设置。
+
+Right-click an app on the bar, Change icon, to change one. Live icons are turned off, so apps given one show their own icon.
+右键单击任务栏上的应用，选择“更改图标”即可更改。动态图标已关闭，因此使用动态图标的应用会显示自己的图标。
+
+Right-click opens them either way.
+无论如何，右键单击都会打开滑块。
+
+Room
+房间
+
+Rounded square
+圆角方形
+
+Run it
+运行
+
+Running
+正在运行
+
+Runs
+运行
+
+Same as Windows
+与 Windows 相同
+
+Same as all app icons
+与所有应用图标相同
+
+Same as all tray icons
+与所有托盘图标相同
+
+Saturation
+饱和度
+
+Save and exit
+保存并退出
+
+Save it
+保存
+
+Save these settings with a name...
+命名并保存这些设置...
+
+Save your changes to NimbleBar's settings?\n\nNo puts the bar back the way it was.
+要保存对 NimbleBar 设置的更改吗？\n\n选择“否”会将任务栏恢复原状。
+
+Saved
+已保存
+
+Saved networks ({known})
+已保存的网络（{known}）
+
+Saved.
+已保存。
+
+Saved. Restart to use the changes named at the top.
+已保存。重启后，顶部列出的更改才会生效。
+
+Saving...
+正在保存...
+
+Scales the whole bar: icons, clock, spacing and height. The app and tray icons have sizes of their own too.
+缩放整个任务栏：图标、时钟、间距和高度。应用图标和托盘图标还可以单独设置大小。
+
+Scene
+场景
+
+School, Work, Gaming...
+学习、工作、游戏...
+
+Script
+脚本
+
+Search apps and settings
+搜索应用和设置
+
+Search icons: light, fan, power...
+用英文搜索图标：light、fan、power...
+
+Select a button to change its icon, label, entity or mode. Drag the handles to reorder.
+选择一个按钮以更改其图标、标签、实体或模式。拖动手柄可重新排序。
+
+Send to phone
+发送到手机
+
+Sensor
+传感器
+
+Sepia~a colour theme
+棕褐色
+
+Set it up (recommended), about 2 minutes
+进行设置（推荐），约 2 分钟
+
+Set up smart home
+设置智能家居
+
+Settings
+设置
+
+Shift switches
+按住 Shift 切换
+
+Show below
+低于此值时显示
+
+Show desktop
+显示桌面
+
+Show hidden icons
+显示隐藏的图标
+
+Show on taskbar
+在任务栏上显示
+
+Show parts that are off
+显示已关闭的部分
+
+Show window titles
+显示窗口标题
+
+Showing the bar
+显示任务栏
+
+Shown
+显示
+
+Shown only when there's something to show
+仅在有内容时显示
+
+Shown when you hover over the button
+悬停在按钮上时显示
+
+Sign-in needed
+需要登录
+
+Sign-in options
+登录选项
+
+Siren
+警报器
+
+Size
+大小
+
+Slate~a colour theme
+石板灰
+
+Slider width
+滑块宽度
+
+Sliders open
+滑块打开方式
+
+Smart home
+智能家居
+
+Smart home buttons and light sliders (Home Assistant, Philips Hue)
+智能家居按钮和灯光滑块（Home Assistant、Philips Hue）
+
+Solarized dark~a colour theme
+Solarized 深色
+
+Sound
+声音
+
+Sound devices
+声音设备
+
+Spacer
+间隔
+
+Speaker
+扬声器
+
+Start
+开始
+
+Start button
+“开始”按钮
+
+Start over
+重新开始
+
+Start with Windows
+随 Windows 启动
+
+Starting an app
+应用启动效果
+
+Startup
+启动
+
+Startup apps
+启动应用
+
+Stays on screen
+始终显示在屏幕上
+
+Storage
+存储
+
+Sweep
+扫过
+
+Switch the microphone too, when the device has one
+设备有麦克风时也一并切换
+
+Switch windows
+切换窗口
+
+Switching devices
+切换设备
+
+Switch~a device that is switched on and off
+开关
+
+System control
+系统控件
+
+System sounds
+系统声音
+
+Take out {a}
+移出 {a}
+
+Task Manager
+任务管理器
+
+Task View
+任务视图
+
+Task view
+任务视图
+
+Taskbar
+任务栏
+
+Tasks
+任务
+
+Text size
+文本大小
+
+That app shows its own icon again.
+该应用已重新显示自己的图标。
+
+The Hue bridge's address should look like 192.168.1.30.
+Hue 桥接器的地址应类似于 192.168.1.30。
+
+The arrow that opens the icons put away: on the tray's left or its right.
+用于打开已收起图标的箭头：位于托盘的左侧或右侧。
+
+The backup wasn't imported: {e}.
+备份未导入：{e}。
+
+The bar
+任务栏
+
+The bar colour should look like #0F0F10.
+任务栏颜色应类似于 #0F0F10。
+
+The bar is busy; try again.
+任务栏正忙；请重试。
+
+The bridge's button wasn't pressed in time. Press Pair to try again.
+未及时按下桥接器的按钮。请按“配对”重试。
+
+The clock's size, and which batteries show on the bar.
+时钟的大小，以及在任务栏上显示哪些电池。
+
+The first {n} of the {all} pictures in your icons folder. Choose a file reaches the rest.
+图标文件夹中有 {all} 张图片，这里显示前 {n} 张。其余图片可通过“选择文件”选取。
+
+The icon plus the room around it, so it sets the gap between apps.
+图标加上其周围的空间，因此决定了应用之间的间距。
+
+The old settings are saved in the data folder next to nimblebar.exe as:\n{n}
+旧设置已保存在 nimblebar.exe 旁的 data 文件夹中，文件名为：\n{n}
+
+The outlines show, in red, the corner of each hover button that keeps a neighbour's panel open.
+轮廓以红色显示每个悬停按钮上用于保持相邻面板打开的角落。
+
+The phone comes from Home Assistant: set its sensor on the Smart home page. Greyed while the phone is out.
+手机信息来自 Home Assistant：请在“智能家居”页面设置其传感器。手机不在家时显示为灰色。
+
+The pin set on the bar stays. Use another one first, then remove this.
+不能移除任务栏上正在使用的固定方案。请先改用其他方案，再移除此方案。
+
+The system control icons (Wi-Fi, Bluetooth, volume and the rest) can go dimmer still.
+系统控件图标（WLAN、蓝牙、音量等）还可以进一步变暗。
+
+The time and date follow your Windows region settings: 12 or 24 hour, and the short date.
+时间和日期遵循你的 Windows 区域设置：12 或 24 小时制，以及短日期格式。
+
+The time and date, as your Windows region settings write them.
+时间和日期，格式遵循你的 Windows 区域设置。
+
+The whole bar
+整个任务栏
+
+Theme
+主题
+
+Theme, colours and sizes.
+主题、颜色和大小。
+
+Themes
+主题
+
+There were no settings files to change.
+没有需要更改的设置文件。
+
+There's a pin set called “{name}” already.
+已有名为“{name}”的固定方案。
+
+These show at the top when you right-click the bar.
+右键单击任务栏时，这些项显示在顶部。
+
+Thickness
+粗细
+
+This PC
+这台电脑
+
+This PC: {label}
+这台电脑：{label}
+
+This copy of NimbleBar was built without smart home support.
+此 NimbleBar 版本在构建时未包含智能家居支持。
+
+This icon goes on every {name} in the tray: nothing tells these copies apart (same program, same app id, same command line).
+此图标将用于托盘中的所有 {name}：无法区分这些同名项（程序、应用 ID 和命令行均相同）。
+
+This icon goes on {name} in the tray, every time it runs.
+此图标将用于托盘中的 {name}，每次运行时都会使用。
+
+This icon goes on {name}'s button on the bar.
+此图标将用于任务栏上的 {name} 按钮。
+
+This icon's own colours. Empty ones use the colours set for every live icon, further down.
+此图标自己的颜色。留空的项使用下方为所有动态图标设置的颜色。
+
+This is version {this}, the newest.
+当前版本为 {this}，已是最新版本。
+
+This is version {this}.
+当前版本为 {this}。
+
+This one belongs to the window "{t}".
+此项属于窗口“{t}”。
+
+Tick any others you use. In the switcher, a click on one connects it and switches to it. Right-click any device there to hide it.
+请勾选你使用的其他设备。在切换器中单击某个设备，即可连接并切换到该设备。右键单击其中的设备可将其隐藏。
+
+Time gone
+已过时间
+
+Time size
+时间大小
+
+Together
+合并
+
+Toggle
+切换
+
+Token
+令牌
+
+Top
+顶部
+
+Touch keyboard
+触摸键盘
+
+Touchpad
+触摸板
+
+Tray apps
+托盘应用
+
+Tray icon
+托盘图标
+
+Tray icons
+托盘图标
+
+Troubleshoot
+疑难解答
+
+Turn one on for a dial of its own on the bar. Each is a live icon in the list below, to recolour or change.
+开启一项即可在任务栏上获得单独的仪表。每一项都是下方列表中的动态图标，可更改颜色或其他设置。
+
+Turning it on adds a Smart home page to set them up. Nothing connects until you do.
+开启后会添加“智能家居”页面，供你进行设置。在此之前不会进行任何连接。
+
+Type a name for the pin set first.
+请先键入固定方案的名称。
+
+Type a name for this version first.
+请先键入此版本的名称。
+
+Type any part of a name.
+键入名称的任意部分。
+
+Type any part of a name. Picking one also fills in the label and the mode.
+键入名称的任意部分。选取后还会填写标签和模式。
+
+Type some letters, pick an emoji, or choose a background.
+键入几个字母，选取表情符号，或选择背景。
+
+Type the bridge's address first, or press Find.
+请先键入桥接器的地址，或按“查找”。
+
+Typing
+输入
+
+USB
+USB
+
+Unavailable
+不可用
+
+Unknown
+未知
+
+Unpin from taskbar
+从任务栏取消固定
+
+Unpin from this list
+从此列表取消固定
+
+Unpinned when you Apply or Save.
+选择“应用”或“保存”后取消固定。
+
+Up to four letters read best. Press Win+. in the box for any emoji, or pick one below.
+不超过四个字母时最清晰。在框中按 Win+. 可输入任意表情符号，也可以在下面选取。
+
+Updates
+更新
+
+Updates, diagnostics and the settings file.
+更新、诊断和设置文件。
+
+Use it for an app...
+用于应用...
+
+Use the app's own icon
+使用应用自己的图标
+
+Use this icon
+使用此图标
+
+Use “{n}”
+使用“{n}”
+
+Used
+已用
+
+Used, ahead of pace
+已用，超前于进度
+
+Usually empty
+通常留空
+
+VPN
+VPN
+
+Version {version} is out. This is version {this}.
+版本 {version} 已发布。当前版本为 {this}。
+
+Version {v} is in place. Restart NimbleBar to use it.
+版本 {v} 已就位。重启 NimbleBar 即可使用。
+
+Version {v} wasn't installed: {e}
+未安装版本 {v}：{e}
+
+Versions
+版本
+
+Volume
+音量
+
+Volume and media
+音量和媒体
+
+Volume and media on the bar, and switching between speakers and headphones.
+任务栏上的音量和媒体，以及在扬声器和耳机之间切换。
+
+Volume mixer
+音量合成器
+
+Volume slider
+音量滑块
+
+Volume slider beside the speaker
+扬声器旁的音量滑块
+
+Volume {n}%
+音量 {n}%
+
+Volume, no audio device
+音量，没有音频设备
+
+Welcome to NimbleBar
+欢迎使用 NimbleBar
+
+What NimbleBar itself shows and tells a screen reader. Dates and times follow your region in Windows.
+NimbleBar 自身显示的内容以及提供给屏幕阅读器的内容。日期和时间遵循你在 Windows 中的区域设置。
+
+What it shows
+显示内容
+
+What the menu says
+菜单中显示的文字
+
+Wheel on an app
+在应用上滚动滚轮
+
+When it shows, and its panels
+显示时机和面板
+
+When the bar shows, where, and how its panels open.
+任务栏的显示时机、位置，以及面板的打开方式。
+
+Where it goes
+放置位置
+
+Where it shows
+显示位置
+
+Where it starts
+初始位置
+
+Which icons
+显示哪些图标
+
+Wi-Fi
+WLAN
+
+Wi-Fi, Bluetooth and volume, and whichever of these you turn on, together in one group.
+WLAN、蓝牙和音量，以及你在此开启的其他项，合为一组。
+
+Win+1 to 9, Win+T and Win+B use this bar
+Win+1 到 9、Win+T 和 Win+B 用于此任务栏
+
+Window
+窗口
+
+Window previews
+窗口预览
+
+Window previews on hover
+悬停时显示窗口预览
+
+Windows Security
+Windows 安全中心
+
+Windows Update
+Windows 更新
+
+Windows can't open it as a picture. Try a PNG or ICO file.
+Windows 无法将其作为图片打开。请尝试 PNG 或 ICO 文件。
+
+Windows couldn't check whether it was withdrawn
+Windows 无法检查证书是否已被吊销
+
+Windows couldn't compute a checksum: {message}
+Windows 无法计算校验和：{message}
+
+Windows couldn't connect
+Windows 无法连接
+
+Windows doesn't accept the certificate of {host}: {why}
+Windows 不接受 {host} 的证书：{why}
+
+Windows doesn't know who issued it, as with a self-signed one
+Windows 不认识其颁发者，自签名证书就属于这种情况
+
+Windows quick settings
+Windows 快速设置
+
+Windows refused it (error {code})
+Windows 拒绝了此操作（错误 {code}）
+
+Windows taskbar settings
+Windows 任务栏设置
+
+Windows wouldn't forget it
+Windows 未能忘记该网络
+
+Windows' contrast theme
+Windows 对比度主题
+
+Windows~the open windows of an app
+窗口
+
+Wired network
+有线网络
+
+Wireless
+无线
+
+Wrong password
+密码错误
+
+Your bar
+你的任务栏
+
+Your icons folder has no pictures yet. Drop some in and they show here at once.
+你的图标文件夹中还没有图片。放入一些图片，它们会立即显示在这里。
+
+Your live icons
+你的动态图标
+
+Your other live icons, on the bar
+你在任务栏上的其他动态图标
+
+Your own menu items
+你自己的菜单项
+
+Your pictures
+你的图片
+
+`{name}` in it is encrypted
+其中的 `{name}` 已加密
+
+`{name}` in it is too large
+其中的 `{name}` 太大
+
+`{name}` in the zip is cut short
+zip 中的 `{name}` 不完整
+
+`{name}` in the zip is damaged
+zip 中的 `{name}` 已损坏
+
+`{name}` in the zip is packed in a way NimbleBar can't read ({m})
+zip 中的 `{name}` 采用了 NimbleBar 无法读取的压缩方式（{m}）
+
+`{url}`: `{h}` isn't an IPv6 address
+`{url}`：`{h}` 不是 IPv6 地址
+
+`{url}`: bad port
+`{url}`：端口无效
+
+`{url}`: missing ]
+`{url}`：缺少 ]
+
+`{url}`: missing host
+`{url}`：缺少主机名
+
+`{url}`: there is a space or another character in it that an address can't have
+`{url}`：其中有空格或地址中不允许的其他字符
+
+a file name in it isn't readable text
+其中有一个文件名不是可读文本
+
+accent, or #6FA8DC
+accent，或 #6FA8DC
+
+account, profile, microsoft account
+账户, 帐户, 账号, 个人资料, 微软账户, microsoft
+
+an app
+某个应用
+
+antivirus, defender, firewall, virus
+杀毒, 防病毒, 防火墙, 病毒, 安全中心, defender
+
+app volume, audio
+应用音量, 音频, 混音器
+
+Apps the volume panel leaves out. Right-click one in the panel to hide it, or to bring hidden ones back.
+音量面板中不显示的应用。在面板中右键单击某个应用可将其隐藏，或恢复已隐藏的应用。
+
+as for every live icon
+与所有动态图标相同
+
+audio, volume, speakers, output, input, microphone
+音频, 音量, 扬声器, 喇叭, 输出, 输入, 麦克风
+
+bad port
+端口无效
+
+badge unread count overlay download progress tooltip name label hover
+角标 徽章 未读 计数 覆盖 下载 进度 工具提示 名称 标签 悬停
+
+behind its own arrow
+收到单独的箭头中
+
+bigger text, font size
+放大文字, 字体大小, 字号
+
+blue light, warm, colour temperature
+蓝光, 护眼, 夜灯, 暖色, 色温
+
+can't find {bridge}
+找不到 {bridge}
+
+can't find {bridge}: {e}
+找不到 {bridge}：{e}
+
+can't reach the bridge at {bridge}: {e}
+无法连接到位于 {bridge} 的桥接器：{e}
+
+cancelled
+已取消
+
+charging
+正在充电
+
+Charging case
+充电盒电量
+
+choose
+选择
+
+choose a colour
+选择颜色
+
+clear
+清除
+
+click to change
+单击可更改
+
+click to close
+单击可关闭
+
+Clicks and keys
+单击和按键
+
+clock, time zone, date
+时钟, 时间, 时区, 日期
+
+command program script right-click launch run open
+命令 程序 脚本 右键 启动 运行 打开
+
+connection closed
+连接已关闭
+
+copy, paste, history
+复制, 粘贴, 历史记录, 剪切板
+
+couldn't back up {file}: {e}
+无法备份 {file}：{e}
+
+couldn't connect to {host}: nothing answers there
+无法连接到 {host}：该处没有响应
+
+couldn't remove {file}: {e}
+无法移除 {file}：{e}
+
+couldn't write {file}: {e}
+无法写入 {file}：{e}
+
+cpu ram memory gpu graphics vram disk system monitor dial
+cpu 处理器 内存 ram gpu 显卡 显存 磁盘 硬盘 系统 监视 仪表
+
+cursor size, pointer colour
+光标大小, 指针大小, 指针颜色
+
+dark mode, light mode, accent colour, theme
+深色模式, 浅色模式, 暗色, 夜间, 主题色, 强调色, 主题
+
+default browser, open with, file types
+默认浏览器, 打开方式, 文件类型
+
+developer mode, sudo
+开发人员模式, 开发者模式, sudo
+
+disk, space, cleanup, drives
+磁盘, 硬盘, 空间, 清理, 驱动器
+
+do not disturb, focus assist
+请勿打扰, 免打扰, 勿扰, 专注助手
+
+do not disturb, focus, alerts
+请勿打扰, 免打扰, 专注, 提醒, 消息
+
+done
+完成
+
+drag move order lock spacer divider separator
+拖动 移动 顺序 排序 锁定 间隔 分隔线 分隔符
+
+ease of access
+轻松使用, 无障碍
+
+flight mode
+航班模式, 飞行
+
+forget
+忘记
+
+game bar, xbox
+游戏栏, xbox
+
+game mode, performance
+游戏模式, 性能
+
+gestures, trackpad
+手势, 触控板
+
+gps, location
+gps, 定位, 位置
+
+gpu, graphics preference
+gpu, 显卡, 图形, 图形首选项
+
+group, {name}
+组，{name}
+
+headphones speakers bluetooth output microphone mic
+耳机 扬声器 音箱 蓝牙 bluetooth 输出 麦克风 话筒
+
+hidden
+隐藏
+
+Hidden apps
+隐藏的应用
+
+Hidden here
+此处已隐藏
+
+hide rename name mouse headphones keyboard bluetooth
+隐藏 重命名 名称 鼠标 耳机 键盘 蓝牙 bluetooth
+
+Hide {name}
+隐藏 {name}
+
+hotspot, share internet
+热点, 共享网络, 共享 internet
+
+how it was started (its command line)
+启动方式（命令行）
+
+icon and brightness
+图标和亮度
+
+If it's lowest
+电量最低时
+
+In the pop-up
+在弹出面板中
+
+internet, connection, network
+internet, 互联网, 上网, 连接, 网络
+
+it didn't answer
+它没有响应
+
+it ended with {s}
+它已结束，返回 {s}
+
+it has expired or isn't valid yet (check this PC's date too)
+证书已过期或尚未生效（也请检查这台电脑的日期）
+
+it is a kind of zip file (ZIP64) NimbleBar can't read
+这是 NimbleBar 无法读取的一种 zip 文件（ZIP64）
+
+it is damaged or not a valid one
+证书已损坏或无效
+
+it is for another name than the one in the address
+证书对应的名称与地址中的名称不同
+
+it is too large to be a NimbleBar backup
+文件太大，不是 NimbleBar 备份
+
+it isn't a NimbleBar backup: it has no nimblebar.ini in a settings folder
+这不是 NimbleBar 备份：其中的 settings 文件夹里没有 nimblebar.ini
+
+it isn't a complete zip file
+这不是完整的 zip 文件
+
+it isn't meant for a server
+证书不适用于服务器
+
+its issuer has withdrawn it
+证书已被颁发者吊销
+
+its nimblebar.ini can't be read as text
+其中的 nimblebar.ini 无法作为文本读取
+
+Its own icon
+单独的图标
+
+its tray icon
+其托盘图标
+
+keyboard, autocorrect, spell
+键盘, 自动更正, 拼写, 输入法
+
+language, region, format
+语言, 区域, 地区, 格式
+
+license, product key
+许可证, 产品密钥, 激活码
+
+list add remove edit sensor home assistant app icon tray dial
+列表 添加 移除 删除 编辑 传感器 home assistant 应用 图标 托盘 仪表
+
+live icon image replace
+动态图标 图片 替换
+
+live icon {n}
+动态图标 {n}
+
+live-values folder ini
+实时值 文件夹 ini
+
+lock screen
+锁屏, 锁屏界面
+
+Look
+外观
+
+message too large
+消息太大
+
+mic access
+麦克风权限, 话筒
+
+move down
+下移
+
+move up
+上移
+
+muted
+已静音
+
+never always custom group separate together exe
+从不 始终 自定义 分组 分开 合并 exe
+
+new button
+新按钮
+
+no address
+没有地址
+
+no encrypted connection could be made with {host}: it may not use https on this port
+无法与 {host} 建立加密连接：它可能没有在此端口上使用 https
+
+no label
+无标签
+
+no name
+无名称
+
+no value yet
+尚无数值
+
+none
+无
+
+not seen yet
+尚未发现
+
+Numbers from other programs
+来自其他程序的数值
+
+off
+关
+
+Off: a click opens it, also on the volume button, which otherwise mutes. Window previews and light sliders have settings of their own.
+关闭后：单击才打开，音量按钮也是如此（平时单击会静音）。窗口预览和灯光滑块有各自的设置。
+
+on
+开
+
+on the bar
+在任务栏上
+
+only https:// addresses are used
+只能使用 https:// 地址
+
+Open a button's panel on hover, without a click
+指针悬停时即打开按钮的面板，无需单击
+
+overflow
+隐藏的图标
+
+pair, devices, airpods, headphones
+配对, 设备, 蓝牙, airpods, 耳机
+
+password, pin, windows hello, fingerprint, face
+密码, pin, windows hello, 指纹, 人脸
+
+pc name, system info, specs, version, rename
+电脑名称, 系统信息, 配置, 规格, 版本, 重命名
+
+pointer, scroll, cursor speed, buttons
+指针, 滚动, 滚轮, 光标速度, 按键
+
+printer, scanner, print
+打印机, 扫描仪, 打印
+
+privacy, permissions
+隐私, 权限
+
+rdp, remote
+rdp, 远程
+
+read: {e}
+读取：{e}
+
+recording, screenshots
+录制, 录屏, 截图
+
+release {version} has no {name}
+版本 {version} 中没有 {name}
+
+release {version} has {name} at an address NimbleBar doesn't download from
+版本 {version} 中 {name} 的地址不是 NimbleBar 允许的下载来源
+
+remove
+移除
+
+rename
+重命名
+
+reset, restore, advanced startup
+重置, 还原, 高级启动, 重装
+
+rings dial usage cpu gpu ram memory disk
+圆环 仪表 用量 cpu 处理器 gpu 显卡 ram 内存 磁盘
+
+scene
+场景
+
+screen reader
+屏幕阅读器, 读屏
+
+screen, resolution, scale, brightness, monitor, hdr, night light
+屏幕, 显示, 分辨率, 缩放, 亮度, 显示器, hdr, 夜间模式
+
+script
+脚本
+
+send: {e}
+发送：{e}
+
+server closed the connection
+服务器关闭了连接
+
+Show {name}
+显示 {name}
+
+shown
+显示
+
+sleep, power plan, screen off, battery
+睡眠, 休眠, 电源计划, 关闭屏幕, 息屏, 电池, 电量
+
+snap, virtual desktops, alt tab
+贴靠, 分屏, 虚拟桌面, alt tab
+
+speakers, headphones, microphone
+扬声器, 喇叭, 耳机, 麦克风
+
+start menu
+开始菜单
+
+startup, run at login, boot
+启动, 自启动, 开机启动, 登录时运行
+
+system.cpu, sensor.name or value.name
+system.cpu、sensor.name 或 value.name
+
+taskbar
+任务栏
+
+taskbar, tray
+任务栏, 托盘
+
+Text and icons
+文本和图标
+
+text message isn't UTF-8
+文本消息不是 UTF-8
+
+the address can't hold a user name or password; NimbleBar signs in with the token
+地址中不能包含用户名或密码；NimbleBar 使用令牌登录
+
+the address can't start with {s}://. Use http:// or https://, as in your browser
+地址不能以 {s}:// 开头。请像在浏览器中一样使用 http:// 或 https://
+
+the answer from {host} is larger than it should be
+{host} 的响应过大
+
+the answer from {host} made no sense
+无法理解 {host} 的响应
+
+the app id its windows carry
+窗口所带的应用 ID
+
+the bridge's answer wasn't HTTP
+桥接器的响应不是 HTTP
+
+the bridge's answer wasn't readable
+无法读取桥接器的响应
+
+the checksum for {name} isn't one
+{name} 的校验和无效
+
+the connection to {host} failed (Windows error {c})
+与 {host} 的连接失败（Windows 错误 {c}）
+
+the connection to {host} was closed
+与 {host} 的连接已关闭
+
+the icon's own, or #E03030
+图标原色，#E03030
+
+the last update hasn't finished yet ({e}). Try again in a minute
+上次更新尚未完成（{e}）。请稍后重试
+
+the latest release has a version NimbleBar can't read (`{tag}`)
+最新版本的版本号 NimbleBar 无法识别（`{tag}`）
+
+the list of checksums can't be read
+无法读取校验和列表
+
+the new version doesn't run on this PC ({why})
+新版本无法在这台电脑上运行（{why}）
+
+the picture {p}
+图片 {p}
+
+the settings folder holds too much for a backup
+settings 文件夹的内容太多，无法备份
+
+the zip has no {p}
+zip 中没有 {p}
+
+the zip holds a file with a name NimbleBar doesn't accept ({name})
+zip 中有一个文件的名称不被 NimbleBar 接受（{name}）
+
+the zip holds {name} twice
+zip 中有两个 {name}
+
+theme, cursor
+主题, 光标
+
+there are no settings yet
+还没有任何设置
+
+there are two checksums for {name}
+{name} 有两个校验和
+
+there is no address for the name {host}
+找不到名称 {host} 对应的地址
+
+there is no checksum for {name}
+{name} 没有校验和
+
+this tray app
+此托盘应用
+
+today
+今天
+
+toggle
+切换
+
+tray icons
+托盘图标
+
+troubleshooters, fix
+疑难解答, 修复, 故障
+
+Troubleshooting
+疑难解答
+
+unavailable
+不可用
+
+unexpected answer
+意外的响应
+
+uninstall, programs, apps, remove
+卸载, 程序, 应用, 软件, 删除
+
+unpin
+取消固定
+
+updates, patch, upgrade
+更新, 补丁, 升级
+
+usb devices
+usb 设备
+
+usb, removable
+usb, u盘, 可移动
+
+volume audio speaker media music
+音量 音频 扬声器 媒体 音乐
+
+wallpaper, colours, themes
+壁纸, 颜色, 主题
+
+wallpaper, desktop picture
+壁纸, 桌面背景, 桌面图片
+
+webcam, camera access
+摄像头, 相机权限
+
+wired, lan
+有线, 网线, 局域网, lan
+
+wireless, wifi, networks
+无线, wlan, wifi, 无线网络
+
+{file} couldn't be deleted ({e})
+无法删除 {file}（{e}）
+
+{file} couldn't be read ({e})
+无法读取 {file}（{e}）
+
+{file} couldn't be written ({e})
+无法写入 {file}（{e}）
+
+{file} is in the way
+{file} 占用了该位置
+
+{host} asks for a certificate from this PC, which NimbleBar can't give
+{host} 要求这台电脑提供证书，而 NimbleBar 无法提供
+
+{host} didn't answer in time
+{host} 未及时响应
+
+{host} refused the websocket connection (HTTP {status}); is this Home Assistant's address?
+{host} 拒绝了 websocket 连接（HTTP {status}）；这是 Home Assistant 的地址吗？
+
+{icon} (current)
+{icon}（当前）
+
+{i} and {o}
+{i} 和 {o}
+
+{k} (live-values folder)
+{k}（实时值文件夹）
+
+{more} more. Type any part of a name to narrow the list.
+还有 {more} 个。键入名称的任意部分可缩小列表范围。
+
+{name} battery, {level}%
+{name} 电量，{level}%
+
+{name} case~the charging case of earbuds
+{name} 充电盒
+
+{name} didn't connect
+{name} 未能连接
+
+{name} has its own icon again.
+{name} 已恢复自己的图标。
+
+{name} isn't the file that was published: its checksum is another
+{name} 不是已发布的文件：校验和不一致
+
+{name} now has “{p}”.
+{name} 现在使用“{p}”。
+
+{name} volume
+{name} 音量
+
+{name}, Settings
+{name}，设置
+
+{name}: connect and switch
+{name}：连接并切换
+
+{n}  ✓  (click to stop)
+{n}  ✓  （单击可停用）
+
+{n} more in nimblebar.ini didn't read, and are kept there as they are.
+nimblebar.ini 中还有 {n} 项无法读取，已原样保留。
+
+{p} couldn't be replaced ({e})
+无法替换 {p}（{e}）
+
+{p}, open page
+{p}，打开页面
+
+{why}. Not everything could be put back; what you had is in {file}, in the data folder
+{why}。有些内容无法还原；原来的内容在 data 文件夹的 {file} 中
+
+{why}. These couldn't be put back, so move them back by hand: {files}
+{why}。以下文件未能放回原处，请手动移回：{files}
+
+“{name}” goes on the bar.
+“{name}”将放到任务栏上。
+
+“{name}” is on the bar: a copy of “{from}”, to change from here.
+“{name}”已用于任务栏：它是“{from}”的副本，可在此基础上更改。
