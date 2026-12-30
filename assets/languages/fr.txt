@@ -2642,6 +2642,9 @@ lock screen
 Look
 Aspect
 
+Match Windows' taskbar
+Comme la barre des tâches de Windows
+
 message too large
 message trop volumineux
 
@@ -2704,6 +2707,9 @@ seules les adresses https:// sont utilisées
 
 Open a button's panel on hover, without a click
 Ouvrir le panneau d'un bouton au survol, sans clic
+
+Puts each icon on the bar or behind the arrow, as Windows has it. Hidden ones stay hidden.
+Place chaque icône sur la barre ou sous la flèche, comme dans Windows. Les icônes masquées le restent.
 
 overflow
 sous la flèche
@@ -2899,6 +2905,9 @@ utilitaires de résolution des problèmes, dépannage, réparer
 
 Troubleshooting
 Résolution des problèmes
+
+Windows keeps no list of tray icons here, so nothing was changed.
+Windows ne tient pas ici de liste des icônes de notification ; rien n'a été changé.
 
 unavailable
 indisponible

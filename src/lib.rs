@@ -63,6 +63,7 @@ pub mod tray_proto;
 pub mod update;
 pub mod versions;
 pub mod wifi;
+pub mod windows_tray;
 pub mod ws;
 pub mod zip;
 

@@ -35,6 +35,7 @@ pub(super) fn activate(hit: Hit) {
                         | Act::UpdateCheck
                         | Act::UpdateInstall
                         | Act::OpenValues
+                        | Act::TrayMatch
                         | Act::Versions
                         | Act::SaveVersion
                         | Act::CancelVersion
@@ -546,6 +547,12 @@ pub(super) fn act(a: Act) {
                 w.relayout();
             });
             focus(Field::Token);
+        }
+        Act::TrayMatch => {
+            if !tray::match_windows() {
+                status(t!("Windows keeps no list of tray icons here, so nothing was changed."));
+            }
+            relayout();
         }
         Act::ImportPins => {
             // Pins change at once, like the Tray page's changes.

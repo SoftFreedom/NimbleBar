@@ -201,7 +201,9 @@ impl Win {
                         v.push((None, true, w, Look::Tray(i)));
                     }
                     let at = if e.tray_arrow_left { 0 } else { v.len() };
-                    v.insert(at, (None, true, bp(CHEVRON_W), Look::Fluent("\u{E70E}", 12, false)));
+                    // As on the bar, only with an icon behind it.
+                    let on = tray::count(tray::Area::Overflow) > 0;
+                    v.insert(at, (None, on, bp(CHEVRON_W), Look::Fluent("\u{E70E}", 12, false)));
                 }
                 Block::System => {
                     // In the order set (`system_order`), as the bar has it,
@@ -316,17 +318,21 @@ impl Win {
         // The apps fill what's left: as many buttons as fit.
         let fixed: i32 = blocks.iter().filter(|(b, _)| *b != Block::Apps).map(|(_, v)| sum(v)).sum();
         let room = width - sd - fixed - pad * 2 - bp(BAR_PAD / 2);
+        let mut app_icon = bp(sl.get(config::APP_ICON_SIZE) as i32);
         if let Some((_, v)) = blocks.iter_mut().find(|(b, _)| *b == Block::Apps) {
-            // As `App::relayout`: they narrow before any is left out.
+            // As `App::relayout`: they get smaller before any is left out.
             let is_sep = |p: &Piece| matches!(p.3, Look::Sep(_));
             let seps: i32 = v.iter().filter(|p| is_sep(p)).map(|p| p.2).sum();
             let n = v.iter().filter(|p| !is_sep(p)).count();
-            let aw = crate::placement::app_width(
-                bp(sl.get(config::APP_WIDTH) as i32),
-                bp(sl.get(config::APP_ICON_SIZE) as i32) + bp(4),
-                n,
-                room - seps,
-            );
+            let size = crate::placement::AppSize {
+                width: bp(sl.get(config::APP_WIDTH) as i32),
+                icon: app_icon,
+                least_icon: bp(crate::win::app::LEAST_ICON),
+                air: bp(8),
+                least_air: bp(4),
+            };
+            let (aw, ic) = crate::placement::app_fit(size, n, room - seps);
+            app_icon = ic;
             let mut used = 0;
             let mut fit = 0;
             for p in v.iter_mut() {
@@ -387,7 +393,7 @@ impl Win {
                 }
             }
         }
-        PicLayout { n, d, width: content + g1n + g2n, pieces }
+        PicLayout { n, d, width: content + g1n + g2n, app_icon, pieces }
     }
 
     /// Where a dragged part can land: (zone, index among the others there,
@@ -455,9 +461,9 @@ impl Win {
         let sl = &e.sliders;
         let fill = self.preview_fill();
         let bar = self.preview_bar(r);
-        let (n, d) = {
+        let (n, d, app_icon) = {
             let l = self.pic_layout(r.right - r.left);
-            (l.n, l.d)
+            (l.n, l.d, l.app_icon)
         };
         // A bar DIP, in the picture.
         let b = |dip: i32| (self.bp(dip) * n / d).max(1);
@@ -576,7 +582,7 @@ impl Win {
                     }
                 }
                 Look::App(_) | Look::SampleApp(..) => {
-                    let ic = b(sl.get(config::APP_ICON_SIZE) as i32);
+                    let ic = (app_icon * n / d).max(1);
                     let (ix, iy) = (cx - ic / 2, cy - ic / 2 - b(1));
                     let (running, active, playing) = match p.look {
                         Look::App(i) => {

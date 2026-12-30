@@ -80,6 +80,9 @@ const FLASH_MS: u32 = 900;
 pub const BAR_H: i32 = 48;
 pub const ITEM_W: i32 = 44;
 pub const ICON: i32 = 24;
+/// The smallest an app's icon gets when the bar is full: Windows' own small
+/// icons.
+pub const LEAST_ICON: i32 = 16;
 pub const TRAY_W: i32 = 30;
 pub const TRAY_ICON: i32 = 16;
 pub const SLIDER_W: i32 = 128;
@@ -256,6 +259,8 @@ pub struct App {
     /// them are on the bar and behind the "more" button.
     pub row: Vec<Kind>,
     pub split: crate::overflow::Split,
+    /// The size of the icons on it, smaller than set when it's full.
+    pub row_icon: i32,
     /// The app shown out of turn, by its key (`Tasks::slot_key`).
     pub pulled: Option<String>,
     /// The bar's one flat colour: `bar_color` from the settings, else the theme's.
@@ -562,6 +567,13 @@ pub struct MenuWait {
 /// Windows' "default app mode" for the taskbar and Start: light or dark.
 pub fn windows_light() -> bool {
     reg_dword("Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize", "SystemUsesLightTheme") == Some(1)
+}
+
+/// Whether Windows' own taskbar always has small buttons ("Show smaller
+/// taskbar buttons: Always"). Otherwise they get smaller only when it is
+/// full, as NimbleBar's do.
+pub fn windows_small_buttons() -> bool {
+    reg_dword("Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced", "IconSizePreference") == Some(0)
 }
 
 /// A number the user's part of the registry has.
@@ -893,6 +905,7 @@ impl App {
             shot_full: false,
             offscreen: false,
             row: Vec::new(),
+            row_icon: 0,
             split: Default::default(),
             pulled: None,
             cfg,
@@ -915,6 +928,18 @@ impl App {
     /// App buttons' icons: `app_icon_size` at the global scale.
     pub fn app_icon_px(&self) -> i32 {
         self.bpx(self.cfg.sliders.get(crate::config::APP_ICON_SIZE) as i32)
+    }
+
+    /// App buttons as set, and how small they get when the bar is full.
+    /// `px` scales to the bar they are on.
+    pub fn app_size(&self, icon: i32, px: impl Fn(i32) -> i32) -> crate::placement::AppSize {
+        crate::placement::AppSize {
+            width: px(self.cfg.sliders.get(crate::config::APP_WIDTH) as i32),
+            icon: px(icon),
+            least_icon: px(LEAST_ICON),
+            air: px(8),
+            least_air: px(4),
+        }
     }
 
     /// The bar's height: the icon scale's, times the `bar_height` setting.

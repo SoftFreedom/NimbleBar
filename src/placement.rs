@@ -354,6 +354,34 @@ pub fn app_width(want: i32, least: i32, apps: usize, room: i32) -> i32 {
     (room.max(0) / apps as i32).clamp(least.clamp(1, want), want)
 }
 
+/// How app buttons are sized, in the bar's pixels.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct AppSize {
+    /// The button's width and its icon's, as set.
+    pub width: i32,
+    pub icon: i32,
+    /// The smallest an icon is made so that more buttons fit.
+    pub least_icon: i32,
+    /// The room kept around an icon while it can still be made smaller, and
+    /// the least there is around the smallest.
+    pub air: i32,
+    pub least_air: i32,
+}
+
+/// The width of each app button and the size of its icon when `apps` of them
+/// share `room`: as set if they fit. If not, first the room around the icons
+/// goes, then the icons get smaller, and last the room around those.
+pub fn app_fit(s: AppSize, apps: usize, room: i32) -> (i32, i32) {
+    let least = s.icon.min(s.least_icon);
+    let width = app_width(s.width, least + s.least_air, apps, room);
+    if width >= s.width {
+        return (width, s.icon);
+    }
+    // Buttons set tighter than that stay as tight, and no tighter.
+    let air = s.air.min((s.width - s.icon).max(0));
+    (width, (width - air).clamp(least, s.icon.max(least)))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -370,6 +398,27 @@ mod tests {
         // A width set under that is kept, and no apps is no division.
         assert_eq!(app_width(20, 28, 60, 100), 20);
         assert_eq!(app_width(44, 28, 0, 0), 44);
+    }
+
+    #[test]
+    fn icons_shrink_once_the_room_around_them_is_gone() {
+        let s = AppSize { width: 44, icon: 24, least_icon: 16, air: 8, least_air: 4 };
+        assert_eq!(app_fit(s, 5, 1000), (44, 24));
+        assert_eq!(app_fit(s, 30, 1000), (33, 24));
+        // Fifty on a full HD screen, more or less.
+        assert_eq!(app_fit(s, 50, 1400), (28, 20));
+        assert_eq!(app_fit(s, 50, 1100), (22, 16));
+        assert_eq!(app_fit(s, 50, 1000), (20, 16));
+        // As small as it gets: the rest have no place.
+        assert_eq!(app_fit(s, 90, 1000), (20, 16));
+        assert_eq!(app_fit(s, 3, -50), (20, 16));
+        // Set tight: the icon is as set until the buttons have to narrow.
+        let tight = AppSize { width: 28, ..s };
+        assert_eq!((app_fit(tight, 5, 1000), app_fit(tight, 40, 1000)), ((28, 24), (25, 21)));
+        // An icon set smaller than the smallest, or wider than its button.
+        assert_eq!(app_fit(AppSize { width: 28, icon: 40, ..s }, 40, 1000), (25, 25));
+        assert_eq!(app_fit(AppSize { icon: 12, ..s }, 90, 1000), (16, 12));
+        assert_eq!(app_fit(AppSize { width: 28, icon: 40, ..s }, 5, 1000), (28, 40));
     }
 
     #[test]

@@ -2013,6 +2013,12 @@ pub fn new_install_defaults(e: &mut Editable) {
     e.dead_zone = true;
 }
 
+/// App buttons as small as Windows' own small ones: 16 pixel icons.
+pub fn small_apps(s: &mut Sliders) {
+    s.set(APP_ICON_SIZE, 16);
+    s.set(APP_WIDTH, 32);
+}
+
 /// Every setting as a new copy of NimbleBar starts, but what the user made
 /// or connected: pins, smart home and its buttons, live icons, menu items,
 /// devices.

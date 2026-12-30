@@ -269,13 +269,9 @@ impl App {
             tray::arrow_groups().into_iter().map(|g| one(Kind::TrayGroup(g), tray_w)).collect();
         let dragging = self.tray_drag.as_ref().map(|d| d.active).unwrap_or(false);
         tray_block.extend((0..n_tray).map(|i| one(Kind::Tray(i), tray_w)));
-        // The overflow chevron is always there while NimbleBar holds the
-        // tray, so there's somewhere to put icons away.
-        if tray::active()
-            || tray::count(Area::Overflow) > 0
-            || dragging
-            || self.flyout.panel() == Some(super::flyout::Panel::Overflow)
-        {
+        // The overflow chevron is there while there's an icon behind it, and
+        // while one is dragged, to have somewhere to drop it.
+        if tray::count(Area::Overflow) > 0 || dragging || self.flyout.panel() == Some(super::flyout::Panel::Overflow) {
             // On the tray's left or right (`tray_arrow`).
             let at = if self.cfg.tray_arrow_left { 0 } else { tray_block.len() };
             tray_block.insert(at, one(Kind::TrayChevron, self.bpx(CHEVRON_W)));
@@ -371,14 +367,15 @@ impl App {
         let fixed: i32 = zones.iter().flatten().filter(|b| **b != Block::Apps).map(|b| width_of(b, &blocks)).sum();
         let room = width - sd - fixed - pad * 2 - self.bpx(PAD / 2);
         // The row: app buttons with the spacers and dividers among them.
-        // The buttons narrow, down to their icons, before any is left out.
+        // The buttons narrow, then their icons shrink, before any is left out.
+        let size = self.app_size(self.cfg.sliders.get(crate::config::APP_ICON_SIZE) as i32, |d| self.bpx(d));
         let mut row = self.tasks.row();
         if self.shot_pins_only {
             row.retain(|it| !matches!(it, super::tasks::RowItem::App(i) if self.tasks.pin_line(*i).is_none()));
         }
         if self.shot_full {
             let apps = row.iter().filter(|it| matches!(it, super::tasks::RowItem::App(_))).count() as i32;
-            let least = apps * (self.app_icon_px() + self.bpx(4));
+            let least = apps * (size.icon.min(size.least_icon) + size.least_air);
             if least > 0 {
                 let once = row.clone();
                 (0..room / least + 1).for_each(|_| row.extend(once.iter().cloned()));
@@ -392,12 +389,8 @@ impl App {
             })
             .sum();
         let n_apps = row.iter().filter(|it| matches!(it, super::tasks::RowItem::App(_))).count();
-        let app_w = crate::placement::app_width(
-            self.bpx(self.cfg.sliders.get(crate::config::APP_WIDTH) as i32),
-            self.app_icon_px() + self.bpx(4),
-            n_apps,
-            room - seps_w,
-        );
+        let (app_w, row_icon) = crate::placement::app_fit(size, n_apps, room - seps_w);
+        self.row_icon = row_icon;
         use crate::overflow::{self, Cell};
         let mut seps = Vec::new();
         let (kinds, cells): (Vec<Kind>, Vec<Cell>) = row
@@ -525,7 +518,9 @@ impl App {
             }
         }
         if !self.offscreen {
-            tray::set_bar_rects(rects, to_screen(chevron), group_rects.into_iter().map(to_screen).collect());
+            // With no arrow, an icon that isn't on the bar is where the tray is.
+            let away = if chevron.right > chevron.left { chevron } else { self.tray_zone };
+            tray::set_bar_rects(rects, to_screen(away), group_rects.into_iter().map(to_screen).collect());
         }
         self.items = items;
         self.repaint();
@@ -764,7 +759,7 @@ impl App {
                         }
                     }
                 }
-                Kind::Task(i) => self.draw_app(&mut s, i, rc, self.app_icon_px(), edge),
+                Kind::Task(i) => self.draw_app(&mut s, i, rc, self.row_icon, edge),
                 Kind::Tray(i) => {
                     let tp = self.bpx(self.cfg.sliders.get(crate::config::TRAY_ICON_SIZE) as i32);
                     if drag.map(|d| d.from == Area::Bar && d.index == i).unwrap_or(false) {

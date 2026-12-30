@@ -54,6 +54,8 @@ pub struct Secondary {
     /// key).
     hidden: Vec<usize>,
     pulled: Option<String>,
+    /// The size of the app icons on it, smaller when it's full.
+    row_icon: i32,
     surface: Option<Surface>,
     hover: Option<SKind>,
     /// What the button went down on, and for an app its key: its number
@@ -212,6 +214,7 @@ impl App {
             items: Vec::new(),
             hidden: Vec::new(),
             pulled: None,
+            row_icon: 0,
             surface: None,
             hover: None,
             pressed: None,
@@ -318,7 +321,8 @@ impl App {
         self.sec_of(hmon).map(|s| s.mon)
     }
 
-    /// The size of the app icons on that monitor's bar.
+    /// The size of the app icons on that monitor's bar when they all fit, and
+    /// in the panel behind its "more" button.
     pub fn sec_icon_px(&self, hmon: isize) -> Option<i32> {
         self.sec_of(hmon).map(|s| s.p(ICON, self.cfg.sliders.get(crate::config::MAIN_ICON_SIZE)))
     }
@@ -466,14 +470,9 @@ impl App {
         }
         let right = w - sd - clock_w - pad;
         let room = (right - left - start_w).max(0);
-        // As on the main bar: the buttons narrow before any goes behind the
-        // "more" button.
-        let app_w = crate::placement::app_width(
-            s.p(self.cfg.sliders.get(crate::config::APP_WIDTH) as i32, scale),
-            s.p(ICON + 4, scale),
-            tasks.len(),
-            room,
-        );
+        // As on the main bar: the buttons and their icons get smaller before
+        // any goes behind the "more" button.
+        let (app_w, row_icon) = crate::placement::app_fit(self.app_size(ICON, |d| s.p(d, scale)), tasks.len(), room);
         let more_w = item_w.min(s.p(super::paint::MORE_W, scale));
         let cells = vec![crate::overflow::Cell { len: app_w, app: true }; tasks.len()];
         let focused = tasks.iter().position(|&i| self.tasks.button(i).active && self.sec_on_here(i, hmon));
@@ -499,6 +498,7 @@ impl App {
         s.items = items;
         s.hidden = split.hidden.iter().map(|&n| tasks[n]).collect();
         s.pulled = pulled;
+        s.row_icon = row_icon;
     }
 
     fn sec_paint(&mut self, k: usize) {
@@ -507,7 +507,7 @@ impl App {
         let scale = self.cfg.sliders.get(crate::config::MAIN_ICON_SIZE);
         surf.fill(RECT { left: 0, top: 0, right: surf.w, bottom: surf.h }, self.fill);
         let sec = &self.secondaries[k];
-        let icon_px = sec.p(ICON, scale);
+        let icon_px = sec.row_icon;
         let (t, d) = self.clock_text();
         let edge = self.edge();
         for (kind, rc) in sec.items.clone() {

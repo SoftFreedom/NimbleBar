@@ -2643,6 +2643,9 @@ lock screen
 Look
 外观
 
+Match Windows' taskbar
+与 Windows 任务栏保持一致
+
 message too large
 消息太大
 
@@ -2705,6 +2708,9 @@ only https:// addresses are used
 
 Open a button's panel on hover, without a click
 指针悬停时即打开按钮的面板，无需单击
+
+Puts each icon on the bar or behind the arrow, as Windows has it. Hidden ones stay hidden.
+按照 Windows 中的设置，将每个图标放在任务栏上或箭头后面。已隐藏的图标保持隐藏。
 
 overflow
 隐藏的图标
@@ -2900,6 +2906,9 @@ troubleshooters, fix
 
 Troubleshooting
 疑难解答
+
+Windows keeps no list of tray icons here, so nothing was changed.
+此 Windows 没有托盘图标列表，因此未作任何更改。
 
 unavailable
 不可用

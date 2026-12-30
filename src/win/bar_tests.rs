@@ -160,6 +160,52 @@ fn a_side_bar_has_start_first_the_apps_centred_and_the_clock_last() {
     }
 }
 
+/// Seventy apps on a full HD screen: smaller buttons and icons, and none of
+/// them behind the "more" button.
+#[test]
+fn a_full_bar_makes_its_app_icons_smaller() {
+    let set = app(5, 1920, Edge::Bottom);
+    assert_eq!(set.row_icon, set.app_icon_px());
+    for edge in [Edge::Bottom, Edge::Left] {
+        let a = app(70, 1920, edge);
+        assert_eq!(shown(&a).len(), 70, "{edge:?}");
+        assert!(a.row_icon < a.app_icon_px() && a.row_icon >= a.bpx(super::app::LEAST_ICON), "{edge:?}");
+        let r = rect_of(&a, Kind::Task(0));
+        assert!(if edge.vertical() { r.height() } else { r.width() } >= a.row_icon + a.bpx(4));
+    }
+}
+
+/// The tray's arrow is there for an icon behind it, for one being dragged
+/// and while its panel is open; never for nothing.
+#[test]
+fn the_tray_arrow_comes_and_goes() {
+    use super::tray::Area;
+    let mut a = app(3, 1920, Edge::Bottom);
+    dress(&mut a, square);
+    super::tray::pretend_seen(0..0);
+    a.relayout();
+    assert_eq!(a.item_rect(Kind::TrayChevron), None);
+    a.pretend_open(Some(super::flyout::Panel::Overflow));
+    a.relayout();
+    assert!(a.item_rect(Kind::TrayChevron).is_some());
+    a.close_panel();
+    assert_eq!(a.item_rect(Kind::TrayChevron), None);
+    a.tray_drag = Some(super::app::TrayDrag {
+        from: Area::Bar,
+        index: 0,
+        key: super::tray::key(Area::Bar, 0).unwrap(),
+        start: (0, 0),
+        active: true,
+        drop: None,
+    });
+    a.relayout();
+    assert!(a.item_rect(Kind::TrayChevron).is_some());
+    a.tray_drag = None;
+    super::tray::pretend_behind();
+    a.relayout();
+    assert!(a.item_rect(Kind::TrayChevron).is_some());
+}
+
 /// The light's and the volume's sliders on a side bar go up from the end
 /// with the clock.
 #[test]

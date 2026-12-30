@@ -75,7 +75,8 @@ it switched off for good.
 ### Any edge of the screen
 
 The bar goes at the bottom, top, left or right, and its panels open from
-there. When the bar is full, the last apps move behind a "more" button.
+there. When the bar is full, app buttons and their
+icons get smaller, and only then do the last apps move behind a "more" button.
 <!-- picture -->Here it is on the left, with the calendar open.<!-- /picture -->
 
 <img src="docs/images/side.png" width="640" alt="The bar down the left edge of the screen, with the calendar open beside the clock">

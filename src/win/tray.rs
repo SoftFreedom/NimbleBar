@@ -526,6 +526,16 @@ pub fn set_place(key: &str, place: Place) {
     change(|l| l.set_place(key, place));
 }
 
+/// Every icon on the bar or behind the arrow, as Windows' taskbar has it.
+/// False if this Windows keeps no list of them.
+pub fn match_windows() -> bool {
+    if super::windows_tray::shown("").is_none() {
+        return false;
+    }
+    change(|l| l.match_places(|key| super::windows_tray::shown(key) == Some(true)));
+    true
+}
+
 pub fn set_group(key: &str, group: Option<&str>) {
     change(|l| l.set_group(key, group));
 }
@@ -936,7 +946,12 @@ fn apply(m: NotifyIconMsg) -> bool {
                 let known = t.layout.get(&key).map(|k| k.name.clone());
                 if known.as_deref() != Some(name.as_str()) || pos.is_none() {
                     let keep = if name.is_empty() { known.unwrap_or_default() } else { name };
+                    // One not seen before starts where Windows has it.
+                    let new = t.layout.get(&key).is_none();
                     t.layout.seen(&key, &keep, now_secs());
+                    if new && super::windows_tray::shown(&key) == Some(false) {
+                        t.layout.set_place(&key, Place::Overflow);
+                    }
                     save(&t);
                 }
                 changed

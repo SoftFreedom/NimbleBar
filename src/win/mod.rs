@@ -62,6 +62,7 @@ pub mod util;
 pub mod values;
 pub mod wifi;
 mod wifi_panel;
+mod windows_tray;
 mod winhttp;
 pub mod winkey;
 pub mod wss;
@@ -292,9 +293,14 @@ pub fn run() -> i32 {
         crate::files::Text::Read(t) => config::load(&t, &settings_dir()),
         // A first run: nothing that needs the keyboard hook before it's
         // chosen. The bar stays on screen if Windows' own does, until the
-        // welcome's question is answered.
+        // welcome's question is answered. Its app buttons are small if
+        // Windows' are always small.
         crate::files::Text::Missing => {
-            config::Config { stay_on_screen: !space::windows_autohides(), ..config::Config::first_run() }
+            let mut c = config::Config { stay_on_screen: !space::windows_autohides(), ..config::Config::first_run() };
+            if app::windows_small_buttons() {
+                config::small_apps(&mut c.sliders);
+            }
+            c
         }
         // There, and not readable (in use, or not saved as UTF-8): run on
         // the defaults and leave the file alone. Nothing writes over it

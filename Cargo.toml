@@ -1,6 +1,6 @@
 [package]
 name = "nimblebar"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 # The oldest Rust that builds it (`is_multiple_of` needs 1.87).
 rust-version = "1.87"

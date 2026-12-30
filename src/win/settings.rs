@@ -387,6 +387,8 @@ enum Act {
     GroupAdd(AppList),
     ReplaceToken,
     ImportPins,
+    /// Tray icons on the bar or behind the arrow, as Windows has them.
+    TrayMatch,
     Add,
     Remove,
     Save,
@@ -671,6 +673,8 @@ struct PicLayout {
     n: i32,
     d: i32,
     width: i32,
+    /// The size of the app icons, smaller than set when the bar is full.
+    app_icon: i32,
     pieces: Vec<(Block, Option<Tog>, bool, i32, i32, Look)>,
 }
 
@@ -1070,6 +1074,9 @@ pub fn open(hinst: HINSTANCE, theme: &'static Theme, fill: Rgb, dpi: u32, quiet:
         config::new_install_defaults(&mut e);
         // As Windows' own taskbar, until answered on the welcome.
         e.stay_on_screen = super::with_app(|a| a.cfg.stay_on_screen).unwrap_or(false);
+        if super::app::windows_small_buttons() {
+            config::small_apps(&mut e.sliders);
+        }
     }
     let status = String::new();
     let token_saved = !e.token_file.trim().is_empty() && resolve_path(&e.token_file).exists();

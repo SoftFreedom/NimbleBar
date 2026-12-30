@@ -213,6 +213,14 @@ impl Layout {
         }
     }
 
+    /// Put every icon on the bar or behind the arrow, as `shown` says for its
+    /// key. Hidden ones stay hidden, and nothing else about any changes.
+    pub fn match_places(&mut self, shown: impl Fn(&str) -> bool) {
+        for i in self.icons.iter_mut().filter(|i| i.place != Place::Hidden) {
+            i.place = if shown(&i.key) { Place::Bar } else { Place::Overflow };
+        }
+    }
+
     /// Put `key` in group `group` (`None`: no group), creating the group if
     /// it's new and dropping groups left empty.
     pub fn set_group(&mut self, key: &str, group: Option<&str>) {
@@ -326,6 +334,22 @@ impl Layout {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn matching_windows_moves_icons_and_nothing_else() {
+        let mut l = Layout::default();
+        for k in ["a", "b", "c"] {
+            l.seen(k, k, 1);
+        }
+        l.set_place("b", Place::Overflow);
+        l.set_place("c", Place::Hidden);
+        l.set_look("a", Some("a.png".into()), 40);
+        l.match_places(|k| k != "a");
+        let places: Vec<Place> = l.icons.iter().map(|i| i.place).collect();
+        assert_eq!(places, [Place::Overflow, Place::Bar, Place::Hidden]);
+        let a = l.get("a").unwrap();
+        assert_eq!((a.custom.as_deref(), a.dim), (Some("a.png"), 40));
+    }
 
     #[test]
     fn reads_old_and_new() {

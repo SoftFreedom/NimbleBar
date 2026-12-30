@@ -2642,6 +2642,9 @@ sperrbildschirm
 Look
 Aussehen
 
+Match Windows' taskbar
+Wie in der Windows-Taskleiste
+
 message too large
 Nachricht zu groß
 
@@ -2704,6 +2707,9 @@ nur https://-Adressen werden verwendet
 
 Open a button's panel on hover, without a click
 Panel einer Schaltfläche beim Zeigen öffnen, ohne Klick
+
+Puts each icon on the bar or behind the arrow, as Windows has it. Hidden ones stay hidden.
+Legt jedes Symbol auf die Leiste oder hinter den Pfeil, so wie Windows es hat. Ausgeblendete bleiben ausgeblendet.
 
 overflow
 Überlauf
@@ -2899,6 +2905,9 @@ problembehandlung, reparieren, fehler beheben
 
 Troubleshooting
 Problembehandlung
+
+Windows keeps no list of tray icons here, so nothing was changed.
+Windows führt hier keine Liste der Infobereichssymbole, daher wurde nichts geändert.
 
 unavailable
 nicht verfügbar

@@ -2643,6 +2643,9 @@ lock screen
 Look
 外観
 
+Match Windows' taskbar
+Windows のタスク バーに合わせる
+
 message too large
 メッセージが大きすぎます
 
@@ -2705,6 +2708,9 @@ https:// で始まるアドレスだけを使えます
 
 Open a button's panel on hover, without a click
 ポインターを合わせるだけで、クリックせずにボタンのパネルを開く
+
+Puts each icon on the bar or behind the arrow, as Windows has it. Hidden ones stay hidden.
+各アイコンを Windows と同じように、バーの上か矢印の中に置きます。非表示のアイコンは非表示のままです。
 
 overflow
 オーバーフロー
@@ -2900,6 +2906,9 @@ troubleshooters, fix
 
 Troubleshooting
 トラブルシューティング
+
+Windows keeps no list of tray icons here, so nothing was changed.
+この Windows にはトレイ アイコンの一覧がないため、何も変更されませんでした。
 
 unavailable
 利用不可

@@ -2642,6 +2642,9 @@ tela de bloqueio
 Look
 Aparência
 
+Match Windows' taskbar
+Igualar à barra de tarefas do Windows
+
 message too large
 mensagem grande demais
 
@@ -2704,6 +2707,9 @@ só são usados endereços https://
 
 Open a button's panel on hover, without a click
 Abrir o painel de um botão ao passar o mouse, sem clicar
+
+Puts each icon on the bar or behind the arrow, as Windows has it. Hidden ones stay hidden.
+Coloca cada ícone na barra ou atrás da seta, como está no Windows. Os ocultos continuam ocultos.
 
 overflow
 atrás da seta
@@ -2899,6 +2905,9 @@ solucionadores de problemas, corrigir, consertar
 
 Troubleshooting
 Solução de problemas
+
+Windows keeps no list of tray icons here, so nothing was changed.
+O Windows não mantém aqui uma lista de ícones da bandeja, então nada foi alterado.
 
 unavailable
 indisponível

@@ -110,8 +110,10 @@ freed handle to the next icon made.
 (`src/placement.rs`), never at a measured position, so parts can't overlap
 as things come and go.
 
-**App buttons narrow first, then go behind a "more" button**
-(`src/overflow.rs`). The last ones in the row go, and one place on the bar is
+**App buttons get smaller first, then go behind a "more" button**
+(`placement::app_fit`, `src/overflow.rs`). The room around the icons goes
+first, then the icons shrink, down to the 16 pixels of Windows' own small
+ones. After that the last ones in the row go, and one place on the bar is
 kept for the app used last among those, so the app in front is always
 visible. That app keeps the place until another one from behind the button is
 used: giving it up as soon as the focus moved would shift the row at every
@@ -270,6 +272,17 @@ Shift+right-click and in the settings window.
 same when it restarts**: the app id its windows carry, or else how it was
 started. If nothing differs, an icon chosen for one copy goes on every
 copy.
+
+**An icon not seen before starts where Windows has it**
+(`src/windows_tray.rs`): on the bar if Windows' taskbar shows it, otherwise
+behind the arrow, which is also where Windows puts new ones. Windows' list
+is in the registry (`Control Panel\NotifyIconSettings`), by program and
+number or by GUID. It is read when an unknown icon arrives, and when
+**Match Windows' taskbar** is pressed in the settings. After that, the place
+is NimbleBar's own.
+
+**The arrow is there only while it has something behind it**, while an icon
+is dragged, to have somewhere to drop it, and while its panel is open.
 
 **An icon whose owner window is gone is taken out** when another icon
 arrives and on the clock's tick, so an app that quit or crashed without

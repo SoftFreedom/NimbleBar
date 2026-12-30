@@ -721,7 +721,7 @@ impl App {
         if self.flyout.open == Some(Panel::Apps) {
             self.apps_preview_wait(false);
         }
-        self.flyout.open = None;
+        let was = self.flyout.open.take();
         self.flyout.was = None;
         self.flyout.menu = false;
         self.flyout.tracking = false;
@@ -729,6 +729,10 @@ impl App {
         self.flyout.rect = RECT::default();
         self.flyout.cells.clear();
         tray::set_overflow_rects(Vec::new());
+        if was == Some(Panel::Overflow) && tray::count(Area::Overflow) == 0 {
+            // Its arrow was there only for the open panel.
+            self.relayout();
+        }
         unsafe {
             let _ = ShowWindow(hwnd(self.flyout.hwnd), SW_HIDE);
         }

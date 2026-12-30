@@ -234,7 +234,9 @@ its edge of the screen.
   it again.
 - The icon may be tucked away. Open the arrow on the bar, or check the
   **Tray icons** page in settings, where every icon NimbleBar has seen is
-  listed with where it goes (bar, overflow or hidden).
+  listed with where it goes (bar, overflow or hidden). New icons start where
+  Windows' own taskbar has them; **Match Windows' taskbar** there puts all of
+  them back that way.
 - Shift+right-click an icon for NimbleBar's own menu for it.
 
 ## A battery isn't showing

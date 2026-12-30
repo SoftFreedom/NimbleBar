@@ -402,6 +402,12 @@ impl Win {
         if self.trows.is_empty() {
             l.note(t!("No tray icons seen yet."), 0);
         }
+        if !self.trows.is_empty() {
+            let (bw, h) = (l.button_w(t!("Match Windows' taskbar")), l.p(CTRL_H));
+            l.push(rect(0, l.y, bw, h), Draw::Button(Act::TrayMatch, t!("Match Windows' taskbar")));
+            l.next_row();
+            l.note(t!("Puts each icon on the bar or behind the arrow, as Windows has it. Hidden ones stay hidden."), 0);
+        }
         let rh = l.p(TRAY_ROW);
         let n = self.trows.len() as i32;
         if n > 0 {
